@@ -9,6 +9,7 @@ export function renderStaticPages() {
       title: page.title,
       description: page.description,
       statusCode: page.statusCode,
+      noIndex: page.noIndex,
       markup: renderToString(page.element),
     };
   });

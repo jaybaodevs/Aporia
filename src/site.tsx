@@ -5,6 +5,7 @@ import CollectionPage from '../resources/js/pages/collection';
 import EntryPage from '../resources/js/pages/entry';
 import HomePage from '../resources/js/pages/home';
 import NotFoundPage from '../resources/js/pages/not-found';
+import AdminPage from '../resources/js/admin/admin-page';
 import SearchPage from '../resources/js/pages/search';
 import {
   entryHref,
@@ -19,6 +20,7 @@ export type SitePage = {
   title: string;
   description: string;
   statusCode: number;
+  noIndex: boolean;
   element: ReactElement;
 };
 
@@ -34,13 +36,16 @@ function page(
   description: string,
   content: ReactElement,
   statusCode = 200,
+  noIndex = false,
+  standalone = false,
 ): SitePage {
   return {
     path,
     title,
     description,
     statusCode,
-    element: <SiteLayout>{content}</SiteLayout>,
+    noIndex,
+    element: standalone ? <><a className="skip-link" href="#main-content">Skip to content</a><main id="main-content">{content}</main></> : <SiteLayout>{content}</SiteLayout>,
   };
 }
 
@@ -118,6 +123,18 @@ export function resolveSitePage(pathname: string): SitePage {
     );
   }
 
+  if (path === '/admin/') {
+    return page(
+      '/admin/',
+      'Content administration | Aporia',
+      'Private owner access to Aporia’s content workspace.',
+      <AdminPage />,
+      200,
+      true,
+      true,
+    );
+  }
+
   if (path === '/about/') {
     return page(
       '/about/',
@@ -157,6 +174,7 @@ export function staticSitePaths(): string[] {
     '/library/',
     '/search/',
     '/about/',
+    '/admin/',
     ...libraryEntries.map(entryHref),
     '/404.html',
   ];

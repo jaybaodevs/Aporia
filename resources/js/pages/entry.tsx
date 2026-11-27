@@ -1,4 +1,5 @@
 import EntryList from '../components/entry-list';
+import EntryArtwork from '../components/entry-artwork';
 import {
   collectionHref,
   entryKindLabel,
@@ -48,40 +49,49 @@ export default function EntryPage({ entry }: EntryPageProps) {
       </nav>
 
       <article>
-        <header className="reading-header">
-          <h1>{entry.title}</h1>
-          <p className="eyebrow">{entryKindLabel(entry.kind)}</p>
-          <p className="reading-header__summary">{entry.summary}</p>
+        <header
+          className={
+            'reading-header' +
+            ' reading-header--illustrated'
+          }
+        >
+          <div className="reading-header__copy">
+            <h1>{entry.title}</h1>
+            <p className="eyebrow">{entryKindLabel(entry.kind)}</p>
+            <p className="reading-header__summary">{entry.summary}</p>
 
-          {entry.kind === 'philosopher' && (
-            <dl className="reading-metadata">
-              <div>
-                <dt>Life</dt>
-                <dd>{entry.lifespan}</dd>
-              </div>
-            </dl>
-          )}
+            {entry.kind === 'philosopher' && (
+              <dl className="reading-metadata">
+                <div>
+                  <dt>Life</dt>
+                  <dd>{entry.lifespan}</dd>
+                </div>
+              </dl>
+            )}
 
-          {entry.kind === 'work' && (
-            <dl className="reading-metadata">
-              <div>
-                <dt>{entry.attribution ? 'Attribution' : 'Author'}</dt>
-                <dd>{entry.attribution ?? entry.author}</dd>
-              </div>
-              <div>
-                <dt>Original title</dt>
-                <dd>{entry.originalTitle}</dd>
-              </div>
-              <div>
-                <dt>Composition</dt>
-                <dd>{entry.compositionDate}</dd>
-              </div>
-              <div>
-                <dt>Edition or translation</dt>
-                <dd>{entry.translator}</dd>
-              </div>
-            </dl>
-          )}
+            {entry.kind === 'work' && (
+              <dl className="reading-metadata">
+                <div>
+                  <dt>{entry.attribution ? 'Attribution' : 'Author'}</dt>
+                  <dd>{entry.attribution ?? entry.author}</dd>
+                </div>
+                <div>
+                  <dt>Original title</dt>
+                  <dd>{entry.originalTitle}</dd>
+                </div>
+                <div>
+                  <dt>Composition</dt>
+                  <dd>{entry.compositionDate}</dd>
+                </div>
+                <div>
+                  <dt>Edition or translation</dt>
+                  <dd>{entry.translator}</dd>
+                </div>
+              </dl>
+            )}
+          </div>
+
+          <EntryArtwork artwork={entry.artwork} placement="reading" />
         </header>
 
         <div className="reading-content">

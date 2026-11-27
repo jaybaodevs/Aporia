@@ -1,7 +1,83 @@
-# Homepage artwork
+# Image attribution
 
-- Artist: Caspar David Friedrich
-- Work: *Wanderer above the Sea of Fog* (c. 1818)
-- Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg)
-- Rights: The painting is public domain. Wikimedia Commons marks the reproduction public domain in the United States; reuse rights may differ by jurisdiction.
-- Local file: `wanderer-above-fog.jpg`
+## Original Aporia artwork
+
+The 30 philosophical idea illustrations in `ideas/` and 30 work covers in `works/` are original Aporia artwork. Work covers display the catalog title and author; they are not reproductions of historical editions.
+
+## Wikimedia Commons portraits
+
+Philosopher portraits are loaded from the Wikimedia image CDN. Each entry links to its Commons file page and rights record. Image delivery depends on Wikimedia Commons availability.
+
+## Philosopher portraits and historical depictions
+
+| Entry | Creator or attribution | Commons source | Rights | CDN image |
+| --- | --- | --- | --- | --- |
+| socrates | Joseolgon | [Commons file page](https://commons.wikimedia.org/wiki/File:Bust_of_Socrates.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Bust_of_Socrates.jpg/500px-Bust_of_Socrates.jpg) |
+| plato | Ricardo André Frantz / Tetraktys | [Commons file page](https://commons.wikimedia.org/wiki/File:Herma_of_Plato_-_0049MC.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Herma_of_Plato_-_0049MC.jpg/500px-Herma_of_Plato_-_0049MC.jpg) |
+| aristotle | Artist not identified on the Commons file page | [Commons file page](https://commons.wikimedia.org/wiki/File:'Portrait'_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg/500px-%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg) |
+| epicurus | The Metropolitan Museum of Art | [Commons file page](https://commons.wikimedia.org/wiki/File:Marble_head_of_Epikouros_MET_DP122999.jpg) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Marble_head_of_Epikouros_MET_DP122999.jpg/500px-Marble_head_of_Epikouros_MET_DP122999.jpg) |
+| epictetus | Henri Bonnart | [Commons file page](https://commons.wikimedia.org/wiki/File:Epictete%2C_PA00890.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Epictete%2C_PA00890.jpg/500px-Epictete%2C_PA00890.jpg) |
+| marcus-aurelius | Richard Mortel | [Commons file page](https://commons.wikimedia.org/wiki/File:Marcus_Aurelius%2C_ca._160-80%2C_National_Gallery%2C_Oslo_(36298034372)_(cropped).jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Marcus_Aurelius%2C_ca._160-80%2C_National_Gallery%2C_Oslo_%2836298034372%29_%28cropped%29.jpg/500px-Marcus_Aurelius%2C_ca._160-80%2C_National_Gallery%2C_Oslo_%2836298034372%29_%28cropped%29.jpg) |
+| augustine-of-hippo | Antonio Rodríguez | [Commons file page](https://commons.wikimedia.org/wiki/File:Antonio_Rodr%C3%ADguez_-_Saint_Augustine_-_Google_Art_Project.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Antonio_Rodr%C3%ADguez_-_Saint_Augustine_-_Google_Art_Project.jpg/500px-Antonio_Rodr%C3%ADguez_-_Saint_Augustine_-_Google_Art_Project.jpg) |
+| avicenna | Artist not identified on the Commons file page | [Commons file page](https://commons.wikimedia.org/wiki/File:Avicenna-miniatur.png) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Avicenna-miniatur.png/500px-Avicenna-miniatur.png) |
+| al-ghazali | Kahlil Gibran | [Commons file page](https://commons.wikimedia.org/wiki/File:Al-Ghazali_by_Khalil_Gibran.png) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://upload.wikimedia.org/wikipedia/commons/f/f9/Al-Ghazali_by_Khalil_Gibran.png) |
+| averroes | Artist not identified on the Commons file page | [Commons file page](https://commons.wikimedia.org/wiki/File:Averroes._Line_engraving_by_D._Cunego%2C_1785%2C_after_A._R._Men_Wellcome_V0000252.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Averroes._Line_engraving_by_D._Cunego%2C_1785%2C_after_A._R._Men_Wellcome_V0000252.jpg/500px-Averroes._Line_engraving_by_D._Cunego%2C_1785%2C_after_A._R._Men_Wellcome_V0000252.jpg) |
+| maimonides | Blaisio Ugolino | [Commons file page](https://commons.wikimedia.org/wiki/File:Maimonides-2.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://upload.wikimedia.org/wikipedia/commons/0/07/Maimonides-2.jpg) |
+| ibn-khaldun | Reda Kerbush | [Commons file page](https://commons.wikimedia.org/wiki/File:Bust_of_Ibn_Khaldun_(Casbah_of_Bejaia%2C_Algeria).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg/500px-Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg) |
+| laozi | Artist not identified on the Commons file page | [Commons file page](https://commons.wikimedia.org/wiki/File:Lao_Tzu.png) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://upload.wikimedia.org/wikipedia/commons/7/7c/Lao_Tzu.png) |
+| zhuangzi | Artist not identified on the Commons file page | [Commons file page](https://commons.wikimedia.org/wiki/File:Zhuangzi.png) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Zhuangzi.png/500px-Zhuangzi.png) |
+| mencius | Hardouin | [Commons file page](https://commons.wikimedia.org/wiki/File:Mencius2.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://upload.wikimedia.org/wikipedia/commons/6/68/Mencius2.jpg) |
+| xunzi | Artist not identified on the Commons file page | [Commons file page](https://commons.wikimedia.org/wiki/File:Portrait_of_Xun_Zi.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://upload.wikimedia.org/wikipedia/commons/5/56/Portrait_of_Xun_Zi.jpg) |
+| nagarjuna | Tsapa Namgyal | [Commons file page](https://commons.wikimedia.org/wiki/File:Tsapa_Namgyal_-_The_Teacher_and_Philosopher_Nagarjuna_-_Walters_543008.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tsapa_Namgyal_-_The_Teacher_and_Philosopher_Nagarjuna_-_Walters_543008.jpg/500px-Tsapa_Namgyal_-_The_Teacher_and_Philosopher_Nagarjuna_-_Walters_543008.jpg) |
+| dogen | Artist not identified on the Commons file page | [Commons file page](https://commons.wikimedia.org/wiki/File:Soto-Zen-Master-Dogen-Zenji-Portrait.png) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Soto-Zen-Master-Dogen-Zenji-Portrait.png/500px-Soto-Zen-Master-Dogen-Zenji-Portrait.png) |
+| shankara | Abhith | [Commons file page](https://commons.wikimedia.org/wiki/File:Adi_Shankara_Kodachadri_Kollur.JPG) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Adi_Shankara_Kodachadri_Kollur.JPG/500px-Adi_Shankara_Kodachadri_Kollur.JPG) |
+| rene-descartes | Frans Hals | [Commons file page](https://commons.wikimedia.org/wiki/File:Frans_Hals%2C_Portrait_of_Ren%C3%A9_Descartes.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Frans_Hals%2C_Portrait_of_Ren%C3%A9_Descartes.jpg/500px-Frans_Hals%2C_Portrait_of_Ren%C3%A9_Descartes.jpg) |
+| baruch-spinoza | Artist not identified on the Commons file page | [Commons file page](https://commons.wikimedia.org/wiki/File:25_Baruch_de_spinoza%2C_Wijsgeer%2C_1632-1677.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/25_Baruch_de_spinoza%2C_Wijsgeer%2C_1632-1677.jpg/500px-25_Baruch_de_spinoza%2C_Wijsgeer%2C_1632-1677.jpg) |
+| david-hume | Allan Ramsay | [Commons file page](https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_David_Hume%2C_1711_-_1776._Historian_and_philosopher_-_Google_Art_Project.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Allan_Ramsay_-_David_Hume%2C_1711_-_1776._Historian_and_philosopher_-_Google_Art_Project.jpg/500px-Allan_Ramsay_-_David_Hume%2C_1711_-_1776._Historian_and_philosopher_-_Google_Art_Project.jpg) |
+| immanuel-kant | Johann Leonhard Raab | [Commons file page](https://commons.wikimedia.org/wiki/File:Immanuel_Kant%2C_PA05999.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Immanuel_Kant%2C_PA05999.jpg/500px-Immanuel_Kant%2C_PA05999.jpg) |
+| mary-wollstonecraft | James Heath, after John Opie | [Commons file page](https://commons.wikimedia.org/wiki/File:Heath_and_Opie_-_Mary_Wollstonecraft%2C_1797.png) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Heath_and_Opie_-_Mary_Wollstonecraft%2C_1797.png/500px-Heath_and_Opie_-_Mary_Wollstonecraft%2C_1797.png) |
+| john-stuart-mill | George Frederic Watts (attributed) | [Commons file page](https://commons.wikimedia.org/wiki/File:George_Frederic_Watts_(1817-1904)_(attributed_to)_-_John_Stuart_Mill_(1806%E2%80%931873)_(%5E)_-_HC207_-_Wardlaw_Museum.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/George_Frederic_Watts_%281817-1904%29_%28attributed_to%29_-_John_Stuart_Mill_%281806%E2%80%931873%29_%28%5E%29_-_HC207_-_Wardlaw_Museum.jpg/500px-George_Frederic_Watts_%281817-1904%29_%28attributed_to%29_-_John_Stuart_Mill_%281806%E2%80%931873%29_%28%5E%29_-_HC207_-_Wardlaw_Museum.jpg) |
+| soren-kierkegaard | Christian Olavius Zeuthen | [Commons file page](https://commons.wikimedia.org/wiki/File:Christian_Olavius_Zeuthen_-_S%C3%B8ren_Kierkegaard_som_caf%C3%A9-g%C3%A6st_-_1843.png) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Christian_Olavius_Zeuthen_-_S%C3%B8ren_Kierkegaard_som_caf%C3%A9-g%C3%A6st_-_1843.png/500px-Christian_Olavius_Zeuthen_-_S%C3%B8ren_Kierkegaard_som_caf%C3%A9-g%C3%A6st_-_1843.png) |
+| w-e-b-du-bois | Photographer not identified on the Commons file page | [Commons file page](https://commons.wikimedia.org/wiki/File:Du_Bois%2C_W._E._B.%2C_Boston_1907_summer..jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Du_Bois%2C_W._E._B.%2C_Boston_1907_summer..jpg/500px-Du_Bois%2C_W._E._B.%2C_Boston_1907_summer..jpg) |
+| simone-de-beauvoir | Nemomain | [Commons file page](https://commons.wikimedia.org/wiki/File:Simone_de_Beauvoir_.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Simone_de_Beauvoir_.jpg/500px-Simone_de_Beauvoir_.jpg) |
+| thomas-hobbes | Artist not identified on the Commons file page | [Commons file page](https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Hobbes_Malmesburiensis_(4670898).jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Portrait_of_Thomas_Hobbes_Malmesburiensis_%284670898%29.jpg/500px-Portrait_of_Thomas_Hobbes_Malmesburiensis_%284670898%29.jpg) |
+| john-locke | Godfrey Kneller | [Commons file page](https://commons.wikimedia.org/wiki/File:'John_Locke'_by_Godfrey_Kneller%2C_1697%2C_Hermitage.JPG) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%27John_Locke%27_by_Godfrey_Kneller%2C_1697%2C_Hermitage.JPG/500px-%27John_Locke%27_by_Godfrey_Kneller%2C_1697%2C_Hermitage.JPG) |
+| jean-jacques-rousseau | François Guérin | [Commons file page](https://commons.wikimedia.org/wiki/File:'Portrait_of_Jean-Jacques_Rousseau'_by_Fran%C3%A7ois_Gu%C3%A9rin.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/%27Portrait_of_Jean-Jacques_Rousseau%27_by_Fran%C3%A7ois_Gu%C3%A9rin.jpg/500px-%27Portrait_of_Jean-Jacques_Rousseau%27_by_Fran%C3%A7ois_Gu%C3%A9rin.jpg) |
+| karl-marx | Richard Beard | [Commons file page](https://commons.wikimedia.org/wiki/File:Karl_Marx%2C_May_1861.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Karl_Marx%2C_May_1861.jpg/500px-Karl_Marx%2C_May_1861.jpg) |
+| henry-david-thoreau | Artist not identified on the Commons file page | [Commons file page](https://commons.wikimedia.org/wiki/File:Appletons'_Thoreau_Henry_David.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://upload.wikimedia.org/wikipedia/commons/7/7a/Appletons%27_Thoreau_Henry_David.jpg) |
+| friedrich-nietzsche | Edvard Munch | [Commons file page](https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Friedrich_Nietzsche_-_MM.M.00254_-_Munch_Museum.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Edvard_Munch_-_Friedrich_Nietzsche_-_MM.M.00254_-_Munch_Museum.jpg/500px-Edvard_Munch_-_Friedrich_Nietzsche_-_MM.M.00254_-_Munch_Museum.jpg) |
+| confucius | Kano Michinobu | [Commons file page](https://commons.wikimedia.org/wiki/File:Portrait_of_Confucius_by_Michinobu_Kano.jpg) | [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain) | [Wikimedia CDN](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Portrait_of_Confucius_by_Michinobu_Kano.jpg/500px-Portrait_of_Confucius_by_Michinobu_Kano.jpg) |
+
+## Original idea illustrations
+
+The following conceptual illustrations are original vector artwork, created for Aporia and credited to Aporia.
+- ideas/absurdism.svg — Original conceptual artwork by Aporia.
+- ideas/anatta-no-self.svg — Original conceptual artwork by Aporia.
+- ideas/bad-faith.svg — Original conceptual artwork by Aporia.
+- ideas/categorical-imperative.svg — Original conceptual artwork by Aporia.
+- ideas/dao.svg — Original conceptual artwork by Aporia.
+- ideas/dependent-origination.svg — Original conceptual artwork by Aporia.
+- ideas/double-consciousness.svg — Original conceptual artwork by Aporia.
+- ideas/empiricism.svg — Original conceptual artwork by Aporia.
+- ideas/emptiness.svg — Original conceptual artwork by Aporia.
+- ideas/epicureanism.svg — Original conceptual artwork by Aporia.
+- ideas/eudaimonia.svg — Original conceptual artwork by Aporia.
+- ideas/existentialism.svg — Original conceptual artwork by Aporia.
+- ideas/feminist-philosophy.svg — Original conceptual artwork by Aporia.
+- ideas/free-will.svg — Original conceptual artwork by Aporia.
+- ideas/junzi.svg — Original conceptual artwork by Aporia.
+- ideas/li-ritual-propriety.svg — Original conceptual artwork by Aporia.
+- ideas/mencius-moral-sprouts.svg — Original conceptual artwork by Aporia.
+- ideas/mind-body-problem.svg — Original conceptual artwork by Aporia.
+- ideas/nihilism.svg — Original conceptual artwork by Aporia.
+- ideas/philosophical-skepticism.svg — Original conceptual artwork by Aporia.
+- ideas/platonic-forms.svg — Original conceptual artwork by Aporia.
+- ideas/rationalism.svg — Original conceptual artwork by Aporia.
+- ideas/ren.svg — Original conceptual artwork by Aporia.
+- ideas/social-contract.svg — Original conceptual artwork by Aporia.
+- ideas/socratic-questioning.svg — Original conceptual artwork by Aporia.
+- ideas/stoicism.svg — Original conceptual artwork by Aporia.
+- ideas/utilitarianism.svg — Original conceptual artwork by Aporia.
+- ideas/virtue-ethics.svg — Original conceptual artwork by Aporia.
+- ideas/wu-wei.svg — Original conceptual artwork by Aporia.
+- ideas/xunzi-human-nature.svg — Original conceptual artwork by Aporia.

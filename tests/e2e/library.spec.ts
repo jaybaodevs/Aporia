@@ -198,7 +198,7 @@ for (const [path, expected] of [
 ] as const) {
   test('Phase 3: expands each shelf to at least 30 fully generated entries at ' + path, async ({ page }) => {
     await page.goto(path);
-    const links = page.locator('.collection-page .entry-list a[href]');
+    const links = page.locator('.collection-page .entry-card h2 a[href]');
     const hrefs = await links.evaluateAll((elements) => elements.map((element) => (element as HTMLAnchorElement).getAttribute('href') ?? ''));
     expect(hrefs.length).toBeGreaterThanOrEqual(30);
     await expect(page.getByRole('link', { name: expected, exact: true })).toBeVisible();
@@ -242,4 +242,92 @@ test('uses current encyclopedia pages for feminist philosophy and the Buddhist n
   await expect(
     page.getByRole('link', { name: 'Stanford Encyclopedia of Philosophy: Buddha', exact: true }),
   ).toHaveAttribute('href', 'https://plato.stanford.edu/entries/buddha/');
+});
+
+test('shows distinct sourced CDN portraits and original artwork across both collections', async ({ page }) => {
+  for (const [path, selector, count] of [
+    ['/philosophers/', '.entry-artwork--portrait', 35],
+    ['/ideas/', '.entry-artwork--concept', 30],
+  ] as const) {
+    await page.goto(path);
+    const artwork = page.locator('.collection-page ' + selector);
+    await expect(artwork).toHaveCount(count);
+    const rows = await artwork.evaluateAll((figures) => figures.map((figure) => {
+      const image = figure.querySelector('img');
+      const credit = figure.querySelector('figcaption');
+      return {
+        src: image?.getAttribute('src') ?? '',
+        alt: image?.getAttribute('alt') ?? '',
+        credit: credit?.textContent?.trim() ?? '',
+        sourceHref: credit?.querySelector('a[href*="commons.wikimedia.org/wiki/File:"]')?.getAttribute('href') ?? '',
+        licenseHref: credit?.querySelector('.entry-artwork__license')?.getAttribute('href') ?? '',
+      };
+    }));
+
+    expect(rows.every((row) => row.alt.length > 0 && row.credit.length > 0)).toBe(true);
+    expect(new Set(rows.map((row) => row.src)).size).toBe(count);
+    if (path === '/philosophers/') {
+      expect(rows.every((row) => /^https:\/\/(thumb|upload)\.wikimedia\.org\//.test(row.src))).toBe(true);
+      expect(rows.every((row) => row.sourceHref.startsWith('https://commons.wikimedia.org/wiki/File:'))).toBe(true);
+      expect(rows.every((row) => row.licenseHref.startsWith('https://'))).toBe(true);
+    } else {
+      expect(rows.every((row) => row.src.startsWith('/images/ideas/'))).toBe(true);
+      expect(rows.every((row) => row.credit.includes('Original conceptual artwork by Aporia.'))).toBe(true);
+    }
+  }
+});
+
+test('shows image and attribution on philosopher and idea reading pages', async ({ page }) => {
+  for (const [path, kind, source] of [
+    ['/philosophers/socrates/', 'portrait', /^https:\/\/(thumb|upload)\.wikimedia\.org\//],
+    ['/ideas/nihilism/', 'concept', '/images/ideas/nihilism.svg'],
+  ] as const) {
+    await page.goto(path);
+    const artwork = page.locator('.reading-header .entry-artwork');
+    await expect(artwork).toHaveClass(new RegExp('entry-artwork--' + kind));
+    await expect(artwork.locator('img')).toHaveAttribute('alt', /.+/);
+    await expect(artwork.locator('figcaption')).toBeVisible();
+    await expect(artwork.locator('img')).toHaveAttribute('src', source);
+  }
+});
+
+test('shows original cover artwork for every library work and on work detail pages', async ({ page }) => {
+  await page.goto('/library/');
+  const covers = page.locator('.collection-page .entry-artwork--cover');
+  await expect(covers).toHaveCount(30);
+  await covers.locator('img').evaluateAll((images) => images.forEach((image) => {
+    (image as HTMLImageElement).loading = 'eager';
+  }));
+  await expect.poll(() => covers.locator('img').evaluateAll((images) =>
+    images.every((image) => (image as HTMLImageElement).naturalWidth > 0),
+  )).toBe(true);
+  const coverRows = await covers.evaluateAll((figures) => figures.map((figure) => ({
+    src: figure.querySelector('img')?.getAttribute('src') ?? '',
+    alt: figure.querySelector('img')?.getAttribute('alt') ?? '',
+    credit: figure.querySelector('figcaption')?.textContent?.trim() ?? '',
+    naturalWidth: (figure.querySelector('img') as HTMLImageElement | null)?.naturalWidth ?? 0,
+  })));
+  expect(coverRows.every((cover) => cover.src.startsWith('/images/works/'))).toBe(true);
+  expect(coverRows.every((cover) => cover.alt.length > 0 && cover.credit.includes('Original cover artwork by Aporia.'))).toBe(true);
+
+  await page.goto('/library/works/meditations/');
+  const detailCover = page.locator('.reading-header .entry-artwork--cover img');
+  await expect(detailCover).toHaveAttribute('alt', /.+/);
+  await expect.poll(() => detailCover.evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+});
+
+test('keeps collection artwork and credits within phone-width layouts', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+
+  for (const path of ['/philosophers/', '/ideas/']) {
+    await page.goto(path);
+    const artwork = page.locator('.collection-page .entry-artwork').first();
+    await expect(artwork.locator('img')).toHaveAttribute('alt', /.+/);
+    await expect(artwork.locator('.entry-artwork__credit')).toBeVisible();
+
+    const horizontalOverflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > window.innerWidth,
+    );
+    expect(horizontalOverflow).toBe(false);
+  }
 });

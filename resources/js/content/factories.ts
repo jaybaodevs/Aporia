@@ -5,6 +5,7 @@ import type {
   EntrySource,
 } from './library';
 import { gutenbergSource } from './references';
+import { ideaArtwork, philosopherArtwork, workArtwork } from './artwork';
 
 type PhilosopherInput = {
   slug: string;
@@ -20,6 +21,7 @@ export function makePhilosopher(input: PhilosopherInput): PhilosopherEntry {
   return {
     kind: 'philosopher',
     slug: input.slug,
+    artwork: philosopherArtwork({ slug: input.slug }),
     title: input.title,
     lifespan: input.lifespan,
     summary: input.summary,
@@ -44,6 +46,7 @@ export function makeIdea(input: IdeaInput): IdeaEntry {
   return {
     kind: 'idea',
     slug: input.slug,
+    artwork: ideaArtwork({ slug: input.slug }),
     title: input.title,
     summary: input.summary,
     sections: [
@@ -74,6 +77,7 @@ export function makeWork(input: WorkInput): WorkEntry {
   return {
     kind: 'work',
     slug: input.slug,
+    artwork: workArtwork(input.slug, input.title, input.author),
     title: input.title,
     author: input.author,
     ...(input.attribution ? { attribution: input.attribution } : {}),

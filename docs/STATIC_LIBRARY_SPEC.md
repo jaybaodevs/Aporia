@@ -2,6 +2,10 @@
 
 Approved 27 November 2026. This document is the current scope authority and supersedes conflicting Laravel, CMS, database, journal, and interactive-discovery plans for the present release. Those ideas may be reconsidered later only by explicit owner decision.
 
+## Owner-approved amendment — 27 November 2026
+
+The owner approved `docs/superpowers/specs/2026-11-27-supabase-content-admin-design.md` and its implementation plan. The public-facing product remains a static, read-only library, but content administration is now an approved extension: an invite-only owner editor stores versioned content in Supabase, private draft artwork is promoted on publication, and the build generates static public routes from published records. The original exclusions below remain as the release's history; the exclusions for owner administration, database publishing, and the related private owner authentication are superseded by this amendment. Public accounts, registration, and runtime public APIs remain excluded.
+
 ## Vision
 
 Aporia — The Pursuit of Understanding is an independent, English-language philosophy library. It helps readers discover and read carefully sourced introductions to philosophers, ideas, and philosophical works. Coverage can grow across traditions and history, with Nietzsche and existential questions as an editorial emphasis rather than an exclusive subject.
@@ -38,6 +42,10 @@ Build output contains a real index.html per route. Browsing and reading use norm
 ## Technical architecture
 
 Use the existing React 19, TypeScript 7, CSS, Node 24, Rollup 3 and Playwright setup. Build-time React rendering emits route-specific HTML under dist/; a small client bundle hydrates the same route for catalog search. Keep editorial content in typed source files within the project. Add no parser, routing framework, backend, or new package unless verification establishes a concrete need.
+
+Image-delivery decision approved during implementation: philosopher portraits use direct HTTPS thumbnail URLs from the Wikimedia image CDN; original idea illustrations remain bundled under public/images/ideas. Keep each portrait Commons source and rights metadata in typed content and show attribution on the page. Portrait delivery depends on Wikimedia availability.
+
+Work entries use original Aporia SVG cover artwork stored under public/images/works. This avoids broken external cover links while keeping title and author art available on static hosting.
 
 Render authored prose as plain text/React elements; never inject raw HTML. Keep source and reading URLs HTTPS. Validate route slugs, source URLs, and external-link protocols during the build. Do not put secrets or personal visitor data in the site.
 

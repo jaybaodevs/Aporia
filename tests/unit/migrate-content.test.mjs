@@ -1,0 +1,54 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { normalizeMigrationRecords, migrationAction, planHostedImport } from '../../scripts/migrate-content-core.mjs';
+
+const idea = {
+  kind: 'idea', slug: 'ren', title: 'Ren', summary: 'A relational ethical ideal.',
+  artwork: { kind: 'concept', src: '/images/ideas/ren.svg', alt: 'A gentle circle.', credit: 'Original conceptual artwork by Aporia.' },
+  sections: [{ heading: 'Context', paragraphs: ['A published paragraph.'] }],
+  sources: [{ label: 'Stanford Encyclopedia of Philosophy', href: 'https://plato.stanford.edu/entries/confucius/' }],
+};
+const quote = {
+  text: 'The unexamined life is not worth living.', speaker: 'Socrates, as represented by Plato',
+  work: 'Plato’s Apology', passage: '38a', translator: 'Benjamin Jowett', context: 'A contextual account.',
+  sourceHref: 'https://www.gutenberg.org/ebooks/1656',
+  artwork: { kind: 'portrait', src: '/images/socrates-bust.jpg', alt: 'A marble bust.', creator: 'Photographer', sourceTitle: 'Bust', license: 'CC BY 4.0', licenseHref: 'https://creativecommons.org/licenses/by/4.0/' },
+};
+
+test('preserves stable kind and slug identities while moving entry fields into payloads', () => {
+  const [record] = normalizeMigrationRecords([idea], quote);
+  assert.equal(record.kind, 'idea');
+  assert.equal(record.slug, 'ren');
+  assert.equal(record.payload.title, 'Ren');
+  assert.equal('kind' in record.payload, false);
+  assert.equal('slug' in record.payload, false);
+});
+
+test('imports the featured quote context and source as a separate typed record', () => {
+  const records = normalizeMigrationRecords([idea], quote);
+  const quoteRecord = records.find((record) => record.kind === 'featured_quote');
+  assert.equal(quoteRecord.payload.context, 'A contextual account.');
+  assert.equal(quoteRecord.payload.sourceHref, 'https://www.gutenberg.org/ebooks/1656');
+});
+
+test('does not create a duplicate version when identical published content exists', () => {
+  assert.equal(migrationAction({ status: 'published', payload: idea }, idea), 'skip');
+  assert.equal(migrationAction({ status: 'draft', payload: idea }, idea), 'publish_existing_draft');
+  assert.equal(migrationAction({ status: 'published', payload: { ...idea, summary: 'Older text.' } }, idea), 'save_new_draft');
+});
+
+test('refuses hosted import when it would replace dashboard-edited published content', () => {
+  const edited = { status: 'published', payload: { ...idea, title: 'Dashboard edit' } };
+  assert.deepEqual(planHostedImport(idea, [edited]), { action: 'conflict' });
+});
+
+test('refuses hosted import when an existing unpublished draft differs from the source', () => {
+  const edited = { ...idea, status: 'draft', payload: { ...idea, title: 'Dashboard draft' } };
+  assert.deepEqual(planHostedImport(idea, [edited]), { action: 'conflict' });
+});
+
+test('skips identical hosted publishes and resumes an identical interrupted draft', () => {
+  assert.deepEqual(planHostedImport(idea, [{ status: 'published', payload: idea }]), { action: 'skip' });
+  assert.deepEqual(planHostedImport(idea, [{ status: 'draft', payload: idea }]), { action: 'publish_existing_draft' });
+  assert.deepEqual(planHostedImport(idea, []), { action: 'save_new_draft' });
+});

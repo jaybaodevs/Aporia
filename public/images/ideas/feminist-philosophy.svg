@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="title">
+  <title id="title">Concept artwork for feminist philosophy</title>
+  <rect width="240" height="300" fill="#E6DDCC"/>
+  <path d="M15 16 H225 V284 H15 Z" fill="none" stroke="#B39A68" stroke-width="1.5"/>
+  <path d="M25 26 H215 V274 H25 Z" fill="none" stroke="#91754C" stroke-width=".8"/>
+  <path d="M102 48 H138 M120 38 V58" stroke="#B39A68" stroke-width="1.4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M48 206 Q120 168 192 206 V223 H48 Z M58 195 V121 L120 74 L182 121 V195" fill="none" stroke="#44362B" stroke-width="4"/><circle cx="83" cy="140" r="11" fill="#B39A68"/><circle cx="120" cy="121" r="11" fill="#642C30"/><circle cx="157" cy="140" r="11" fill="#91754C"/><path d="M68 180 Q83 151 97 180 M105 162 Q120 133 135 162 M143 180 Q157 151 172 180" fill="none" stroke="#44362B" stroke-width="4"/></g>
+  <path d="M80 250 H160 M110 258 H130" stroke="#91754C" stroke-width="1.4"/>
+</svg>

@@ -1,4 +1,5 @@
-﻿import {
+import EntryArtwork from './entry-artwork';
+import {
   entryHref,
   entryKindLabel,
   type LibraryEntry,
@@ -6,14 +7,22 @@
 
 type EntryListProps = {
   entries: LibraryEntry[];
+  showArtwork?: boolean;
 };
 
-export default function EntryList({ entries }: EntryListProps) {
+export default function EntryList({ entries, showArtwork = true }: EntryListProps) {
   return (
     <ul className="entry-list">
       {entries.map((entry) => (
         <li className="entry-list__item" key={entry.kind + ':' + entry.slug}>
-          <article className="entry-card">
+          <article
+            className={
+              showArtwork
+                ? 'entry-card entry-card--illustrated'
+                : 'entry-card'
+            }
+          >
+            {showArtwork && <EntryArtwork artwork={entry.artwork} />}
             <h2>
               <a href={entryHref(entry)}>{entry.title}</a>
             </h2>

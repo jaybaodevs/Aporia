@@ -1,6 +1,7 @@
 import { philosopherEntries } from './philosophers';
 import { ideaEntries } from './ideas';
 import { workEntries } from './works';
+import { ideaArtwork, philosopherArtwork, type ConceptArtwork, type CoverArtwork, type EntryArtwork, type PortraitArtwork, workArtwork } from './artwork';
 
 export type EntryKind = 'philosopher' | 'idea' | 'work';
 
@@ -24,15 +25,18 @@ type EntryBase = {
 
 export type PhilosopherEntry = EntryBase & {
   kind: 'philosopher';
+  artwork: PortraitArtwork;
   lifespan: string;
 };
 
 export type IdeaEntry = EntryBase & {
   kind: 'idea';
+  artwork: ConceptArtwork;
 };
 
 export type WorkEntry = EntryBase & {
   kind: 'work';
+  artwork: CoverArtwork;
   author: string;
   attribution?: string;
   originalTitle: string;
@@ -45,10 +49,31 @@ export type WorkEntry = EntryBase & {
 
 export type LibraryEntry = PhilosopherEntry | IdeaEntry | WorkEntry;
 
-export const libraryEntries: LibraryEntry[] = [
+export type FeaturedQuoteContent = {
+  text: string;
+  speaker: string;
+  work: string;
+  passage: string;
+  translator: string;
+  context: string;
+  sourceHref: string;
+  artwork: EntryArtwork;
+};
+
+export type PublishedContentInjection = {
+  entries: LibraryEntry[];
+  featuredQuote: FeaturedQuoteContent | null;
+};
+
+const injectedPublishedContent = typeof __APORIA_PUBLISHED_CONTENT__ === 'undefined'
+  ? null
+  : __APORIA_PUBLISHED_CONTENT__;
+
+const staticLibraryEntries: LibraryEntry[] = [
   {
     kind: 'philosopher',
     slug: 'friedrich-nietzsche',
+    artwork: philosopherArtwork({ slug: 'friedrich-nietzsche' }),
     title: 'Friedrich Nietzsche',
     lifespan: '1844–1900',
     summary:
@@ -79,6 +104,7 @@ export const libraryEntries: LibraryEntry[] = [
   {
     kind: 'idea',
     slug: 'nihilism',
+    artwork: ideaArtwork({ slug: 'nihilism' }),
     title: 'Nihilism',
     summary:
       'A family of views about value, knowledge, or meaning; its different senses should not be treated as one settled doctrine.',
@@ -112,6 +138,7 @@ export const libraryEntries: LibraryEntry[] = [
   {
     kind: 'work',
     slug: 'thus-spoke-zarathustra',
+    artwork: workArtwork('thus-spoke-zarathustra', 'Thus Spoke Zarathustra', 'Friedrich Nietzsche'),
     title: 'Thus Spoke Zarathustra',
     author: 'Friedrich Nietzsche',
     originalTitle: 'Also sprach Zarathustra',
@@ -152,6 +179,7 @@ export const libraryEntries: LibraryEntry[] = [
   {
     kind: 'philosopher',
     slug: 'confucius',
+    artwork: philosopherArtwork({ slug: 'confucius' }),
     title: 'Confucius',
     lifespan: 'trad. 551–479 BCE',
     summary:
@@ -182,6 +210,7 @@ export const libraryEntries: LibraryEntry[] = [
   {
     kind: 'idea',
     slug: 'ren',
+    artwork: ideaArtwork({ slug: 'ren' }),
     title: 'Ren (仁)',
     summary:
       'A virtue discussed in the Analects and often rendered as benevolence, with a meaning expressed in context.',
@@ -211,6 +240,7 @@ export const libraryEntries: LibraryEntry[] = [
   {
     kind: 'work',
     slug: 'analects',
+    artwork: workArtwork('analects', 'The Analects', 'Confucius'),
     title: 'The Analects',
     author: 'Confucius',
     attribution: 'Traditionally associated with Confucius',
@@ -253,6 +283,31 @@ export const libraryEntries: LibraryEntry[] = [
   ...ideaEntries,
   ...workEntries,
 ];
+
+export const libraryEntries: LibraryEntry[] = injectedPublishedContent?.entries ?? staticLibraryEntries;
+
+const staticFeaturedQuote: FeaturedQuoteContent = {
+  text: 'The unexamined life is not worth living.',
+  speaker: 'Socrates, as represented by Plato',
+  work: 'Plato’s Apology',
+  passage: '38a',
+  translator: 'Benjamin Jowett',
+  context: 'In the dialogue’s courtroom setting, Socrates defends a life spent questioning himself and others. This is Plato’s literary account, not a verified transcript of the historical trial.',
+  sourceHref: 'https://www.gutenberg.org/ebooks/1656',
+  artwork: {
+    kind: 'portrait',
+    src: '/images/socrates-bust.jpg',
+    alt: 'A marble bust identified as Socrates, photographed at the Vatican Museums.',
+    creator: 'Joseolgon',
+    sourceTitle: 'Bust of Socrates · Vatican Museums',
+    license: 'CC BY 4.0',
+    licenseHref: 'https://creativecommons.org/licenses/by/4.0/',
+  },
+};
+
+export const featuredQuote: FeaturedQuoteContent | null = injectedPublishedContent
+  ? injectedPublishedContent.featuredQuote
+  : staticFeaturedQuote;
 
 export function entryHref(entry: LibraryEntry): string {
   if (entry.kind === 'philosopher') return '/philosophers/' + entry.slug + '/';

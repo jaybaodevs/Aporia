@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="title">
+  <title id="title">Concept artwork for ren</title>
+  <rect width="240" height="300" fill="#E6DDCC"/>
+  <path d="M15 16 H225 V284 H15 Z" fill="none" stroke="#B39A68" stroke-width="1.5"/>
+  <path d="M25 26 H215 V274 H25 Z" fill="none" stroke="#91754C" stroke-width=".8"/>
+  <path d="M102 48 H138 M120 38 V58" stroke="#B39A68" stroke-width="1.4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M55 165 C75 132 97 132 120 165 C143 132 165 132 185 165 C166 205 145 218 120 223 C95 218 74 205 55 165 Z" fill="none" stroke="#642C30" stroke-width="5"/><circle cx="83" cy="111" r="23" fill="none" stroke="#44362B" stroke-width="4"/><circle cx="157" cy="111" r="23" fill="none" stroke="#44362B" stroke-width="4"/><path d="M106 126 Q120 138 134 126" fill="none" stroke="#91754C" stroke-width="4"/><circle cx="120" cy="174" r="8" fill="#B39A68"/></g>
+  <path d="M80 250 H160 M110 258 H130" stroke="#91754C" stroke-width="1.4"/>
+</svg>

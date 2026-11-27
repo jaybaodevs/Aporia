@@ -174,13 +174,10 @@ test('shows the attributed full-screen Socrates quote and locally served credite
   await expect(section).toBeVisible();
   await expect(section.getByRole('blockquote')).toContainText('The unexamined life is not worth living.');
   await expect(section.getByText('Socrates, as represented by Plato', { exact: true })).toBeVisible();
-  await expect(section.getByText(/Apology 38a.*Benjamin Jowett/i)).toBeVisible();
-  await expect(section.getByText('At the trial', { exact: true })).toBeVisible();
-  await expect(section.getByRole('link', { name: 'Learn more' })).toHaveAttribute('href', '/philosophers/socrates/');
-  await expect(section.getByRole('link', { name: 'Joseolgon', exact: true })).toHaveAttribute(
-    'href',
-    'https://commons.wikimedia.org/wiki/File:Bust_of_Socrates.jpg',
-  );
+  await expect(section.getByText(/Apology.*38a.*Benjamin Jowett/i)).toBeVisible();
+  await expect(section.getByText('Context', { exact: true })).toBeVisible();
+  await expect(section.getByRole('link', { name: 'Read the cited source' })).toHaveAttribute('href', 'https://www.gutenberg.org/ebooks/1656');
+  await expect(section.getByText(/Photo by Joseolgon/)).toBeVisible();
   await expect(section.getByRole('link', { name: 'CC BY 4.0', exact: true })).toHaveAttribute(
     'href',
     'https://creativecommons.org/licenses/by/4.0/',
@@ -202,7 +199,7 @@ test('keeps the quote spotlight readable and unclipped on a phone', async ({ pag
   const section = page.locator('.quote-spotlight');
   await expect(section).toBeVisible();
   await expect(section.getByRole('blockquote')).toBeVisible();
-  await expect(section.getByRole('link', { name: 'Learn more' })).toBeVisible();
+  await expect(section.getByRole('link', { name: 'Read the cited source' })).toBeVisible();
 
   const layout = await section.evaluate((element) => {
     const image = element.querySelector('img')?.getBoundingClientRect();

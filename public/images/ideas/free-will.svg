@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="title">
+  <title id="title">Concept artwork for free will</title>
+  <rect width="240" height="300" fill="#E6DDCC"/>
+  <path d="M15 16 H225 V284 H15 Z" fill="none" stroke="#B39A68" stroke-width="1.5"/>
+  <path d="M25 26 H215 V274 H25 Z" fill="none" stroke="#91754C" stroke-width=".8"/>
+  <path d="M102 48 H138 M120 38 V58" stroke="#B39A68" stroke-width="1.4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><circle cx="120" cy="81" r="11" fill="#642C30"/><path d="M120 93 V132 M120 132 L65 185 M120 132 V185 M120 132 L175 185 M65 185 V223 M120 185 V223 M175 185 V223 M49 223 H81 M104 223 H136 M159 223 H191" fill="none" stroke="#44362B" stroke-width="5"/><circle cx="65" cy="185" r="8" fill="#B39A68"/><circle cx="120" cy="185" r="8" fill="#91754C"/><circle cx="175" cy="185" r="8" fill="#642C30"/></g>
+  <path d="M80 250 H160 M110 258 H130" stroke="#91754C" stroke-width="1.4"/>
+</svg>

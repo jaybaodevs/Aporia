@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="title">
+  <title id="title">Concept artwork for mencius moral sprouts</title>
+  <rect width="240" height="300" fill="#E6DDCC"/>
+  <path d="M15 16 H225 V284 H15 Z" fill="none" stroke="#B39A68" stroke-width="1.5"/>
+  <path d="M25 26 H215 V274 H25 Z" fill="none" stroke="#91754C" stroke-width=".8"/>
+  <path d="M102 48 H138 M120 38 V58" stroke="#B39A68" stroke-width="1.4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M51 199 H189 M67 199 C68 170 67 150 67 133 M103 199 C104 170 103 142 103 116 M141 199 C137 173 140 149 141 132 M177 199 C170 175 175 148 174 116" fill="none" stroke="#44362B" stroke-width="5"/><path d="M67 153 Q41 139 48 121 Q68 127 67 153 Z M67 141 Q87 123 88 105 Q65 112 67 141 Z M103 140 Q81 126 84 105 Q105 114 103 140 Z M103 132 Q127 119 127 98 Q104 105 103 132 Z M141 152 Q118 137 121 117 Q145 125 141 152 Z M141 142 Q164 128 164 108 Q142 116 141 142 Z M174 139 Q154 126 158 105 Q178 114 174 139 Z M174 132 Q196 117 194 98 Q173 108 174 132 Z" fill="#91754C"/></g>
+  <path d="M80 250 H160 M110 258 H130" stroke="#91754C" stroke-width="1.4"/>
+</svg>

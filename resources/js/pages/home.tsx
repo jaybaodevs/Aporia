@@ -1,6 +1,6 @@
 import EntryList from '../components/entry-list';
 import QuoteSpotlight from '../components/quote-spotlight';
-import { libraryEntries } from '../content/library';
+import { featuredQuote, libraryEntries } from '../content/library';
 
 const shelves = [
   {
@@ -60,7 +60,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <QuoteSpotlight />
+      {featuredQuote && <QuoteSpotlight quote={featuredQuote} />}
 
       <section className="shelves-section page-frame" aria-labelledby="shelves-title">
         <div className="section-heading">
@@ -90,7 +90,7 @@ export default function HomePage() {
             Search all entries
           </a>
         </div>
-        <EntryList entries={libraryEntries.slice(0, 6)} />
+        <EntryList entries={libraryEntries.slice(0, 6)} showArtwork={false} />
       </section>
 
       <section className="closing-section page-frame" aria-labelledby="closing-title">

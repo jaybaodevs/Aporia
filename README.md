@@ -1,41 +1,68 @@
 # Aporia — The Pursuit of Understanding
 
-Aporia is an independent English-language philosophy library for exploring philosophers, ideas, and works. The current release is a static React site with source-backed content.
+Aporia is an English-language philosophy library with a static public site and an invite-only Supabase content editor. The public site is generated at build time from published records; it does not query Supabase at runtime.
 
-## Run the preview
+## Requirements
 
-Requirements: Node.js 24 and npm 11. Microsoft Edge is used by browser checks.
+Node.js 24, npm 11, Docker Desktop, and Microsoft Edge for Playwright checks.
+
+## Local development
+
+Install dependencies and start the local Supabase stack:
 
 ~~~powershell
 npm ci --ignore-scripts
-npm run dev
+npx supabase start
 ~~~
 
-Open http://127.0.0.1:4173. The dev command builds the static site and serves it locally. Stop it with Ctrl+C.
+Import the authored catalog into the local database. This command refuses non-loopback project URLs and is safe to run again; identical published records are skipped.
 
-## Checks
+~~~powershell
+npm run migrate:content
+~~~
+
+To import the same validated catalog into the approved hosted `aporia` project, set its URL and **publishable** key from Supabase Project Settings > API Keys in PowerShell, then run the separate hosted importer. It verifies the project URL and owner claim, masks the password prompt, previews the record counts, and requires an explicit confirmation phrase. It uses owner-scoped database RPCs, never a service-role key. The import publishes records in Supabase; it does not deploy the site.
+
+~~~powershell
+$env:APORIA_HOSTED_SUPABASE_URL = "https://jyiewaqbmlcflpblunph.supabase.co"
+$env:APORIA_HOSTED_SUPABASE_PUBLISHABLE_KEY = "sb_publishable_paste-your-project-key"
+npm run migrate:content:hosted
+Remove-Item Env:APORIA_HOSTED_SUPABASE_URL
+Remove-Item Env:APORIA_HOSTED_SUPABASE_PUBLISHABLE_KEY
+~~~
+
+The importer will ask for the invited owner's email and password; the password is masked and is not saved. Re-running skips records whose latest published payload already matches.
+
+To build the public pages from local Supabase and serve them, use:
+
+~~~powershell
+npm run dev:supabase
+~~~
+
+Open http://127.0.0.1:4173. `npm run dev` deliberately builds from the typed source catalog for local preview. `npm run dev:supabase` builds against local Supabase. Stop the server with Ctrl+C.
+
+The local admin route is `/admin/`. It requires a Supabase Auth user whose trusted app metadata contains `role: owner`; there is no signup form. E2E tests create and remove temporary owner fixtures automatically.
+
+## Verification
 
 ~~~powershell
 npm run typecheck
+npm run test:unit
+npm run test:db
+$env:APORIA_CONTENT_SOURCE = "static"
 npm run build
-npm run test:e2e
+npm run test:e2e -- --workers=1
+npm run test:publish-local
 ~~~
 
-The project uses the pinned React 19, TypeScript 7, and Rollup 3 toolchain. The current build has no backend, database, CMS, login, or visitor-data collection. Content edits require rebuilding the site.
+The E2E runner builds from local published Supabase content. The publish smoke test verifies owner publication, private-to-public image promotion, and anonymous denial for private draft media. Both require the local Docker-backed Supabase stack.
 
-## Build for static hosting
+## Build and hosting
 
-npm run build writes the production site to the dist directory. Routes and assets are root-relative, so deploy at the domain root; a subdirectory deployment needs a base-path adjustment.
+`npm run build` writes route-specific HTML to `dist/` and requires both `APORIA_SUPABASE_URL` and `APORIA_SUPABASE_PUBLISHABLE_KEY`; it loads and validates published Supabase records. Missing hosted settings fail the build instead of silently using the checked-in catalog. `npm run dev` explicitly selects static source for local preview. Only the publishable key is used in the browser bundle. The service key and optional `VERCEL_DEPLOY_HOOK` are server-side settings and must never be added to public build variables.
 
-## Deploy to Vercel
+The root `vercel.json` builds with `npm run build` and publishes `dist/`. The hosted `aporia` project has all eight migrations and 96 published catalog records. No Vercel hook or deployment is configured. See `.env.example` for public build variable names and `supabase/functions/.env.example` for the Edge Function hook name.
 
-The root vercel.json sets the build command to npm run build and the output directory to dist. Import the GitHub repository into Vercel; the project has not been deployed yet.
+## Product scope
 
-## Scope and plans
-
-- The current catalog contains 35 philosophers, 30 ideas, and 30 works, plus one sourced homepage quote spotlight.
-- docs/STATIC_LIBRARY_SPEC.md is the current scope and architecture authority.
-- docs/DESIGN.md and docs/CONTENT_GUIDELINES.md define the approved visual and editorial direction.
-- docs/superpowers/plans/2026-11-27-content-expansion-and-quote-spotlight.md records this completed phase.
-- The next roadmap phase is editorial and accessibility refinement. Vercel is selected for you to import this repository and deploy.
-- The former Laravel/CMS/database proposal is deferred for the current static release.
+The catalog contains 35 philosophers, 30 ideas, 30 works, and one featured quote. The public visual direction and editorial/rights rules remain in `docs/DESIGN.md` and `docs/CONTENT_GUIDELINES.md`. The original static-only release specification is preserved with the owner-approved Supabase admin amendment in `docs/STATIC_LIBRARY_SPEC.md`.

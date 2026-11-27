@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="title">
+  <title id="title">Concept artwork for double consciousness</title>
+  <rect width="240" height="300" fill="#E6DDCC"/>
+  <path d="M15 16 H225 V284 H15 Z" fill="none" stroke="#B39A68" stroke-width="1.5"/>
+  <path d="M25 26 H215 V274 H25 Z" fill="none" stroke="#91754C" stroke-width=".8"/>
+  <path d="M102 48 H138 M120 38 V58" stroke="#B39A68" stroke-width="1.4"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M112 88 C79 77 53 104 57 143 C60 165 75 178 92 184 L83 207 L120 198 M128 88 C161 77 187 104 183 143 C180 165 165 178 148 184 L157 207 L120 198" fill="none" stroke="#44362B" stroke-width="5"/><path d="M120 80 V217" stroke="#642C30" stroke-width="3" stroke-dasharray="5 8"/><circle cx="91" cy="137" r="7" fill="#B39A68"/><circle cx="149" cy="137" r="7" fill="#91754C"/></g>
+  <path d="M80 250 H160 M110 258 H130" stroke="#91754C" stroke-width="1.4"/>
+</svg>

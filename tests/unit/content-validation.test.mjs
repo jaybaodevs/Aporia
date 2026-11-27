@@ -1,0 +1,134 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { validateArtworkUpload, validateContentPayload } from '../../resources/js/content/admin-content.ts';
+
+const ideaPayload = {
+  title: 'Ren',
+  summary: 'A virtue discussed in the Analects.',
+  artwork: { kind: 'concept', src: '/images/ideas/ren.svg', alt: 'Two forms joined by space.', credit: 'Original conceptual artwork by Aporia.' },
+  sections: [{ heading: 'Meaning', paragraphs: ['Ren is expressed in context.'] }],
+  sources: [{ label: 'Stanford Encyclopedia of Philosophy: Confucius', href: 'https://plato.stanford.edu/entries/confucius/' }],
+};
+
+const workPayload = {
+  ...ideaPayload,
+  artwork: { kind: 'cover', src: '/images/works/analects.svg', alt: 'Original cover.', credit: 'Original cover artwork by Aporia.' },
+  author: 'Confucius',
+  originalTitle: 'Lunyu',
+  compositionDate: 'Compiled over time',
+  translator: 'James Legge',
+  readingHref: 'https://www.gutenberg.org/ebooks/3330',
+  readingLabel: 'Read the Legge translation at Project Gutenberg',
+  rightsNote: 'Public-domain status depends on jurisdiction and translation.',
+};
+
+const quotePayload = {
+  text: 'The unexamined life is not worth living.',
+  speaker: 'Socrates, as represented by Plato',
+  work: 'Apology',
+  passage: '38a',
+  translator: 'Benjamin Jowett',
+  context: 'Plato presents this statement in the dialogue’s courtroom setting.',
+  sourceHref: 'https://www.gutenberg.org/ebooks/1656',
+};
+
+const philosopherPayload = {
+  ...ideaPayload,
+  artwork: {
+    kind: 'portrait',
+    src: 'https://upload.wikimedia.org/wikipedia/commons/portrait.jpg',
+    alt: 'Portrait of Confucius.',
+    creator: 'Kano Michinobu',
+    sourceTitle: 'Portrait of Confucius by Michinobu Kano.jpg',
+    license: 'Public domain',
+    licenseHref: 'https://creativecommons.org/publicdomain/mark/1.0/',
+  },
+  lifespan: 'trad. 551–479 BCE',
+};
+
+test('accepts a sourced idea with structured prose and credited artwork', () => {
+  assert.deepEqual(validateContentPayload('idea', 'ren', ideaPayload), []);
+});
+
+test('requires verified life dates and complete portrait attribution for philosophers', () => {
+  assert.deepEqual(validateContentPayload('philosopher', 'confucius', philosopherPayload), []);
+  const { lifespan, ...incomplete } = philosopherPayload;
+  incomplete.artwork = { ...philosopherPayload.artwork, creator: '' };
+  const issues = validateContentPayload('philosopher', 'confucius', incomplete);
+  assert.ok(issues.some(({ code }) => code === 'lifespan.required'));
+  assert.ok(issues.some(({ code }) => code === 'artwork.credit_required'));
+});
+
+test('rejects malformed slugs and entries without sources', () => {
+  const issues = validateContentPayload('idea', 'Ren!', { ...ideaPayload, sources: [] });
+  assert.ok(issues.some(({ code }) => code === 'slug.invalid'));
+  assert.ok(issues.some(({ code }) => code === 'sources.required'));
+});
+
+test('rejects non-HTTPS citations and malformed sections', () => {
+  const issues = validateContentPayload('idea', 'ren', {
+    ...ideaPayload,
+    sections: [{ heading: '', paragraphs: [] }],
+    sources: [{ label: 'Reference', href: 'javascript:alert(1)' }],
+  });
+  assert.ok(issues.some(({ code }) => code === 'sections.invalid'));
+  assert.ok(issues.some(({ code }) => code === 'sources.href_https'));
+});
+
+test('rejects unsafe artwork URLs while allowing project-local artwork', () => {
+  const unsafe = validateContentPayload('idea', 'ren', {
+    ...ideaPayload,
+    artwork: { ...ideaPayload.artwork, src: 'javascript:alert(1)' },
+  });
+  assert.ok(unsafe.some(({ code }) => code === 'artwork.src_invalid'));
+  assert.deepEqual(validateContentPayload('idea', 'ren', ideaPayload), []);
+});
+
+test('allows credited private media drafts but rejects them in public content', () => {
+  const privateDraft = {
+    ...ideaPayload,
+    artwork: {
+      ...ideaPayload.artwork,
+      src: '',
+      storageBucket: 'content-drafts',
+      storagePath: 'drafts/10000000-0000-4000-8000-000000000001/ren/01234567-89ab-cdef-0123-456789abcdef.png',
+      creator: 'Aporia',
+      sourceTitle: 'Original test image',
+      license: 'CC BY 4.0',
+      licenseHref: 'https://creativecommons.org/licenses/by/4.0/',
+    },
+  };
+  assert.deepEqual(validateContentPayload('idea', 'ren', privateDraft, { allowPrivateMedia: true }), []);
+  assert.ok(validateContentPayload('idea', 'ren', privateDraft).some(({ code }) => code === 'artwork.private_media_unpublished'));
+  const unsafe = structuredClone(privateDraft);
+  unsafe.artwork.storagePath = 'drafts/../public/cover.svg';
+  assert.ok(validateContentPayload('idea', 'ren', unsafe, { allowPrivateMedia: true }).some(({ code }) => code === 'artwork.private_path_invalid'));
+});
+
+test('allows only non-empty JPEG, PNG, and WebP uploads up to 10 MB', () => {
+  assert.equal(validateArtworkUpload({ type: 'image/png', size: 256 }), null);
+  assert.equal(validateArtworkUpload({ type: 'image/svg+xml', size: 256 }), 'artwork.file_type_invalid');
+  assert.equal(validateArtworkUpload({ type: 'image/jpeg', size: 10 * 1024 * 1024 + 1 }), 'artwork.file_size_invalid');
+  assert.equal(validateArtworkUpload({ type: 'image/webp', size: 0 }), 'artwork.file_size_invalid');
+});
+
+test('requires author, edition, and rights details for works', () => {
+  const { author, originalTitle, compositionDate, translator, readingHref, readingLabel, rightsNote, ...incomplete } = workPayload;
+  const issues = validateContentPayload('work', 'analects', incomplete);
+  for (const code of ['author.required', 'originalTitle.required', 'compositionDate.required', 'translator.required', 'readingHref.https', 'readingLabel.required', 'rightsNote.required']) {
+    assert.ok(issues.some((issue) => issue.code === code), 'missing issue ' + code);
+  }
+});
+
+test('requires quote speaker, source, translation, and context', () => {
+  const issues = validateContentPayload('featured_quote', 'home-quote', {
+    ...quotePayload,
+    speaker: '',
+    sourceHref: '/local-source',
+    translator: '',
+    context: '',
+  });
+  for (const code of ['speaker.required', 'sourceHref.https', 'translator.required', 'context.required']) {
+    assert.ok(issues.some((issue) => issue.code === code), 'missing issue ' + code);
+  }
+});
