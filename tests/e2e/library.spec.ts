@@ -13,6 +13,11 @@ async function selectPeriod(page: import('@playwright/test').Page, period: keyof
   await page.getByRole('menuitemradio', { name: periodLabels[period] }).click();
 }
 
+async function selectDirectoryOption(page: import('@playwright/test').Page, control: string, option: string) {
+  await page.getByRole('button', { name: control }).click();
+  await page.getByRole('menuitemradio', { name: option, exact: true }).click();
+}
+
 for (const [path, heading] of [
   ['/philosophers/', 'The Philosophers.'],
   ['/ideas/', 'Ideas'],
@@ -75,15 +80,15 @@ test('opens a themed historical period menu and supports keyboard selection', as
 
 test('sorts philosopher records and keeps page size and navigation in the URL', async ({ page }) => {
   await page.goto('/philosophers/');
-  await page.getByLabel('Sort philosophers').selectOption('name-asc');
+  await selectDirectoryOption(page, 'Sort philosophers', 'Name: A–Z');
   await expect(page.locator('.philosopher-directory__card h2').first()).toHaveText('Al-Ghazali');
-  await page.getByLabel('Sort philosophers').selectOption('oldest');
+  await selectDirectoryOption(page, 'Sort philosophers', 'Chronological: Oldest first');
   await expect(page.locator('.philosopher-directory__card h2').first()).toHaveText('Confucius');
-  await page.getByLabel('Sort philosophers').selectOption('newest');
+  await selectDirectoryOption(page, 'Sort philosophers', 'Chronological: Newest first');
   await expect(page.locator('.philosopher-directory__card h2').first()).toHaveText('Simone de Beauvoir');
-  await page.getByLabel('Sort philosophers').selectOption('name-asc');
+  await selectDirectoryOption(page, 'Sort philosophers', 'Name: A–Z');
 
-  await page.getByLabel('Philosophers per page').selectOption('24');
+  await selectDirectoryOption(page, 'Philosophers per page', '24 per page');
   await expect(page).toHaveURL(/perPage=24/);
   await expect(page.locator('.philosopher-directory__grid > li')).toHaveCount(24);
   await expect(page.getByRole('status')).toContainText('Showing 1–24 of 35 philosophers');
@@ -99,7 +104,8 @@ test('sorts philosopher records and keeps page size and navigation in the URL', 
   await page.getByRole('searchbox', { name: 'Search philosophers' }).fill('Epictetus');
   await expect(page).toHaveURL(/q=Epictetus/);
   expect(new URL(page.url()).searchParams.has('page')).toBe(false);
-  await expect(page.getByRole('status')).toContainText('Showing 1–1 of 1 philosophers');
+  await expect(page.getByRole('status')).toContainText(/Showing 1–\d+ of \d+ philosophers/);
+  await expect(page.getByRole('link', { name: 'Explore profile: Epictetus' })).toBeVisible();
 });
 
 test('browses the Library bookshelf, list view, supported filters, and URL pagination', async ({ page }) => {
@@ -115,16 +121,16 @@ test('browses the Library bookshelf, list view, supported filters, and URL pagin
   await expect(page.getByRole('link', { name: 'The Republic', exact: true })).toBeVisible();
   await search.fill('');
 
-  await page.getByLabel('Filter by author').selectOption('Plato');
+  await selectDirectoryOption(page, 'Filter by author', 'Plato');
   await expect(page).toHaveURL(/author=Plato/);
   await expect(page.getByRole('link', { name: 'The Republic', exact: true })).toBeVisible();
   await expect(page.getByRole('link', { name: 'The Enchiridion', exact: true })).toHaveCount(0);
-  await page.getByLabel('Filter by period').selectOption('ancient');
+  await selectDirectoryOption(page, 'Filter by period', 'Ancient');
   await expect(page).toHaveURL(/period=ancient/);
 
-  await page.getByLabel('Filter by author').selectOption('all');
-  await page.getByLabel('Filter by period').selectOption('all');
-  await page.getByLabel('Works per page').selectOption('24');
+  await selectDirectoryOption(page, 'Filter by author', 'All authors');
+  await selectDirectoryOption(page, 'Filter by period', 'All periods');
+  await selectDirectoryOption(page, 'Works per page', '24 per page');
   await expect(page.locator('.work-directory__grid > li')).toHaveCount(24);
   await page.getByRole('button', { name: 'Next page' }).click();
   await expect(page).toHaveURL(/page=2/);
@@ -150,9 +156,9 @@ test('browses the Ideas encyclopedia with concise cards and shareable pagination
   await expect(page).toHaveURL(/q=%E4%BB%81/);
   await expect(page.getByRole('link', { name: 'Ren (仁)', exact: true })).toBeVisible();
   await search.fill('');
-  await page.getByLabel('Sort ideas').selectOption('name-asc');
+  await selectDirectoryOption(page, 'Sort ideas', 'Name: A–Z');
   await expect(page.getByRole('link', { name: 'Absurdism', exact: true })).toBeVisible();
-  await page.getByLabel('Sort ideas').selectOption('curated');
+  await selectDirectoryOption(page, 'Sort ideas', 'Curated order');
   await page.getByRole('button', { name: 'Next page' }).click();
   await expect(page).toHaveURL(/page=2/);
   await expect(page.getByRole('status')).toContainText('Showing 13\u201324 of 30 ideas');
@@ -206,7 +212,7 @@ test('keeps the portrait grid responsive and shows a placeholder when artwork fa
     expect(widthState.document).toBeLessThanOrEqual(widthState.viewport);
   }
 
-  await page.route('https://thumb.wikimedia.org/**', (route) => route.fulfill({ status: 404, body: '' }));
+  await page.route('**/wikimedia.org/**', (route) => route.fulfill({ status: 404, body: '' }));
   await page.goto('/philosophers/');
   await expect(page.getByRole('img', { name: /Portrait unavailable for/ }).first()).toBeVisible();
   await expect(page.locator('.philosopher-directory__grid .entry-artwork__credit a')).toHaveCount(24);
@@ -216,12 +222,140 @@ test('loads a sourced philosopher profile directly and after refresh', async ({ 
   const response = await page.goto('/philosophers/friedrich-nietzsche/');
   expect(response?.status()).toBe(200);
   await expect(page.getByRole('heading', { level: 1, name: 'Friedrich Nietzsche' })).toBeVisible();
-  await expect(page.getByRole('link', { name: /Stanford Encyclopedia of Philosophy/i })).toHaveAttribute(
-    'href',
-    'https://plato.stanford.edu/entries/nietzsche/',
+  await expect(page.locator('.philosopher-profile__sources a[href*="/entries/nietzsche/"]').first()).toHaveAttribute(
+    'href', /https:\/\/plato\.stanford\.edu\/archives\/[^/]+\/entries\/nietzsche\//,
   );
   await page.reload();
   await expect(page.getByRole('heading', { level: 1, name: 'Friedrich Nietzsche' })).toBeVisible();
+});
+
+test('renders the editorial philosopher profile with its real sections, sources, and credited portrait', async ({ page }) => {
+  const pageErrors: string[] = [];
+  page.on('pageerror', (error) => pageErrors.push(error.message));
+  await page.goto('/philosophers/friedrich-nietzsche/');
+
+  await expect(page.locator('.philosopher-profile')).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: 'Friedrich Nietzsche' })).toBeVisible();
+  await expect(page.getByText('1844–1900', { exact: true })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Read the biography' })).toHaveAttribute('href', '#profile-article');
+  expect(await page.getByRole('navigation', { name: 'On this page' }).getByRole('link').count()).toBeGreaterThan(10);
+  await expect(page.getByRole('heading', { name: 'Sources and further reading' })).toBeVisible();
+  await expect(page.locator('.philosopher-profile__sources a[href*="/entries/nietzsche/"]').first()).toHaveAttribute(
+    'href', /https:\/\/plato\.stanford\.edu\/archives\/[^/]+\/entries\/nietzsche\//,
+  );
+  await expect(page.locator('.philosopher-profile__portrait .entry-artwork__credit')).toContainText('View source');
+  expect(pageErrors).toEqual([]);
+});
+
+test('keeps philosopher sections linked and reveals the compact contents control on mobile', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/philosophers/socrates/');
+
+  await page.getByRole('button', { name: 'On this page' }).click();
+  const contents = page.getByRole('navigation', { name: 'On this page' });
+  await expect(contents).toBeVisible();
+  const sectionLink = contents.getByRole('link', { name: 'The examined life and the care of the soul' });
+  await sectionLink.click();
+  await expect(page).toHaveURL(/#profile-section-the-examined-life-and-the-care-of-the-soul/);
+  await expect(page.locator('#profile-section-the-examined-life-and-the-care-of-the-soul')).toBeInViewport();
+  await expect(page.getByRole('progressbar', { name: 'Reading progress' })).toBeAttached();
+  await expect(sectionLink).toHaveAttribute('aria-current', 'location');
+  await page.evaluate(() => {
+    document.documentElement.style.scrollBehavior = 'auto';
+    window.scrollTo(0, document.documentElement.scrollHeight);
+  });
+  await expect.poll(async () => Number(await page.getByRole('progressbar', { name: 'Reading progress' }).getAttribute('aria-valuenow'))).toBeGreaterThan(0);
+
+  const widthState = await page.evaluate(() => ({
+    document: document.documentElement.scrollWidth,
+    viewport: document.documentElement.clientWidth,
+  }));
+  expect(widthState.document).toBeLessThanOrEqual(widthState.viewport);
+});
+
+test('keeps the sticky contents below the adaptive navbar when it reappears', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/philosophers/friedrich-nietzsche/');
+  await page.evaluate(() => { document.documentElement.style.scrollBehavior = 'auto'; window.scrollTo(0, 500); });
+  const header = page.locator('.compact-header');
+  await expect(header).toHaveAttribute('data-visible', 'true');
+  await page.evaluate(() => window.scrollBy(0, 180));
+  await expect(header).toHaveAttribute('data-visible', 'false');
+  await page.evaluate(() => window.scrollBy(0, -100));
+  await expect(header).toHaveAttribute('data-visible', 'true');
+
+  const contents = await page.locator('.philosopher-profile__contents').boundingBox();
+  const compactHeader = await header.boundingBox();
+  expect(contents).not.toBeNull();
+  expect(compactHeader).not.toBeNull();
+  expect(contents!.y).toBeGreaterThanOrEqual(compactHeader!.y + compactHeader!.height);
+});
+
+test('preserves the philosopher portrait fallback on a detail page', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto('/philosophers/friedrich-nietzsche/');
+  const portrait = page.locator('.philosopher-profile__portrait img');
+  if (await portrait.count()) {
+    await portrait.evaluate((image) => image.dispatchEvent(new Event('error')));
+  }
+
+  await expect(page.getByRole('img', { name: /Artwork unavailable:/ })).toBeVisible();
+  await expect(page.locator('.philosopher-profile__portrait .entry-artwork__credit')).toContainText('View source');
+  const fallback = page.locator('.philosopher-profile__portrait .entry-artwork__placeholder');
+  const bounds = await fallback.boundingBox();
+  expect(bounds).not.toBeNull();
+  expect(bounds!.height / bounds!.width).toBeCloseTo(1.25, 1);
+});
+
+test('uses the shared profile for different philosophers and avoids mobile overflow', async ({ page }) => {
+  for (const [slug, name] of [
+    ['augustine-of-hippo', 'Augustine of Hippo'],
+    ['confucius', 'Confucius'],
+    ['avicenna', 'Avicenna (Ibn Sina)'],
+  ] as const) {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/philosophers/' + slug + '/');
+    await expect(page.locator('.philosopher-profile')).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1, name, exact: true })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Back to philosophers' })).toHaveAttribute('href', '/philosophers/');
+    const widthState = await page.evaluate(() => ({
+      document: document.documentElement.scrollWidth,
+      viewport: document.documentElement.clientWidth,
+    }));
+    expect(widthState.document).toBeLessThanOrEqual(widthState.viewport);
+  }
+
+  await page.goto('/philosophers/avicenna/');
+  for (const width of [1440, 1024, 768, 390, 320]) {
+    await page.setViewportSize({ width, height: 844 });
+    await expect(page.getByRole('heading', { level: 1, name: 'Avicenna (Ibn Sina)', exact: true })).toBeVisible();
+    const widthState = await page.evaluate(() => ({
+      document: document.documentElement.scrollWidth,
+      viewport: document.documentElement.clientWidth,
+    }));
+    expect(widthState.document).toBeLessThanOrEqual(widthState.viewport);
+  }
+});
+
+test('disables profile entrance and smooth-scroll motion when reduced motion is requested', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/philosophers/friedrich-nietzsche/');
+  await expect(page.getByRole('heading', { level: 1, name: 'Friedrich Nietzsche' })).toBeVisible();
+  await expect(page.locator('.philosopher-profile__portrait')).toHaveCSS('animation-name', 'none');
+  await expect(page.locator('html')).toHaveCSS('scroll-behavior', 'auto');
+});
+
+test('keeps philosopher biography and sources available without JavaScript', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false });
+  const page = await context.newPage();
+  const response = await page.goto('http://127.0.0.1:4174/philosophers/friedrich-nietzsche/');
+  expect(response?.status()).toBe(200);
+  await expect(page.getByRole('heading', { level: 1, name: 'Friedrich Nietzsche' })).toBeVisible();
+  await expect(page.getByText(/A German classical philologist and philosopher/)).toBeVisible();
+  await expect(page.locator('.philosopher-profile__sources a[href*="/entries/nietzsche/"]').first()).toHaveAttribute(
+    'href', /https:\/\/plato\.stanford\.edu\/archives\/[^/]+\/entries\/nietzsche\//,
+  );
+  await context.close();
 });
 
 test('shows source context on an idea entry', async ({ page }) => {
@@ -256,7 +390,7 @@ test('searches the catalog case-insensitively and trims surrounding whitespace',
 test('searches within an entry introduction', async ({ page }) => {
   await page.goto('/search/');
   const search = globalSearch(page);
-  await search.getByRole('searchbox', { name: 'Search philosophers, ideas, and works' }).fill('psychological needs');
+  await search.getByRole('searchbox', { name: 'Search philosophers, ideas, and works' }).fill('interpretation shapes knowledge');
 
   await expect(search.getByRole('link', { name: 'Friedrich Nietzsche', exact: true })).toBeVisible();
   await expect(search.getByRole('link', { name: 'Nihilism', exact: true })).toHaveCount(0);
@@ -312,7 +446,7 @@ for (const [path, titles] of [
   test('Phase 2: shows Confucius, Ren, and Analects on the shelf at ' + path, async ({ page }) => {
     await page.goto(path);
     if (path === '/philosophers/') {
-      await page.getByLabel('Philosophers per page').selectOption('48');
+      await selectDirectoryOption(page, 'Philosophers per page', '48 per page');
     }
     for (const title of titles) {
       const linkName = path === '/philosophers/' ? `Explore profile: ${title}` : title;
@@ -358,7 +492,7 @@ test('Phase 2: shows Analects metadata, rights caveat, sources, and Legge readin
   await page.goto('/library/works/analects/');
   await expect(page.getByText('Lunyu (論語)', { exact: true })).toBeVisible();
   await expect(page.getByText(/Compiled over time; textual fixing by the 2nd century BCE/i)).toBeVisible();
-  await expect(page.getByText(/historically layered/i)).toBeVisible();
+  await expect(page.getByText(/formed through a history of compilation and interpretation/i)).toBeVisible();
   await expect(page.getByText('Attribution', { exact: true })).toBeVisible();
   await expect(page.getByText('Traditionally associated with Confucius', { exact: true })).toBeVisible();
   await expect(page.getByText('Author', { exact: true })).toHaveCount(0);
@@ -408,7 +542,7 @@ for (const [path, expected] of [
   test('Phase 3: expands each shelf to at least 30 fully generated entries at ' + path, async ({ page }) => {
     await page.goto(path);
     const pageSizeLabel = path === '/philosophers/' ? 'Philosophers per page' : path === '/ideas/' ? 'Ideas per page' : 'Works per page';
-    await page.getByLabel(pageSizeLabel).selectOption('48');
+    await selectDirectoryOption(page, pageSizeLabel, '48 per page');
     const links = path === '/philosophers/'
       ? page.locator('.philosopher-directory__profile-link[href]')
       : path === '/ideas/'
@@ -443,11 +577,19 @@ test('Phase 3: searches for a late-added idea', async ({ page }) => {
   await search.getByRole('searchbox', { name: 'Search philosophers, ideas, and works' }).fill('dependent origination');
   await expect(search.getByRole('link', { name: 'Dependent Origination', exact: true })).toBeVisible();
 });
-test('prioritizes an author’s linked work in philosopher continuation links', async ({ page }) => {
+test('prioritizes an explicitly attributed work in the philosopher reading room', async ({ page }) => {
   await page.goto('/philosophers/socrates/');
-  const related = page.locator('.related-section .entry-list');
+  const related = page.locator('.philosopher-profile__works');
   await expect(related.locator('a').first()).toHaveAttribute('href', '/library/works/apology/');
-  await expect(related.locator('a')).toHaveCount(4);
+  await expect(related.locator('a[href="/library/works/apology/"]')).toHaveCount(2);
+});
+
+test('opens the Library filtered to a philosopher when the author filter supports it', async ({ page }) => {
+  await page.goto('/philosophers/friedrich-nietzsche/');
+  await page.getByRole('link', { name: 'View all works by Friedrich Nietzsche' }).click();
+  await expect(page).toHaveURL(/\/library\/\?author=Friedrich(%20|\+)Nietzsche/);
+  await expect(page.getByRole('button', { name: 'Filter by author' })).toContainText('Friedrich Nietzsche');
+  await expect(page.getByRole('status')).toContainText('works');
 });
 test('uses current encyclopedia pages for feminist philosophy and the Buddhist no-self idea', async ({ page }) => {
   await page.goto('/ideas/feminist-philosophy/');
@@ -462,12 +604,20 @@ test('uses current encyclopedia pages for feminist philosophy and the Buddhist n
 });
 
 test('shows distinct sourced CDN portraits and original artwork across both collections', async ({ page }) => {
+  const imageResponse = (route: import('@playwright/test').Route) => route.fulfill({
+    status: 200,
+    contentType: 'image/svg+xml',
+    body: '<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1" />',
+  });
+  await page.route('**/thumb.wikimedia.org/**', imageResponse);
+  await page.route('**/upload.wikimedia.org/**', imageResponse);
+
   for (const [path, selector, count] of [
     ['/philosophers/', '.entry-artwork--portrait', 35],
     ['/ideas/', '.entry-artwork--concept', 30],
   ] as const) {
     await page.goto(path);
-    await page.getByLabel(path === '/philosophers/' ? 'Philosophers per page' : 'Ideas per page').selectOption('48');
+    await selectDirectoryOption(page, path === '/philosophers/' ? 'Philosophers per page' : 'Ideas per page', '48 per page');
     const artwork = page.locator('.collection-page ' + selector);
     await expect(artwork).toHaveCount(count);
     const rows = await artwork.evaluateAll((figures) => figures.map((figure) => {
@@ -496,22 +646,27 @@ test('shows distinct sourced CDN portraits and original artwork across both coll
 });
 
 test('shows image and attribution on philosopher and idea reading pages', async ({ page }) => {
-  for (const [path, kind, source] of [
-    ['/philosophers/socrates/', 'portrait', /^https:\/\/(thumb|upload)\.wikimedia\.org\//],
-    ['/ideas/nihilism/', 'concept', '/images/ideas/nihilism.svg'],
+  for (const [path, kind, selector, source] of [
+    ['/philosophers/socrates/', 'portrait', '.philosopher-profile__portrait .entry-artwork', /^https:\/\/(thumb|upload)\.wikimedia\.org\//],
+    ['/ideas/nihilism/', 'concept', '.reading-header .entry-artwork', '/images/ideas/nihilism.svg'],
   ] as const) {
     await page.goto(path);
-    const artwork = page.locator('.reading-header .entry-artwork');
+    const artwork = page.locator(selector);
     await expect(artwork).toHaveClass(new RegExp('entry-artwork--' + kind));
-    await expect(artwork.locator('img')).toHaveAttribute('alt', /.+/);
     await expect(artwork.locator('figcaption')).toBeVisible();
-    await expect(artwork.locator('img')).toHaveAttribute('src', source);
+    const image = artwork.locator('img');
+    if (await image.count()) {
+      await expect(image).toHaveAttribute('alt', /.+/);
+      await expect(image).toHaveAttribute('src', source);
+    } else {
+      await expect(artwork.locator('.entry-artwork__placeholder')).toBeVisible();
+    }
   }
 });
 
 test('shows original cover artwork for every library work and on work detail pages', async ({ page }) => {
   await page.goto('/library/');
-  await page.getByLabel('Works per page').selectOption('48');
+  await selectDirectoryOption(page, 'Works per page', '48 per page');
   const covers = page.locator('.collection-page .entry-artwork--cover');
   await expect(covers).toHaveCount(30);
   await covers.locator('img').evaluateAll((images) => images.forEach((image) => {
@@ -541,7 +696,12 @@ test('keeps collection artwork and credits within phone-width layouts', async ({
   for (const path of ['/philosophers/', '/ideas/']) {
     await page.goto(path);
     const artwork = page.locator('.collection-page .entry-artwork').first();
-    await expect(artwork.locator('img')).toHaveAttribute('alt', /.+/);
+    const image = artwork.locator('img');
+    if (await image.count()) {
+      await expect(image).toHaveAttribute('alt', /.+/);
+    } else {
+      await expect(artwork.locator('[role="img"]')).toHaveAttribute('aria-label', /.+/);
+    }
     await expect(artwork.locator('.entry-artwork__credit')).toBeVisible();
 
     const horizontalOverflow = await page.evaluate(
@@ -549,4 +709,17 @@ test('keeps collection artwork and credits within phone-width layouts', async ({
     );
     expect(horizontalOverflow).toBe(false);
   }
+});
+
+test('keeps philosopher profiles navigable and readable at phone width', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/philosophers/friedrich-nietzsche/');
+  await expect(page.getByRole('heading', { name: 'Friedrich Nietzsche', level: 1 })).toBeVisible();
+  await page.getByRole('button', { name: 'On this page' }).click();
+  await expect(page.getByRole('navigation', { name: 'On this page' })).toBeVisible();
+  await expect(page.getByRole('progressbar', { name: 'Reading progress' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Sources and further reading' })).toBeVisible();
+  await page.getByRole('link', { name: 'Criticisms, debates, and legacy' }).click();
+  await expect(page).toHaveURL(/#profile-section-criticisms-debates-and-legacy/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 });

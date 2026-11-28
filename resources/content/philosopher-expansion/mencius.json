@@ -1,0 +1,263 @@
+{
+  "kind": "philosopher",
+  "slug": "mencius",
+  "payload": {
+    "title": "Mencius (Mengzi)",
+    "lifespan": "c. 4th century BCE; dates approximate",
+    "editorialDepth": "standard",
+    "summary": "Mencius (Mengzi) develops an account of moral cultivation in which people have beginnings or “sprouts” of ethical responses that require care to grow. The Mencius is a compiled work of dialogues and arguments, not a direct transcript. Its defense of humane government and its account of human nature became influential and remain open to interpretation.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Mencius2.jpg",
+      "alt": "Later ink-and-color portrait of the Chinese philosopher Mencius.",
+      "creator": "Hardouin",
+      "sourceTitle": "Mencius2.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A thinker and a received text",
+        "paragraphs": [
+          "Mencius lived in the fourth century BCE, during the Warring States period, and traveled among rulers offering counsel. The book bearing his name preserves debates and conversations shaped by a history of transmission and compilation. Its lively scenes are valuable philosophical evidence, but they are literary presentations rather than recordings we can verify word for word."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Human nature and moral beginnings",
+        "paragraphs": [
+          "Mencius argues that human beings have beginnings of moral response, illustrated through the spontaneous alarm one feels at a child in danger. He names compassion, shame, deference, and approval or disapproval as sprouts associated with ethical virtues. These are not fully formed virtues: they can be neglected or distorted, so cultivation and reflection remain necessary."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Human nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Cultivation and the heart-mind",
+        "paragraphs": [
+          "The term often translated as heart-mind points to capacities for feeling, thought, and judgment together. Mencius asks people to attend to these capacities and extend their concern beyond immediate cases. His image of nourishing the sprouts emphasizes practice without forced manipulation. The account is an argument about moral development, not a claim that people always act well spontaneously."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Moral cultivation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Rulers, livelihood, and humane government",
+        "paragraphs": [
+          "Mencius holds rulers accountable for the conditions they create. People need stable means of livelihood to sustain stable moral conduct, and political authority loses legitimacy when it harms the people. The text permits resistance to a tyrant, though its historical assumptions differ from modern democratic theory. Its political claims connect ethical cultivation to material and institutional circumstances."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Political philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Debate with other early thinkers",
+        "paragraphs": [
+          "Mencius’s arguments respond to rival views, including Mohist impartial concern and positions associated with Yang Zhu. His disagreements with later Confucian thinker Xunzi are especially important: Xunzi rejects Mencius’s optimistic account of human nature. Treating Confucianism as a single doctrine erases these debates, which show early Chinese philosophy reasoning through contested alternatives."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Philosophical context"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading the Mencius",
+        "paragraphs": [
+          "Begin with the dialogues in Books 1A and 2A, then read the discussion of human nature in Book 6A. The Chinese Text Project offers the text for reference; translation choices affect key terms. Read the sprouts as a theory that requires interpretation, not as proof of a universal moral instinct that needs no education or social support."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Books 1A, 2A, 6A"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The Mengzi as a record of argument",
+        "paragraphs": [
+          "The text known as the Mengzi or Mencius gathers conversations, debates, and sayings associated with Master Meng. It was probably compiled by disciples or later followers and was edited in the second century CE. Its scenes show a thinker addressing rulers and challenging rival schools, so its philosophical claims are often presented as responses to practical and political questions. This does not guarantee that every exchange is a verbatim historical record. Read the work as an early textual witness to Mencian thought whose form and transmission also deserve attention."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and Confucian background"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What “good nature” means",
+        "paragraphs": [
+          "Mencius’s claim that human nature is good is often flattened into the idea that people are born fully virtuous. His sprout metaphor suggests something more conditional: people have incipient tendencies toward ethical responses, but these dispositions can be weakened or cultivated depending on their circumstances and actions. A sprout is not a mature plant, and it needs care. The metaphor makes ethical development both hopeful and demanding. It also directs attention outward to the social conditions that help or obstruct a person’s growth, rather than treating character as an isolated possession."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 The goodness of human nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The four beginnings and the heart-mind",
+        "paragraphs": [
+          "Mencius identifies responses such as compassion at another’s suffering, shame at wrongdoing, respect, and a sense of right and wrong as beginnings of virtue. These responses are not yet complete virtues; they can be neglected, distorted, or extended through reflection and practice. The Chinese term xin can mean heart, mind, or heart-mind because feeling and judgment are not sharply separated in this account. Ethical reasoning thus begins with affective attention but does not end there. One must recognize, develop, and apply these responses across relationships and circumstances.",
+          "Mencius illustrates the sprout of compassion with the familiar case of seeing a child about to fall into a well: a person would feel alarm and concern before calculating reward or seeking approval. The example is meant to show an incipient moral response, not to prove that every person behaves compassionately in every circumstance. The response must be extended and cultivated. It also makes moral psychology central to politics: rulers who ignore people’s suffering fail to develop the capacities that make humane government possible."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 The heart-mind and human nature"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 The heart-mind and human nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Cultivation and the risk of forcing growth",
+        "paragraphs": [
+          "Mencius’s account of cultivation warns against both neglect and impatience. A person should nourish the moral beginnings without trying to manufacture virtue through strain or self-display. His agricultural images present development as something that requires effort while also respecting the way growth proceeds. The lesson is not that moral capacities unfold automatically. Good teaching, reflection, and stable conditions matter, and people can damage their dispositions through repeated choices or deprivation. This interplay between nature and cultivation helps explain why Mencius combines confidence in human potential with strong criticism of failed government.",
+          "Mencius’s story of the farmer who pulls at sprouts to help them grow warns against both forced moral performance and neglect. Ethical development needs nourishment, but it cannot be produced by strain that damages the very capacity it seeks to strengthen. This metaphor makes environment and practice important without making them the source of every moral tendency. It is one reason his argument resists a simplistic nature-versus-nurture division."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 The goodness of human nature"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 The goodness of human nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Righteousness, profit, and political counsel",
+        "paragraphs": [
+          "Mencius is sharply suspicious when rulers make profit the guiding measure of government. His conversations ask them to consider humane conduct, the welfare of the people, and the long-term consequences of their choices. This is not a rejection of material needs; the text addresses livelihood and policy directly. It challenges the assumption that public order can be built by competing interests alone. Mencius’s advice is shaped by the Warring States context, in which rulers sought strategies for security and expansion. His moral criticism asks whether power without humane responsibility can count as legitimate rule.",
+          "Mencius’s opening exchange with King Hui of Liang rejects the ruler’s question about profit as the primary aim of policy. He redirects attention to benevolence and righteousness, arguing that a state organized around advantage will encourage people at every level to compete for gain. The criticism does not deny that a government must address material needs; Mencius discusses land, food, and relief. His point is that material policy should be governed by humane ends rather than treated as the whole of political judgment."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Mencius and his philosophical opponents; §5 Political philosophy"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Mencius and his philosophical opponents; §5 Political philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Responding to rival thinkers",
+        "paragraphs": [
+          "The Mengzi debates with views associated with Mozi, Yang Zhu, and other contemporaries. Mencius objects to impartial concern when he thinks it neglects the ethical importance of particular relationships, and he criticizes self-regarding doctrines for failing to meet obligations beyond oneself. These exchanges are arguments, not neutral summaries of opponents; they preserve Mencius’s framing and priorities. Reading them alongside other early texts, where available, helps avoid treating the Mengzi as the only voice in the period. His disagreements also clarify how family affection, public responsibility, and moral impartiality remain in tension."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Mencius and his philosophical opponents"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Mencius and Xunzi on nature",
+        "paragraphs": [
+          "The contrast between Mencius and Xunzi is useful but should not be reduced to \"optimist versus pessimist.\" They use “nature” differently and offer distinct accounts of how moral order develops. Mencius emphasizes incipient ethical tendencies that need nourishment; Xunzi stresses desire and the deliberate work of ritual and learning. Both regard cultivation as necessary. The disagreement concerns what resources people bring to that process and what practices can transform them. Setting the two philosophers side by side reveals a substantive debate in early Confucian thought rather than a simple opposition between innate goodness and hopeless corruption.",
+          "Mencius’s sprout image and Xunzi’s shaping metaphors focus attention on cultivation from different directions. The disagreement is not only about whether people are “good” or “bad”; it concerns which features belong to human nature, how moral distinctions arise, and what role teachers and ritual play. Both thinkers give education and practice a major role. Reading their accounts together makes early Confucianism look like a field of argument rather than one settled doctrine handed down unchanged."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Mencius and Xunzi on human nature"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Mencius and Xunzi on human nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading path through the Mengzi",
+        "paragraphs": [
+          "Begin with 2A6, the account of the four beginnings, and read it beside 6A6 on human nature. Then turn to conversations with rulers, where the ethical claims meet questions about livelihood, policy, and authority. Passage numbering varies slightly across editions, so use the edition’s system when citing. Compare a reliable translation’s notes on xin, xing, ren, and yi rather than assuming one English word settles their meaning. Later interpretations?especially Zhu Xi’s role in making Mencius central to the Four Books curriculum?are important to reception, but should be distinguished from the early text itself."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and Confucian background; §7 Influence"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Mencius",
+        "href": "https://plato.stanford.edu/entries/mencius/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Chinese Text Project: Mengzi",
+        "href": "https://ctext.org/mengzi",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

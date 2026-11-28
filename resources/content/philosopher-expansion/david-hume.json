@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "david-hume",
+  "payload": {
+    "title": "David Hume",
+    "lifespan": "1711–1776",
+    "editorialDepth": "standard",
+    "summary": "David Hume uses an experimental approach to investigate human understanding, causal inference, moral judgment, and religious belief. His skepticism targets the limits of what reason can establish, while his naturalism explains how habit and sentiment guide ordinary life. Hume’s work is not a simple denial of knowledge; it asks what supports our beliefs when demonstration is unavailable.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Allan_Ramsay_-_David_Hume%2C_1711_-_1776._Historian_and_philosopher_-_Google_Art_Project.jpg/500px-Allan_Ramsay_-_David_Hume%2C_1711_-_1776._Historian_and_philosopher_-_Google_Art_Project.jpg",
+      "alt": "Painted portrait of David Hume by Allan Ramsay.",
+      "creator": "Allan Ramsay",
+      "sourceTitle": "Allan Ramsay - David Hume, 1711 - 1776. Historian and philosopher - Google Art Project.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A Scottish philosopher and historian",
+        "paragraphs": [
+          "Hume was born in Edinburgh in 1711 and developed much of his early philosophy while living in France. His first major work, A Treatise of Human Nature, initially attracted little notice; he later revised and republished parts of its project in more accessible works. He also wrote influential histories and essays, so the philosophical corpus extends beyond a single “skeptical” book."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "An experimental science of human nature",
+        "paragraphs": [
+          "Hume proposes studying human understanding through observation of how people think, feel, and act. The method is “experimental” in an eighteenth-century sense and does not mean laboratory science in its modern form. It aims to identify regularities in human nature while recognizing limits on what introspection and reasoning can establish."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Method"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Impressions, ideas, and association",
+        "paragraphs": [
+          "Hume distinguishes vivid impressions from the less forceful ideas that copy or recombine them. Association by resemblance, contiguity, and cause and effect helps explain how thoughts move. This framework is not accepted as a complete psychology today, but it provides the basis for his examination of belief and the mind’s tendency to connect events."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Ideas and impressions"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Causation, induction, and custom",
+        "paragraphs": [
+          "Hume argues that reason cannot demonstrate that the future will resemble the past. Our expectations arise through custom after repeated experience, not from perceiving a necessary connection in events. This is a skeptical argument about the rational foundation of induction, paired with a naturalistic explanation of why people continue to rely on it in everyday life."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Causation and induction"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Morality, sentiment, and society",
+        "paragraphs": [
+          "Hume treats moral approval and disapproval as rooted substantially in sentiment, while reason informs us about circumstances and consequences. Sympathy and social utility help explain moral evaluation. His account challenges the idea that morality can be derived from reason alone, yet scholars debate how sentiment, convention, and impartial judgment fit together in his ethics."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Moral philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Hume",
+        "paragraphs": [
+          "Begin with Enquiry sections IV–VII for induction and causation, then read the moral enquiry to see how the project extends to action. The Treatise is more expansive and structurally complex. Read Hume’s skepticism alongside his account of habit: the tension between philosophical doubt and ordinary life is part of the argument, not an inconsistency to erase."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Sections IV–VII"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "An experimental study of human nature",
+        "paragraphs": [
+          "Hume wanted to apply a careful, experience-based method to questions usually treated as abstract metaphysics. The Treatise of Human Nature examines perception, belief, emotion, morality, and political life, while later Enquiries present some themes in a more accessible form. Hume called the Treatise unsuccessful with readers, but its influence grew over time. His project is not simply to imitate natural science: it asks what habits of association and feeling make human thought and social judgment possible."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 Philosophy of mind, metaphysics, and epistemology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Impressions, ideas, and association",
+        "paragraphs": [
+          "Hume distinguishes lively impressions from the less vivid ideas that copy them in thought. The principle is a test for concepts: ask what experience gives rise to an idea. He explains the mind’s connections through resemblance, contiguity, and cause and effect. This account offers an empiricist explanation of thought, but not every idea can be neatly traced to one sensory impression, and Hume’s own examples raise interpretive questions. The distinction is best understood as a method for investigating how belief and imagination operate rather than a complete modern theory of cognition."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.1 Philosophy of mind"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Causation, induction, and belief",
+        "paragraphs": [
+          "Hume argues that experience shows events occurring in patterns, but does not reveal a necessary power binding cause to effect. We expect the future to resemble the past through custom or habit, not through a demonstrative proof that nature must continue uniformly. This is the problem of induction. Hume does not recommend abandoning ordinary expectation; he explains its psychological origin and limits. The challenge is to distinguish rational justification from the natural process by which people form beliefs, a distinction that has shaped later philosophy of science."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.2 Metaphysics; §2.3 Epistemology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The self and the bundle of perceptions",
+        "paragraphs": [
+          "When Hume looks inward for a constant self, he finds particular perceptions—sensations, passions, memories—rather than a separate impression of an enduring substance. He therefore describes the mind as a bundle or collection of perceptions connected by relations and imagination. This argument does not show that people do not exist in ordinary life. It questions what kind of entity the self is and how continuity is constructed. The account remains debated: critics ask whether the theory can explain the unity of experience and the perspective from which perceptions are observed.",
+          "When Hume looks inward, he reports encountering particular perceptions rather than a separate, continuously present self. This “bundle” account challenges the idea that introspection reveals a simple substance beneath changing experience. It does not mean ordinary people have no identity or that memory is useless. Hume explains personal continuity through relations among perceptions, including resemblance and causal connection. The account raises further questions about responsibility and unity; distinguish what the Treatise argues from later interpretations that attempt to resolve its tensions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.1 Philosophy of mind"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.1 Philosophy of mind"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reason, passion, and action",
+        "paragraphs": [
+          "Hume challenges the idea that reason alone motivates action. Reason discovers relations and informs us about facts, but desire and feeling supply motives. His famous claim that reason is and ought to be the slave of the passions is not a call to abandon reasoning; it distinguishes the role of reasoning in identifying means and correcting factual mistakes from the source of an end. Hume’s account of sympathy also explains how moral concern can extend beyond immediate self-interest. Interpreters disagree about how his naturalistic psychology supports norms for improving society."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 The passions; §4 Ethics"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Justice as an artificial virtue",
+        "paragraphs": [
+          "Hume calls justice an artificial virtue because its rules arise through human conventions that solve problems of scarcity, limited generosity, and social cooperation. “Artificial” does not mean fake or morally worthless. Stable rules of property and promise-keeping enable people to coordinate across situations where spontaneous benevolence is insufficient. Their value depends on social usefulness, and public approval develops around that usefulness. Hume’s account links morality with institutions and history, while raising questions about who benefits from conventions and whether utility alone can justify them."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.1 Hume’s defense of sentimentalism; §4.2 Justice in the Treatise"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Religion, miracles, and natural history",
+        "paragraphs": [
+          "Hume’s writings on religion examine arguments for miracles, design, and the origins of religious belief. In the Enquiry, he weighs testimony for miracles against the regularity of experience; in the Dialogues Concerning Natural Religion, characters debate whether the world supports an argument to a designer. These works are carefully framed and their authorial conclusions are disputed. It is misleading to label Hume simply an atheist or to treat a character’s speech as his direct position. The texts ask how evidence and human psychology shape religious belief.",
+          "Hume’s discussion of miracles in the Enquiry asks how testimony should be weighed against experience and established regularities. It is an argument about evidence, not merely a slogan that miracles are impossible. His writings on religion also examine how beliefs arise from fear, hope, custom, and social life. The natural-history approach can make religious practices intelligible without deciding every theological question in advance. Read the relevant passages with attention to their argumentative context and rhetorical form; Hume’s position has been interpreted in several ways by scholars."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Religion"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Religion"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading route through Hume",
+        "paragraphs": [
+          "Start with the Enquiry Concerning Human Understanding, sections IV-V on skepticism and belief, then read selections from the Treatise on personal identity and moral distinctions. The Enquiry Concerning the Principles of Morals offers a more developed account of moral sentiment and social utility. Read the Dialogues as a dramatic exchange rather than a direct monologue. Hume revised and republished his views across genres, so a claim in the Treatise should be compared with his later formulations. The current scholarly literature also reassesses common labels such as “skeptic” and \"sentimentalist.\""
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 Epistemology; §4 Ethics"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: David Hume",
+        "href": "https://plato.stanford.edu/entries/hume/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "David Hume, An Enquiry Concerning Human Understanding",
+        "href": "https://www.gutenberg.org/cache/epub/9662/pg9662-images.html",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

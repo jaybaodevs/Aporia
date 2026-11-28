@@ -4,8 +4,10 @@ import { rollup } from 'rollup';
 import { nodeResolve } from '@rollup/plugin-node-resolve';
 import replace from '@rollup/plugin-replace';
 import commonjs from '@rollup/plugin-commonjs';
+import { mergeExpandedProfiles } from './migrate-content-core.mjs';
+import { readExpandedPhilosopherRecords } from './profile-expansion-source.mjs';
 
-export async function readStaticContent() {
+export async function readStaticContent({ includeExpandedProfiles = false } = {}) {
   const root = resolve();
   const input = resolve('.build/resources/js/content/library.js');
   const output = resolve('.build/static-content-export.cjs');
@@ -30,8 +32,9 @@ export async function readStaticContent() {
   const require = createRequire(import.meta.url);
   delete require.cache[output];
   const exported = require(output);
+  const expandedProfiles = includeExpandedProfiles ? await readExpandedPhilosopherRecords() : [];
   return {
-    entries: exported.libraryEntries,
+    entries: mergeExpandedProfiles(exported.libraryEntries, expandedProfiles),
     featuredQuotes: exported.featuredQuotes,
   };
 }

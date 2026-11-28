@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "john-locke",
+  "payload": {
+    "title": "John Locke",
+    "lifespan": "1632–1704",
+    "editorialDepth": "standard",
+    "summary": "John Locke examines the origins and limits of human knowledge while writing influential works on political authority, religious toleration, education, and identity. His empiricism begins from experience but does not reduce every question to sensation. Locke’s political arguments are historically consequential and contested, especially regarding property, consent, colonialism, and the scope of toleration.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%27John_Locke%27_by_Godfrey_Kneller%2C_1697%2C_Hermitage.JPG/500px-%27John_Locke%27_by_Godfrey_Kneller%2C_1697%2C_Hermitage.JPG",
+      "alt": "Painted portrait of John Locke by Godfrey Kneller.",
+      "creator": "Godfrey Kneller",
+      "sourceTitle": "'John Locke' by Godfrey Kneller, 1697, Hermitage.JPG",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A wide-ranging public thinker",
+        "paragraphs": [
+          "Locke lived from 1632 to 1704 and worked in a period of English political and religious conflict. He wrote on medicine, education, theology, epistemology, and government. His political Two Treatises appeared in the context of debates over monarchy, while the Essay Concerning Human Understanding developed over many years. These contexts matter for interpreting his claims and later influence."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Experience and the limits of knowledge",
+        "paragraphs": [
+          "Locke rejects innate ideas as necessary starting points and argues that ideas arise through sensation and reflection. The mind’s operations combine and compare simple ideas into more complex ones. His account is empiricist, but Locke also emphasizes the limits of what human beings can know, especially concerning substances and the underlying constitution of things."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Empiricism"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Personal identity and consciousness",
+        "paragraphs": [
+          "Locke distinguishes the identity of a person from the identity of a substance or human organism. Consciousness and memory are central to his account of personal identity, prompting questions about responsibility, continuity, and forgotten actions. The theory has attracted objections and competing interpretations; it should not be compressed into the claim that a person simply is their memories."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Personal identity"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Consent and legitimate government",
+        "paragraphs": [
+          "The Two Treatises argues against absolute patriarchal monarchy and grounds legitimate political power in consent and the protection of rights. Locke’s account of property begins with labor but also reflects seventeenth-century assumptions about land and colonial expansion. Modern readers should assess both the argument for limits on rulers and the exclusions embedded in its historical setting."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Political theory"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Toleration and its boundaries",
+        "paragraphs": [
+          "Locke’s Letter Concerning Toleration defends limits on the magistrate’s authority over religious belief, but his historical toleration was not universal. He excludes some groups from the protection he argues for, including atheists and those he believes owe political allegiance elsewhere. This tension makes the text useful for studying both a landmark defense and the limits of liberal inclusion."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Toleration"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Locke",
+        "paragraphs": [
+          "Pair selections from the Essay with the Two Treatises and Letter Concerning Toleration to see how epistemology and political theory differ in method. Read Locke’s arguments alongside scholarship on colonial contexts and the exclusions of toleration. The work is influential, but its reception should not substitute for examining what Locke actually argues."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary texts"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Books II and IV"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The limits of understanding",
+        "paragraphs": [
+          "Locke’s Essay Concerning Human Understanding asks what the mind can know and where its limits lie. He rejects the idea that the mind begins with a stock of innate principles, arguing that ideas arise through sensation and reflection. The project is not a claim that every belief is equally uncertain. Locke distinguishes knowledge from probability and asks how much assent the evidence warrants. His method is deliberately modest: understanding the boundaries of human inquiry can prevent people from claiming certainty where they possess only conjecture."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 The limits of human understanding"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ideas, experience, and abstraction",
+        "paragraphs": [
+          "Locke distinguishes simple ideas received through experience from complex ideas the mind combines, compares, and abstracts. Reflection gives awareness of operations such as perceiving, willing, and doubting. This account explains how general concepts can be formed without assuming that they are present in the mind from birth. It also raises questions about how language shapes thought and whether experience can account for all concepts. Locke’s theory should be read in the context of early modern debates about perception and knowledge, not equated uncritically with contemporary empiricism."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.1 Book I; §2.2 Book II"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Personal identity and responsibility",
+        "paragraphs": [
+          "Locke’s account of personal identity distinguishes the identity of a person from the identity of a soul or body. He connects personhood with consciousness and memory, especially the ability to appropriate past actions as one’s own. The argument is tied to responsibility and moral accountability, not just to a puzzle about memory. Critics have asked whether memory can establish identity without presupposing it and what happens when memories are mistaken or absent. Locke’s discussion remains influential because it separates questions that earlier accounts often treated as one."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.2 Book II; §2.5 Knowledge and probability"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Political authority and natural rights",
+        "paragraphs": [
+          "In the Two Treatises of Government, Locke argues that legitimate political power is limited and derives from the consent of the governed. People possess rights prior to government, and political institutions exist to protect life, liberty, and property. The Second Treatise rejects patriarchal theories of absolute rule and presents resistance as possible when rulers violate their trust. These arguments became influential in later constitutional thought, but their historical application and Locke’s own entanglement with colonial and commercial projects require critical scrutiny. A text’s universal language does not guarantee universal inclusion in practice."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.1 The Second Treatise of Government; §4.5 The social contract theory; §4.7 Rebellion and regicide"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Property, labor, and the colonial context",
+        "paragraphs": [
+          "Locke links property to labor and argues that appropriation is initially limited by conditions such as leaving enough and as good for others. He later discusses money and the expansion of holdings. These arguments have been central to liberal political theory, but they have also been used in debates about enclosure, colonization, and Indigenous land. A responsible reading examines both the argument’s stated limits and the context in which Locke participated in colonial administration and investment. His political philosophy should not be presented as an uncomplicated defense of equal ownership.",
+          "Locke’s argument that labor can ground property is often taught as a general defense of individual ownership. It must also be read alongside his limits on appropriation, his account of money, and the colonial context in which English claims to land were advanced. Scholars debate how directly his political writings supported colonial dispossession; avoid reducing that complex history to a single uncontested conclusion. The tension matters because the theory’s language of labor and consent can be used both to criticize arbitrary power and to rationalize unequal claims."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.4 Of property; §4.3 Of war and slavery"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.4 Of property; §4.3 Of war and slavery"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Religious toleration and its exclusions",
+        "paragraphs": [
+          "Locke’s Letter Concerning Toleration argues that civil government should not coerce belief, since force cannot produce genuine faith. He distinguishes the magistrate’s concern with civil interests from the church’s spiritual purposes. Yet Locke’s own account of toleration includes exclusions, notably concerning atheists and groups he believed politically disloyal. The historical context of religious conflict shaped both his defense and its boundaries. Reading the Letter requires attention to its principles and to the people those principles do not protect.",
+          "The Letter Concerning Toleration argues for limits on civil authority in matters of belief, but Locke’s own exclusions show that his toleration was not universal. He denies toleration to positions he sees as threatening political allegiance or social trust, and he withholds it from atheists. These boundaries complicate a celebratory account of liberal toleration. Read the stated reasons in their historical context, then ask how a principle meant to restrain coercion can still draw exclusions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Locke and religious toleration"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Locke and religious toleration"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Education, reason, and authority",
+        "paragraphs": [
+          "Locke’s writings on education emphasize habit, judgment, and the development of a person capable of governing themselves. In the Essay, he urges readers to proportion assent to evidence rather than follow authority blindly. The educational and epistemological projects are related: intellectual discipline supports responsible belief and action. These works address particular audiences and social assumptions of their time, including gendered and class-bound expectations. Readers should distinguish Locke’s broad claims about reason from the narrower educational conditions he treats as normal."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.6 Reason, faith and enthusiasm; §3 Locke’s major works on education"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading path across Locke’s writings",
+        "paragraphs": [
+          "Begin with selections from Essay Book II on ideas and Book IV on knowledge, then read the Second Treatise chapters on the state of nature, consent, property, and resistance. The Letter Concerning Toleration adds a distinct argument about religious authority. These works address different problems and should not be compressed into one doctrine called “liberalism.” Consult editions with notes on the English Civil War, the Glorious Revolution, and colonial context. When a passage makes a universal claim, ask how Locke applies or limits it elsewhere."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Historical background and Locke’s life; §2 The limits of human understanding; §4 The Two Treatises of Government"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: John Locke",
+        "href": "https://plato.stanford.edu/entries/locke/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "John Locke, An Essay Concerning Human Understanding",
+        "href": "https://www.gutenberg.org/ebooks/10615",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

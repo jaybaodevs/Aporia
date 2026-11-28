@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "thomas-hobbes",
+  "payload": {
+    "title": "Thomas Hobbes",
+    "lifespan": "1588–1679",
+    "editorialDepth": "standard",
+    "summary": "Thomas Hobbes develops a materialist account of human beings and a political argument for a common sovereign authority capable of securing peace. Leviathan links psychology, the laws of nature, covenant, and political representation. Its famous state of nature is a philosophical construction, not a claim that every society passed through a documented pre-political era.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Portrait_of_Thomas_Hobbes_Malmesburiensis_%284670898%29.jpg/500px-Portrait_of_Thomas_Hobbes_Malmesburiensis_%284670898%29.jpg",
+      "alt": "Later painted portrait of Thomas Hobbes from the Welsh Portrait Collection.",
+      "creator": "Artist not identified on the Commons file page",
+      "sourceTitle": "Portrait of Thomas Hobbes Malmesburiensis (4670898).jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A philosopher amid civil conflict",
+        "paragraphs": [
+          "Hobbes lived through political upheaval in seventeenth-century England and spent periods in exile in France. Leviathan appeared in 1651 amid disputes over sovereignty, religion, and civil war. His political theory is informed by those conflicts, but it should not be reduced to a direct report on one event or read as a timeless defense of any government that calls itself strong."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Materialism and human motivation",
+        "paragraphs": [
+          "Hobbes explains sensation, imagination, and deliberation through bodily motion and causal processes. He treats desire and aversion as central to action and rejects the idea that human beings naturally agree on a common good. This psychological account supports his political analysis, though readers debate whether it makes his view of motivation too narrow or pessimistic."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Human nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The state of nature",
+        "paragraphs": [
+          "The state of nature models what relations would be like without a common power able to enforce agreements. Hobbes argues that vulnerability, uncertainty, and competition create conditions of insecurity; his point is about the logic of conflict, not a universal historical stage. The argument asks what institutions people have reason to authorize when no shared authority can guarantee safety."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "State of nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Covenant and sovereign authority",
+        "paragraphs": [
+          "Individuals covenant with one another to authorize a sovereign who can make common rules and enforce peace. The sovereign is not simply one party to the original covenant in Hobbes’s construction. This creates difficult questions about limits, resistance, and political accountability. Hobbes does recognize self-preservation as a limit on what subjects can surrender, complicating the image of unlimited obedience."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Political authority"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Religion, interpretation, and civil power",
+        "paragraphs": [
+          "Leviathan devotes substantial attention to scripture and religious authority because Hobbes sees rival claims to spiritual and political power as sources of conflict. His treatment is controversial and has been read as both a political theory and a critique of clerical authority. It should be understood in the context of English religious struggles rather than treated as a neutral theory of secularism."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Religion and politics"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Hobbes",
+        "paragraphs": [
+          "Read chapters 13–18 of Leviathan for the transition from insecurity to covenant and sovereignty, then continue into his account of law and the sovereign. Keep his definitions and argumentative sequence in view. Pair the text with scholarship on Hobbes’s materialism and historical setting to avoid reducing the work to the phrase “war of all against all.”"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "chapters 13–18"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Mind, language, and political theory",
+        "paragraphs": [
+          "Hobbes’s political argument grows from a materialist account of human beings and a theory of language. He explains thought through sense, memory, and names, and famously describes reasoning as a kind of calculation with words. This method makes political order part of a broader philosophical project: to understand how human passions and speech can produce cooperation or conflict. The account is controversial because it treats many mental activities in mechanistic terms, but reading only Leviathan’s political chapters hides the foundations Hobbes lays in its opening sections."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Mind and language; §4 Method"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Equality and vulnerability",
+        "paragraphs": [
+          "Hobbes’s state of nature begins from a claim about rough equality: even people unequal in strength remain vulnerable to one another through planning and alliance. From this insecurity follows competition, diffidence, and concern for reputation. The scenario is not simply a historical report that all humans once lived without society. It is a way to reason about what happens when there is no common authority able to settle disputes and enforce agreements. Its starkness asks readers to test how much political order depends on trust and how much on credible enforcement."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 State of nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The laws of nature and the possibility of peace",
+        "paragraphs": [
+          "Hobbes calls principles that direct people toward peace “laws of nature.” The first urges seeking peace when it is possible; others concern mutual transfer of rights, keeping covenants, gratitude, and equitable conduct. Yet recognizing a rational rule is not enough if others can exploit one’s compliance. This gap between moral reasoning and secure cooperation motivates Hobbes’s account of political authority. The laws of nature are not identical to civil laws issued by a sovereign; they are rational precepts whose reliable public force depends on institutions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§8 Laws of nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Covenant, authorization, and sovereignty",
+        "paragraphs": [
+          "In Leviathan, individuals authorize a sovereign power to act for them so that a common authority can maintain peace. The sovereign is not simply a party to an ordinary contract with each subject; Hobbes’s account is designed to explain why authority can bind the multitude as one political person. This structure has been criticized for giving the sovereign extensive power. Hobbes’s own argument emphasizes that protection is the purpose of obedience, and that the subject retains certain inalienable rights tied to self-preservation. The balance between security and liberty is central to interpreting the work.",
+          "Hobbes describes the commonwealth as an artificial person created when individuals authorize a sovereign to act in their name. This explains political authority through covenant and representation rather than inherited divine right alone. The sovereign is not simply one party to the contract in the same way as each subject, which creates a difficult question about accountability. Hobbes argues that divided authority can return society to conflict, but readers should examine the costs of his solution for liberty and dissent. The structure of authorization is central to Leviathan’s political design."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§9 Sovereignty"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§9 Sovereignty"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Religion and civil authority",
+        "paragraphs": [
+          "Hobbes devotes a large part of Leviathan to religion, scripture, and the dangers of competing claims to public authority. He argues that disagreements about divine command can threaten peace when religious institutions claim independent coercive power. His analysis is shaped by the English conflicts of his century and by his theory of authorization. It is not enough to label him simply an atheist or a defender of state religion; scholars dispute his religious commitments, and the text’s public theology serves a political argument about civil sovereignty."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Philosophy of religion"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Fear, liberty, and the subject",
+        "paragraphs": [
+          "Hobbes defines liberty in terms of the absence of external impediments, a view that differs from the idea that freedom requires self-rule or rational autonomy. People may act freely while their desires and fears have causes; the absence of causal determination is not his definition of liberty. Political subjects are free in areas where law is silent and retain the liberty to resist direct threats to their lives. These claims complicate the picture of Hobbes as arguing that political obedience cancels all individual freedom.",
+          "Hobbes defines liberty primarily through the absence of external impediments, unlike freedom as self-rule or moral autonomy. Subjects retain certain inalienable rights, especially where self-preservation is at stake, yet sovereign power remains broad. Fear does not simply oppose political order: fear of violent death can motivate people to seek peace and authorize government. This account is often criticized for making security outweigh other values. Read the chapters on liberty and obligation beside the state-of-nature argument to assess what Hobbes thinks a political community can promise."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§10 Liberty and necessity"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§10 Liberty and necessity"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The commonwealth as an artificial person",
+        "paragraphs": [
+          "The famous frontispiece of Leviathan depicts the sovereign as composed of many people, presenting the state as an artificial person constituted through authorization. This image captures Hobbes’s effort to explain how a multitude can speak and act as one. Political unity is not natural in the same way as an individual body; it depends on representation, covenant, and institutional power. The metaphor can clarify the logic of sovereignty while also raising questions about who is represented, how consent is understood, and whether authorization can remain meaningful under coercion."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§9 Sovereignty"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "How to read Leviathan",
+        "paragraphs": [
+          "Read Leviathan in sequence: Hobbes begins with sensation, imagination, language, and reasoning before turning to the state of nature, laws of nature, covenant, and sovereignty. Chapters 13§18 are often assigned alone, but their argument relies on the account of human thought in earlier chapters. Later sections on religion and civil government should also be considered when assessing his political conclusions. A good edition will explain the historical vocabulary and the English Civil War context. Compare Hobbes’s position with Locke’s rather than treating social contract theory as one uniform doctrine."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 Mind and language; §9 Sovereignty"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Thomas Hobbes",
+        "href": "https://plato.stanford.edu/entries/hobbes/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Thomas Hobbes, Leviathan",
+        "href": "https://www.gutenberg.org/ebooks/3207",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

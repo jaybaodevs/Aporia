@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "epictetus",
+  "payload": {
+    "title": "Epictetus",
+    "lifespan": "c. 50–c. 135 CE",
+    "editorialDepth": "standard",
+    "summary": "Epictetus presents philosophy as training in how to judge, choose, and respond. The surviving Discourses and Enchiridion are records made by his student Arrian, not books prepared by Epictetus for publication. Their Stoic exercises distinguish what depends on our agency from what does not, while asking how judgment, desire, and social responsibility can be disciplined.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Epictete%2C_PA00890.jpg/500px-Epictete%2C_PA00890.jpg",
+      "alt": "An antique engraved portrait of Epictetus.",
+      "creator": "Henri Bonnart",
+      "sourceTitle": "Epictete, PA00890.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A life reconstructed through students",
+        "paragraphs": [
+          "Epictetus was born around 50 CE, probably in Phrygia, and lived under Roman rule. Ancient testimony says he was enslaved before gaining freedom and studied with the Stoic Musonius Rufus. He taught in Rome until Emperor Domitian expelled philosophers; he then established a school at Nicopolis. These biographical details come through later sources and should not be treated as a complete firsthand record."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Philosophy as practice",
+        "paragraphs": [
+          "Epictetus treats philosophy as an activity that changes how a person lives, not as possession of technical doctrine. Students practice examining impressions, testing what they assume to be good or bad, and correcting their desires. The Discourses use questions, rebukes, and everyday examples to make the exercises concrete. Their conversational form reflects teaching, although Arrian’s editorial role shapes the surviving voice."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Philosophy as a way of life"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Agency and what is “up to us”",
+        "paragraphs": [
+          "The opening distinction of the Enchiridion concerns judgments, impulses, desires, and aversions as matters of agency, while body, property, reputation, and office are not fully under our control. This is not a promise that external conditions do not matter. It is an ethical account of where responsibility lies and how to avoid treating unstable outcomes as the measure of one’s character."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "The discipline of desire"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Impressions, assent, and freedom",
+        "paragraphs": [
+          "An impression presents something as frightening, pleasant, or desirable; the student can pause before assenting to that evaluation. Epictetus locates freedom in the use of impressions and the rational faculty of choice, often called prohairesis. His account does not make control effortless: training is required, and illness, coercion, and social position remain real conditions even when they cannot determine a person’s ethical response."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "The discipline of assent"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Roles, relationships, and duty",
+        "paragraphs": [
+          "Stoic discipline is not simply private withdrawal. Epictetus asks students to act appropriately as children, siblings, citizens, and human beings, with duties shaped by relationships. The role language can support care and responsibility, but it also raises questions about how inherited social roles should be evaluated. Reading the passages in their Roman context helps distinguish ethical attention from passive acceptance of every institution."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "The discipline of action"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "How to begin reading",
+        "paragraphs": [
+          "Start with Enchiridion chapters 1–5, then compare those compressed reminders with the fuller arguments in Discourses. The handbook makes memorable distinctions, while the conversations show how Epictetus applies them under pressure and responds to misunderstandings. Read the text as a set of exercises to examine, rather than as a guarantee that hardship can be overcome by attitude alone."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "chapters 1–5"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The disciplines of practice",
+        "paragraphs": [
+          "Epictetus organizes training around desire, action, and assent. The first asks students to want what is genuinely theirs to govern; the second concerns duties and conduct toward others; the third examines the judgments by which appearances are accepted as true. These are not three detached school subjects. They describe recurring moments in ordinary life: meeting a loss, deciding how to treat someone, and testing the thought that an event has made one miserable. The Discourses return to the same exercises because understanding a rule once is different from being able to use it under pressure.",
+          "The practical separation of disciplines also clarifies why Epictetus criticizes students who can recite Stoic doctrines but fail to act well. Knowledge of a rule is not yet a trained disposition. He asks students to examine what they value, rehearse difficult situations, and notice the judgments that prompt an impulse. This is a pedagogy of repeated attention, and its success is measured in conduct rather than display of cleverness."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Educational method; §4.5 Emotional adjustment"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Educational method; §4.5 Emotional adjustment"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What freedom means",
+        "paragraphs": [
+          "Epictetus does not define freedom as getting the outcomes one wants. A person may be physically restrained or deprived of property while retaining the capacity to assess impressions and choose a response. That claim gives ethical agency a domain that political power cannot simply command. It should not be mistaken for saying that slavery, illness, or poverty are unreal or morally acceptable. Epictetus himself had been enslaved, and his distinction concerns responsibility for judgment, not a denial of material injury or the duties others have toward people subject to coercion.",
+          "Epictetus’s account of freedom can be read as a response to the instability of civic status in the Roman Empire. It offers a form of agency that is not identical with legal or political liberty, and it can comfort those who lack control over circumstances. But these senses must not be confused: internal freedom does not substitute for emancipation from slavery or for institutions that protect people from coercion. The distinction helps describe his argument while preserving the injustice of the conditions around it."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.3 Volition; §4.8 Mind and body"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.3 Volition; §4.8 Mind and body"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Desire, loss, and emotional life",
+        "paragraphs": [
+          "Stoic therapy begins by asking what value a person has assigned to an impression. Fear, grief, and anger are not treated merely as bodily disturbances to suppress; they involve judgments about what is good, bad, or necessary. Epictetus asks students to examine those judgments before they become settled impulses. This can clarify how an expectation intensifies distress, but readers should not turn the exercise into a demand that people experiencing grief simply choose not to feel it. The text addresses philosophical training and responsibility, not a universal substitute for care or social support.",
+          "His counsel often begins by asking what a person has treated as indispensable. If reputation or another person’s conduct is treated as necessary to one’s good, emotional dependence follows. Reframing desire is intended to make ethical action steadier, not to make someone invulnerable or indifferent to others. The school’s account of emotion is more precise than the modern slogan “control what you can”; it connects appraisal, desire, choice, and duty to a wider Stoic theory of value."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.4 Value; §4.5 Emotional adjustment"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.4 Value; §4.5 Emotional adjustment"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reason, nature, and kinship",
+        "paragraphs": [
+          "Epictetus describes human beings as rational creatures capable of examining how they use appearances. He also gives this capacity a religious dimension: rational agency is connected to kinship with the divine and to a larger order of nature. The point is not that a person can control the world, but that each person can participate in it through judgment and conduct. His arguments draw on Stoic theology and should be read in that historical frame; contemporary readers may find the ethical picture compelling without adopting its account of providence or the gods."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.1 Rationality; §4.2 Kinship with god"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Roles without passivity",
+        "paragraphs": [
+          "Epictetus asks what a person’s relationships require: a child, sibling, neighbor, citizen, or fellow human being has responsibilities that differ by circumstance. Role ethics gives practical content to the discipline of action and challenges the caricature of Stoicism as indifference to other people. At the same time, roles can be inherited within unjust arrangements. Epictetus’s passages emphasize performing one’s part well, but modern readers should ask how this advice interacts with resistance, unequal power, and obligations to change harmful institutions. The text offers a demanding personal ethic, not a complete political program.",
+          "Epictetus’s examples of roles are not a complete theory of social institutions, but they do resist the idea that Stoic practice is withdrawal. A person is asked to consider the relation they occupy and what conduct is fitting there, while remembering that the role does not determine the outcome. The ethical task is to act with integrity even when another person fails to respond well. This emphasis on one’s own conduct can be valuable, provided it is not used to excuse those who exploit or coerce others."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.6 Appropriate other-concern"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.6 Appropriate other-concern"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The teacher’s method",
+        "paragraphs": [
+          "The Discourses preserve a style of teaching that moves between questions, provocation, humor, and direct correction. Epictetus can sound severe because he is challenging students who claim to value virtue while remaining governed by status or fear. Arrian’s role is essential: he presents himself as recording the teacher’s conversations, and the surviving work is not a stenographic transcript untouched by selection. The form therefore gives evidence both of Epictetus’s arguments and of how a student shaped them for readers. Comparisons with Plato’s Socrates are useful, though they do not make the two thinkers interchangeable."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and Works; §5 Educational method"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading the handbook beside the conversations",
+        "paragraphs": [
+          "The Enchiridion condenses practical reminders into a short handbook, while the Discourses show arguments being worked through with students. Reading only the handbook can make Stoicism seem like a list of slogans; reading only isolated exchanges can hide the repeated structure of its exercises. Compare a brief rule with the longer conversation that tests it, and note where the wording in translation makes a claim sound more absolute than its context. The distinction between choice and outcome is most useful when read alongside Epictetus’s discussions of action, relationships, and the conditions that remain outside a person’s control."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and Works; §5 Educational method"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Epictetus",
+        "href": "https://plato.stanford.edu/entries/epictetus/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Epictetus, Enchiridion, trans. George Long",
+        "href": "https://www.gutenberg.org/files/10661/10661-h/10661-h.htm",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import EntryArtwork from './entry-artwork';
-import { DirectoryHeader, DirectoryPagination } from './directory-controls';
+import { DirectoryHeader, DirectoryPagination, DirectorySelect } from './directory-controls';
 import {
   directoryPageSizes,
   useDirectoryState,
@@ -29,7 +29,7 @@ const workDirectoryConfig: DirectoryStateConfig = {
 type WorkView = 'grid' | 'list';
 const workViewKey = 'aporia-library-view';
 
-function WorkCard({ entry, view }: { entry: WorkEntry; view: WorkView }) {
+export function WorkCard({ entry, view }: { entry: WorkEntry; view: WorkView }) {
   const year = workYearFromCompositionDate(entry.compositionDate);
   return (
     <li className="work-directory__item">
@@ -124,28 +124,30 @@ export default function WorkDirectory({ entries }: { entries: WorkEntry[] }) {
             <input type="search" placeholder="Search title, author, translator…" value={state.query}
               onChange={(event) => update({ ...state, query: event.currentTarget.value, page: 1 }, 'replaceState')} />
           </label>
-          <label><span>Filter by author</span>
-            <select value={state.filters.author} onChange={(event) => update({ ...state, filters: { ...state.filters, author: event.currentTarget.value }, page: 1 })}>
-              <option value="all">All authors</option>
-              {authors.map((author) => <option key={author} value={author}>{author}</option>)}
-            </select>
-          </label>
-          <label><span>Filter by period</span>
-            <select value={state.filters.period} onChange={(event) => update({ ...state, filters: { ...state.filters, period: event.currentTarget.value }, page: 1 })}>
-              <option value="all">All periods</option>
-              {workPeriods.map((period) => <option key={period.value} value={period.value}>{period.label}</option>)}
-            </select>
-          </label>
-          <label><span>Sort works</span>
-            <select value={state.sort} onChange={(event) => update({ ...state, sort: event.currentTarget.value, page: 1 })}>
-              {workDirectorySorts.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
-            </select>
-          </label>
-          <label><span>Works per page</span>
-            <select value={state.pageSize} onChange={(event) => update({ ...state, pageSize: Number(event.currentTarget.value), page: 1 })}>
-              {directoryPageSizes.map((size) => <option key={size} value={size}>{size} per page</option>)}
-            </select>
-          </label>
+          <DirectorySelect
+            label="Filter by author"
+            value={state.filters.author}
+            options={[{ value: 'all', label: 'All authors' }, ...authors.map((author) => ({ value: author, label: author }))]}
+            onChange={(author) => update({ ...state, filters: { ...state.filters, author }, page: 1 })}
+          />
+          <DirectorySelect
+            label="Filter by period"
+            value={state.filters.period}
+            options={[{ value: 'all', label: 'All periods' }, ...workPeriods]}
+            onChange={(period) => update({ ...state, filters: { ...state.filters, period }, page: 1 })}
+          />
+          <DirectorySelect
+            label="Sort works"
+            value={state.sort}
+            options={workDirectorySorts}
+            onChange={(sort) => update({ ...state, sort: sort as typeof state.sort, page: 1 })}
+          />
+          <DirectorySelect
+            label="Works per page"
+            value={String(state.pageSize)}
+            options={directoryPageSizes.map((size) => ({ value: String(size), label: `${size} per page` }))}
+            onChange={(pageSize) => update({ ...state, pageSize: Number(pageSize), page: 1 })}
+          />
           <div className="work-directory__view-switch" role="group" aria-label="Work display mode">
             <button type="button" aria-pressed={view === 'grid'} onClick={() => setViewMode('grid')}>Bookshelf</button>
             <button type="button" aria-pressed={view === 'list'} onClick={() => setViewMode('list')}>Bibliographic list</button>

@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "henry-david-thoreau",
+  "payload": {
+    "title": "Henry David Thoreau",
+    "lifespan": "1817–1862",
+    "editorialDepth": "standard",
+    "summary": "Henry David Thoreau’s essays, journals, and natural history connect deliberate living with conscience, political responsibility, and attention to place. Walden recounts an experiment near Concord, not a universal recipe for self-sufficiency. His account of civil resistance challenges readers to consider when obedience makes a person complicit in injustice.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Appletons%27_Thoreau_Henry_David.jpg",
+      "alt": "Printed portrait illustration of Henry David Thoreau.",
+      "creator": "Artist not identified on the Commons file page",
+      "sourceTitle": "Appletons' Thoreau Henry David.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "Concord, reform, and observation",
+        "paragraphs": [
+          "Thoreau lived in Massachusetts from 1817 to 1862 and was associated with Transcendentalist writers while developing distinctive work in natural history and political criticism. He taught, surveyed land, lectured, and kept extensive journals. His life at Walden Pond was an experiment near family and town, not a total escape from society."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Walden and deliberate living",
+        "paragraphs": [
+          "Walden examines labor, consumption, shelter, time, and attention through a literary account of living near the pond. Its first-person narrative was revised after the experiment and is not a daily transcript. Thoreau asks readers to distinguish needs from habits and to notice how economic routines shape freedom, but his circumstances and access to resources matter when evaluating the experiment."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Walden"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Conscience and civil resistance",
+        "paragraphs": [
+          "“Resistance to Civil Government,” later known as “Civil Disobedience,” argues that individuals should not lend themselves to unjust government. Thoreau’s refusal to pay a poll tax was tied to slavery and the Mexican-American War. The essay does not supply a complete theory of protest or collective organizing, and later activists have adapted it in different ways."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Civil disobedience"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Nature as careful attention",
+        "paragraphs": [
+          "Thoreau’s natural history combines observation with reflection on seasonal change, animals, and landscapes. Nature is not merely a backdrop for personal insight; detailed attention can challenge human-centered assumptions and reveal ecological interdependence. His nineteenth-century science and language have limits, but his journals show a sustained practice of looking closely at local environments.",
+          "In Walden and his journals, observation of seasons, plants, animals, and weather is a sustained intellectual practice. Thoreau’s natural writing does not simply use landscape as a metaphor for private feeling; it records details and tests how attention changes a person’s relation to place. His account of “wildness” raises a tension between preservation and human use. Notice the labor and revision behind the prose, while remembering that his Concord experience was shaped by property, community, and circumstances not shared by everyone."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Natural history"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Natural history"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Simplicity, labor, and social critique",
+        "paragraphs": [
+          "Thoreau’s praise of simplicity questions how labor and material desire consume life. Yet his claims can be challenged where they understate the unequal conditions that determine who can choose simplicity. Reading him critically means asking whose work supports an experiment and how individual conscience relates to collective political action."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Social critique"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading path",
+        "paragraphs": [
+          "Begin with “Economy” and “Where I Lived” in Walden, then read “Civil Disobedience” alongside the historical contexts of slavery and expansion. Compare his prose with journal and natural-history writing. Project Gutenberg’s text is an older public-domain edition; modern annotated editions may clarify textual changes and historical references."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "“Economy”; “Where I Lived”; “Conclusion”"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A philosopher of deliberate living",
+        "paragraphs": [
+          "Thoreau was born in Concord, Massachusetts, in 1817 and studied at Harvard before returning to work as a teacher, surveyor, writer, and naturalist. His life near Walden Pond lasted about two years, but Walden is a carefully composed book, not a simple diary of self-sufficiency. He lived within reach of Concord and relied on social relations even as he tested a simpler way of living. The work asks what people need, how habits consume time, and whether daily life reflects considered values."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Walden and the experiment of simplicity",
+        "paragraphs": [
+          "Walden presents a deliberate experiment in living with fewer material demands and closer attention to place. Thoreau does not claim that everyone should copy his hut or withdraw permanently from society. He tests conventions about work, ownership, comfort, and success, asking whether people spend their lives paying for things they do not need. The book’s literary structure—seasonal chapters, observation, humor, and reflection—turns the experiment into an argument. Its account of simplicity remains connected to a particular landscape and to the labor and resources available to its author."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Walden"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Attention, nature, and wildness",
+        "paragraphs": [
+          "Thoreau’s natural history joins close observation with philosophical reflection. Nature is not merely scenery or a resource; it offers ways to question human assumptions and the authority of social convention. His writing records plants, animals, weather, and seasonal change with scientific care, while also using wildness to think about vitality and freedom. His work has inspired environmental thought, but modern conservation language should not be projected backward without distinction. Thoreau’s view of nature can be both ethically suggestive and shaped by nineteenth-century ideas about wilderness and settlement."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Nature and wildness"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Conscience and civil disobedience",
+        "paragraphs": [
+          "In “Resistance to Civil Government,” later known as “Civil Disobedience,” Thoreau argues that individuals should not lend themselves to injustice simply because it is legal or widely accepted. His refusal to pay a poll tax and brief imprisonment inform the essay, but it is not only a personal anecdote. He asks when conscience imposes a duty to withdraw cooperation from an unjust state. The essay later influenced activists including Gandhi and Martin Luther King Jr., though their political contexts and strategies differed from Thoreau’s.",
+          "“Civil Disobedience” begins from a question about the relation between individual conscience and a government that supports injustice. Thoreau’s refusal to pay a poll tax opposed slavery and the Mexican-American War; it was not an abstract endorsement of every refusal to obey law. His argument asks whether legality can excuse participation in wrongdoing and what costs a person should accept for dissent. Later movements adapted the essay in different contexts; distinguish those receptions from Thoreau’s own account and its nineteenth-century setting."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Civil disobedience"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Civil disobedience"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Self-reliance and social obligation",
+        "paragraphs": [
+          "Thoreau’s emphasis on individual conscience can sound like a celebration of private preference. Yet his political writing addresses complicity in slavery and war, asking what obligations a person has when public institutions act unjustly. His ideal of self-reliance is not simply independence from all other people; it is an effort to live according to examined principles rather than inherited routines. A critical reading should ask how personal moral action connects to collective organization and what the essay leaves unresolved about political change."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Civil disobedience; §5 Ethics and society"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Education, work, and the use of time",
+        "paragraphs": [
+          "Thoreau questions schooling and employment when they train people to repeat convention without learning how to live. His own experience as a teacher and his observations of local labor inform this critique. In Walden he measures costs not only in money but in hours of life. The argument is not that specialized learning or work is worthless; it asks whether a person’s labor serves needs they have chosen or merely reproduces a cycle of acquisition. The critique remains powerful but can understate the constraints faced by people with fewer choices than Thoreau had."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Walden; §6 Education and work"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Influences and intellectual range",
+        "paragraphs": [
+          "Thoreau read classical Greek and Roman writers, Asian religious and philosophical texts, and European idealist and Romantic works. These influences appear in his essays and notebooks, but they do not add up to a single school affiliation. He was an eclectic thinker who used inherited materials to form an original account of attention, nature, and action. Claims about Asian influence should be specific to texts and translations available to him, avoiding broad statements that treat diverse traditions as interchangeable sources of “Eastern wisdom.”"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Influences and reception"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading path through Thoreau",
+        "paragraphs": [
+          "Read Walden as a sequence of arguments about economy, work, solitude, society, and observation, not just as a nature memoir. Pair it with \"Resistance to Civil Government\" to compare personal discipline with political dissent, then consult \"Walking\" for his account of wildness. A modern scholarly edition can clarify revisions and the essay’s original title and publication history. Read Thoreau’s claims alongside the histories of slavery, Indigenous land, and social inequality that shaped Concord and the United States."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 Walden; §4 Civil disobedience"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Internet Encyclopedia of Philosophy: Henry David Thoreau",
+        "href": "https://iep.utm.edu/thoreau/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Henry David Thoreau, Walden",
+        "href": "https://www.gutenberg.org/ebooks/205",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

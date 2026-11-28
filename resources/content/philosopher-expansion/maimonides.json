@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "maimonides",
+  "payload": {
+    "title": "Maimonides",
+    "lifespan": "1138–1204 CE",
+    "editorialDepth": "standard",
+    "summary": "Moses Maimonides joined Jewish law, medicine, and philosophy in works that address how human beings can speak truthfully about God and live under revealed law. The Guide of the Perplexed engages Aristotle and Islamic philosophy, while the Mishneh Torah organizes Jewish legal tradition. His writing is shaped by a multilingual medieval world and invites careful attention to audience and genre.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Maimonides-2.jpg",
+      "alt": "Later engraved portrait of Moses Maimonides.",
+      "creator": "Blaisio Ugolino",
+      "sourceTitle": "Maimonides-2.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "Life in a multilingual medieval world",
+        "paragraphs": [
+          "Maimonides was born in Córdoba in 1138, lived through political upheaval in the western Islamic world, and eventually settled in Egypt, where he served as a physician and communal leader. His life crossed Arabic-speaking and Jewish scholarly contexts. Later accounts often simplify the route; his own writings and the historical record should guide claims about his biography."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Law and philosophical inquiry",
+        "paragraphs": [
+          "The Mishneh Torah organizes Jewish legal teaching into a comprehensive code, while the Guide of the Perplexed addresses readers troubled by apparent conflicts between philosophy and scripture. These works differ in genre and audience. Maimonides should not be read as if the Guide were a secret key that cancels the legal project; his thought connects intellectual inquiry with practice and communal life."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Law and philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Negative theology and language about God",
+        "paragraphs": [
+          "Maimonides argues that positive descriptions of God can mislead by implying bodily qualities or limits. Negative attributes tell readers what God is not, while descriptions of divine action refer to effects rather than a grasp of divine essence. This approach aims to protect divine unity and transcendence, but it raises a question about what meaningful religious language can affirm."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Divine attributes"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Aristotle, prophecy, and human perfection",
+        "paragraphs": [
+          "The Guide engages Aristotelian cosmology and psychology alongside Jewish scripture and medieval Islamic philosophical debates. Maimonides treats intellectual perfection and prophetic understanding as related but not identical questions. His account of prophecy draws on human capacities while maintaining a theological framework. Readers should follow the arguments in their textual setting rather than assume he simply adopts or rejects Aristotle."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Prophecy and intellect"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Interpretation and the perplexed reader",
+        "paragraphs": [
+          "The Guide’s structure includes repetitions, tensions, and deliberate interpretive difficulty. Maimonides addresses readers who may be confused by literal readings of scripture or by philosophical claims. This has generated disagreement about whether particular passages conceal a position, teach through contradiction, or address distinct audiences. The uncertainty is part of the work’s method and should be acknowledged rather than resolved by guesswork."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Literary method"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "How to begin",
+        "paragraphs": [
+          "Read selected chapters of the Guide alongside the Mishneh Torah to see how philosophical and legal writing serve different tasks. Scholarship on Maimonides’ Islamic intellectual context is essential, since many of his interlocutors wrote in Arabic. Avoid treating “faith versus reason” as a simple binary that the text neatly settles."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary literature"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Guide of the Perplexed; Mishneh Torah"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A Jewish thinker in a multilingual world",
+        "paragraphs": [
+          "Moses Maimonides was born in Cordova in 1138 and lived through political upheaval that led his family across North Africa and eventually to Egypt. He became a physician, legal scholar, and communal leader as well as a philosopher. His writings were composed in Arabic and Hebrew and addressed different audiences and purposes. These contexts matter: the Mishneh Torah organizes Jewish law, while the Guide of the Perplexed addresses readers troubled by the relation between philosophical reasoning and scripture. No single book represents the whole of his intellectual work."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The Guide and its intended readers",
+        "paragraphs": [
+          "The Guide of the Perplexed is addressed to a student who has studied philosophy and scripture but is unsettled by apparent conflicts between them. Maimonides says its discussions are deliberately complex, using repetition, contradiction, and hints to guide different readers. The structure is not an excuse to impose any desired interpretation; it asks readers to attend to genre, audience, and the limits of the text. A claim in the Guide should be read alongside Maimonides’s legal writings and the immediate argument before treating it as a direct statement of doctrine."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 The Guide of the Perplexed"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Negative theology and divine unity",
+        "paragraphs": [
+          "Maimonides argues that positive attributes can imply composition or limitation when applied literally to God. Instead of saying what God is, he often recommends negation: one may deny that God is bodily, ignorant, or many, while avoiding a human-style description of the divine essence. This apophatic approach aims to protect divine unity and transcendence. It does not mean that all speech about God is useless; actions and effects can be discussed. Readers should distinguish claims about God’s essence from descriptions of divine action and from the language of scripture."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Negative theology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Creation, eternity, and what reason can prove",
+        "paragraphs": [
+          "The Guide examines whether the world is eternal or created and discusses arguments associated with Aristotle and Islamic philosophers. Maimonides argues that demonstration does not decisively prove the world’s eternity, while revelation teaches creation. His treatment is careful: the issue affects how one interprets divine will and scripture, and the philosophical alternatives are not presented as equally established. The discussion has generated disagreement over whether Maimonides privately favors one position or is showing the limits of proof. That controversy should be reported as an interpretive debate, not resolved by claiming access to a hidden doctrine.",
+          "Maimonides examines whether philosophical demonstration can establish that the world began in time or has existed eternally. He argues that neither position is proven in the way some readers assume, then considers how each relates to religious teaching and divine action. This is not a straightforward rejection of Aristotle or a simple proof of creation. It shows how Maimonides handles tensions between inherited interpretation and philosophical reasoning. Distinguish what can be demonstrated, what is plausible, and what is accepted through revelation."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Creation and eternity"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Creation and eternity"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Law, practice, and intellectual perfection",
+        "paragraphs": [
+          "Maimonides connects Jewish law with the formation of a community and the cultivation of individuals. Commandments guide conduct, shape social life, and can prepare a person for intellectual understanding. The Mishneh Torah codifies law in an organized form, while the Guide interprets the purposes and philosophical implications of practice. It would be misleading to separate “religion” from “philosophy” as if one were merely external ritual and the other private speculation. Maimonides asks how disciplined action, knowledge, and the life of the community relate."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Law and the commandments"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Prophecy and the limits of human knowledge",
+        "paragraphs": [
+          "Maimonides treats prophecy as involving intellectual and imaginative capacities, with different levels of prophetic experience. His account draws on Aristotelian psychology while fitting it into a Jewish theological framework. Moses holds a unique position in his account, and prophecy is not simply a supernatural message detached from human capacities. These claims raise questions about how philosophical psychology can explain revelation without reducing it to ordinary cognition. The Guide’s discussions are layered and often cautious; readers should distinguish Maimonides’s explicit claims from scholarly reconstructions of what he may leave unsaid.",
+          "Maimonides treats prophecy through intellectual preparation, imagination, and divine influence. This account draws on philosophical psychology while preserving a theological framework. Prophecy is not merely private inspiration, and it is not equally available to everyone; intellectual and moral preparation matter. His discussion also places Moses in a distinct position within Jewish tradition. Read these claims beside his account of human perfection, but avoid treating philosophical categories as if they exhaust the religious meaning of prophecy. The Guide’s layered argument invites different readers to notice different levels of explanation."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Prophecy"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Prophecy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Providence and the human condition",
+        "paragraphs": [
+          "Maimonides discusses providence in relation to knowledge, intellectual development, and the order of nature. His account does not simply promise that every individual receives visible protection from misfortune. He considers the relation between divine knowledge and particular events, and the role a person’s intellectual and moral development plays in human perfection. These arguments are difficult partly because they connect metaphysics with lived vulnerability. A careful reading avoids turning them into a general guarantee that suffering has an easily identifiable purpose."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Providence and human perfection"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Maimonides across genres",
+        "paragraphs": [
+          "A productive path begins with short selections from the Guide on divine attributes and creation, then compares them with the Mishneh Torah’s organization of practice. The Guide’s translator notes are especially valuable for biblical references, Arabic terminology, and the structure of its arguments. Maimonides also wrote medical and legal works for distinct audiences. Reading across genres helps prevent a philosophical passage from being treated as a substitute for his account of Jewish law, or a legal code as if it expressed all of his metaphysical reasoning."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 The Guide of the Perplexed"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Maimonides",
+        "href": "https://plato.stanford.edu/entries/maimonides/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Stanford Encyclopedia of Philosophy: Maimonides, primary literature guide",
+        "href": "https://plato.stanford.edu/entries/maimonides/#PriLit",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

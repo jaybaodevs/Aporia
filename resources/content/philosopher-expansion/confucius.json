@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "confucius",
+  "payload": {
+    "title": "Confucius",
+    "lifespan": "trad. 551–479 BCE",
+    "editorialDepth": "standard",
+    "summary": "Confucius is approached through the Analects and other early materials that preserve sayings and conversations in layered textual forms. The tradition associates him with ethical cultivation, ritual, humane relationships, and political responsibility. This profile distinguishes the historically uncertain teacher from later Confucian traditions, which developed his ideas in several directions.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Portrait_of_Confucius_by_Michinobu_Kano.jpg/500px-Portrait_of_Confucius_by_Michinobu_Kano.jpg",
+      "alt": "Traditional painted portrait of Confucius by Kano Michinobu.",
+      "creator": "Kano Michinobu",
+      "sourceTitle": "Portrait of Confucius by Michinobu Kano.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A teacher known through a compiled text",
+        "paragraphs": [
+          "The traditional dates for Confucius are 551–479 BCE, but details of his life are mediated by sources written and compiled after his lifetime. The Analects gathers sayings, conversations, and anecdotes associated with him and his students; it was not composed as one continuous book by a single author. It is a central witness to early Confucian thought, not a verbatim transcript."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Learning and the formation of character",
+        "paragraphs": [
+          "The Analects treats learning as more than accumulating information. Study, reflection, practice, and correction work together to shape judgment. The exemplary person (junzi) is not defined simply by birth or rank, but by cultivated conduct. The text’s short exchanges leave many arguments implicit, so readers should attend to who is speaking and what situation gives a saying its force."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Learning and self-cultivation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ren and humane relationships",
+        "paragraphs": [
+          "Ren is often translated as humaneness or benevolence, but no single English word captures every use. The Analects links it with care, reciprocity, and becoming responsive to others. Confucius’s teaching places moral development within relationships rather than treating it as an isolated inward achievement. Later thinkers, especially Mencius and Xunzi, interpret human nature and cultivation differently."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Ren"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ritual as ethical practice",
+        "paragraphs": [
+          "Li refers to ritual forms, propriety, and patterned conduct. In the Analects, ritual is not merely external ceremony: practiced forms can educate feeling and make respect visible. Yet Confucius also criticizes ritual performance detached from sincerity. This creates a productive question for readers: when do shared conventions cultivate regard, and when do they preserve status without moral understanding?"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Ritual and moral practice"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Government and the example of virtue",
+        "paragraphs": [
+          "Confucius contrasts government by punishment with leadership that models virtue and uses ritual to shape public conduct. His political thought assumes social hierarchy and historically specific roles, which should be examined rather than silently universalized. The Analects nevertheless connects public legitimacy to the conduct of rulers, asking whether authority can be sustained through example, trust, and responsibility."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Political philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading the Analects",
+        "paragraphs": [
+          "Begin with Books 1–4 in a named translation, then compare another rendering because key terms such as ren, li, and dao carry interpretive weight. Treat the collection as a conversation across textual layers. For historical context, read scholarly discussion alongside the primary text and avoid treating later Neo-Confucian interpretations as identical with the earliest materials."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Books 1–4"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A life known through layered sources",
+        "paragraphs": [
+          "The traditional dates for Confucius are 551–479 BCE, but the surviving accounts do not provide a modern biography. The Analects presents sayings and encounters associated with him, while other early historical and ritual texts preserve different perspectives. The collection took shape through transmission and later interpretation, so a narrative assembled from its passages should be treated cautiously. This uncertainty does not make philosophical study impossible; it means the reader must distinguish what a text says about Master Kong from what can be established about the historical teacher."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Sources for Confucius’s life and thought"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ritual as moral learning",
+        "paragraphs": [
+          "Ritual propriety, li, is more than external etiquette in the Analects. Repeated forms of greeting, mourning, music, and public conduct train attention to other people and make relationships legible. Confucius asks whether a gesture is performed with the right spirit, not only whether its outward form is correct. Ritual can therefore educate emotion: respect practiced in ordinary acts may shape a person’s disposition. This account also raises a question that remains live in the text—when does inherited form cultivate care, and when does obedience to convention prevent criticism?",
+          "The Analects sometimes depicts ritual as a way to regulate emotion rather than suppress it. Ceremonial forms can make grief, respect, and gratitude publicly intelligible, while music supports a shared emotional order. That account treats ritual as practical knowledge embodied in timing, gesture, and attention. It does not imply that every inherited rite is just: the text’s ideal is that forms express humane relationships. The distinction between meaningful practice and empty performance is therefore internal to the tradition, not a criticism imported from outside."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Ritual psychology and social values"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Ritual psychology and social values"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ren, yi, and the work of character",
+        "paragraphs": [
+          "Ren is often translated as benevolence or humaneness, but the Analects gives it through varied actions rather than one fixed definition. It can involve caring for others, restraining clever self-display, speaking carefully, or treating people with respect. Yi, righteousness, concerns what is fitting or right in a situation and is not reducible to advantage. The virtues work together: judgment needs sensitivity to others, while good intentions need forms of conduct that can be recognized and sustained. Later thinkers developed these ideas in different directions, so the Analects should not be treated as the whole of a later Confucian tradition.",
+          "The passage known as the “silver rule”—not imposing on others what one would not want oneself-offers one practical expression of concern, but it does not exhaust ren. Other passages connect humane conduct to restraint, respect, and appropriate speech. Yi asks a person to respond to what is fitting rather than calculate only personal gain. These concepts invite judgment in context; they are not a checklist that removes the need to understand relationships or consequences."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Virtues and character formation"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Virtues and character formation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The junzi and education",
+        "paragraphs": [
+          "The junzi, often translated \"gentleman\" or \"exemplary person,\" is an ethical ideal shaped through learning and practice. In the Analects, education includes study of classical culture, attention to models from the past, self-correction, and learning how to act with others. It is not simply the accumulation of information or a claim that virtue belongs to an inherited elite. The text repeatedly contrasts moral development with status-seeking, while still reflecting a society organized through roles and hierarchy. Reading those tensions prevents the junzi from being reduced either to a modern egalitarian ideal or to a title of birth.",
+          "The Analects repeatedly presents learning as dialogical: students ask questions, receive correction, and observe exemplary conduct. Memorizing texts without reflecting on them is inadequate, just as reflection without learning from inherited sources is incomplete. The junzi is formed through this combination of study, practice, and self-examination. Since the collection preserves multiple voices and moments, its portrait of education is not a curriculum in the modern institutional sense, but a lifelong cultivation within a community of teachers and peers."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Virtues and character formation"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Virtues and character formation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Family, roles, and the state",
+        "paragraphs": [
+          "The Analects treats family relationships as an early setting for learning responsibility, especially through filial conduct and care among siblings. It also extends ethical expectations to rulers and officials: authority should be exercised through example and moral responsibility, not only threat or punishment. These connections do not make the family and state identical, nor do they settle how conflicting duties should be resolved. The text’s role-based vision has supported influential accounts of mutual obligation, but it also deserves critical reading about gender, hierarchy, and whose interests are represented in its political order.",
+          "The text’s emphasis on filial piety can be read as an account of moral formation through close relationships, but it also raises difficult questions about obedience. Several passages value remonstrance: a child or adviser should respectfully point out a superior’s error rather than silently endorse it. This makes role ethics reciprocal and morally demanding, not simply hierarchical submission. The balance between respect and correction matters when assessing Confucius’s account of family duty and political counsel."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 The family and the state"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 The family and the state"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Tradition, interpretation, and later Confucianism",
+        "paragraphs": [
+          "Confucius became a major symbol in Chinese intellectual and political history, but later communities selected and interpreted the texts associated with him in different ways. Han commentators linked the Analects to education and statecraft; Song thinkers later read it within a Neo-Confucian framework shaped partly through engagement with Buddhism and Daoism. \"Confucianism\" can therefore refer to several related but non-identical traditions. The philosopher profile focuses on the early material associated with Confucius and marks later development separately, rather than projecting later doctrines backward onto the teacher."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Confucius as Chinese philosopher and symbol of traditional culture"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading the Analects carefully",
+        "paragraphs": [
+          "The Analects is a collection of short passages, not a continuous treatise with one argument unfolding chapter by chapter. Read a saying in its immediate exchange, then compare its treatment of a virtue or practice elsewhere in the collection. Numbering and translation choices vary by edition; include book and passage numbers when citing a line. It is also useful to compare how different translations handle ren, li, junzi, and dao, since no single English equivalent captures their range. A reader should separate the text’s early conversations from later commentary and from the broad modern label \"Confucian.\""
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Sources for Confucius’s life and thought; §3 Ritual psychology and social values"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Confucius",
+        "href": "https://plato.stanford.edu/entries/confucius/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Confucius, Analects, trans. James Legge",
+        "href": "https://www.gutenberg.org/ebooks/3330",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

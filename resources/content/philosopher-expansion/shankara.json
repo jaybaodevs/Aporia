@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "shankara",
+  "payload": {
+    "title": "Śaṅkara",
+    "lifespan": "8th century CE; precise dates disputed",
+    "editorialDepth": "standard",
+    "summary": "Śaṅkara is a major classical exponent of Advaita Vedānta, a tradition that interprets the Upaniṣads through a rigorous account of nonduality. His commentaries analyze knowledge, selfhood, and brahman, while the historical attribution of works and details of his life remain contested. His thought belongs to a living Indian philosophical tradition, not merely a historical precursor to modern idealism.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Adi_Shankara_Kodachadri_Kollur.JPG/500px-Adi_Shankara_Kodachadri_Kollur.JPG",
+      "alt": "Photograph of a statue of the Indian philosopher Adi Shankara at Sarvajna Peedam.",
+      "creator": "Abhith",
+      "sourceTitle": "Adi Shankara Kodachadri Kollur.JPG",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A biography shaped by tradition",
+        "paragraphs": [
+          "Śaṅkara is generally placed in the eighth century CE, though traditional biographies include episodes that are difficult to establish historically. The works securely or plausibly associated with him are primarily commentaries on foundational Vedānta texts. The attribution of many devotional and pedagogical works is disputed. A careful profile distinguishes the historical commentator from the larger later Śaṅkara tradition."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Advaita and nonduality",
+        "paragraphs": [
+          "Advaita means “not two.” Śaṅkara’s Advaita Vedānta interprets the Upaniṣads as teaching that brahman is ultimate reality and that the deepest self (ātman) is not ultimately separate from it. This is not the ordinary claim that individual personalities are interchangeable. It is an account of what is fundamental and how ignorance leads people to take plurality as self-grounding.",
+          "Advaita Vedānta teaches nonduality, but its account should not be paraphrased as the claim that everyday differences are simply unreal in every sense. Śaṅkara interprets Upaniṣadic statements about self and Brahman through distinctions among levels of understanding and the role of ignorance. The path involves knowledge grounded in scripture and reasoning, not a casual assertion of unity. His commentaries argue against rival schools as well as explain a tradition. Because texts attributed to Śaṅkara vary in authorship certainty, tie conclusions to specific works rather than a generalized corpus."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Advaita Vedānta"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Advaita Vedānta"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Knowledge, ignorance, and liberation",
+        "paragraphs": [
+          "For Śaṅkara, liberating knowledge removes ignorance about the self and brahman; it does not produce a new reality that was previously absent. The role of disciplined study, reasoning, and contemplative practice is debated across Advaita interpretations. His arguments depend on scriptural authority as well as philosophical analysis, so the relation between revelation and reasoning should remain visible."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Knowledge and liberation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Appearance and levels of reality",
+        "paragraphs": [
+          "Advaita distinguishes ordinary experience from ultimate understanding without simply declaring the world nonexistent. The world functions in everyday life, while its status is interpreted through dependence on brahman and the effects of ignorance. Later summaries often use the analogy of mistaking a rope for a snake, but the analogy should not replace the detailed arguments in Śaṅkara’s commentaries."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "World and appearance"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Debate within Indian philosophy",
+        "paragraphs": [
+          "Śaṅkara’s interpretations emerged amid debates with Buddhist, Mīmāṃsā, and other Vedānta thinkers. Advaita’s claims about self, consciousness, and ultimate reality were challenged by rival schools that offered different accounts of difference and knowledge. The living tradition includes internal disagreements and subsequent developments; not every position later called Advaita can be attributed directly to Śaṅkara."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Philosophical debates"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Śaṅkara",
+        "paragraphs": [
+          "Begin with an annotated translation of a short Upaniṣad commentary or selected passages from the Brahmasūtrabhāṣya, alongside scholarship on Advaita’s arguments. Sanskrit terms are not always captured by one English equivalent. Read the philosophical claims within Indian debates and avoid translating nonduality into an unqualified modern claim that “everything is one.”"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary literature"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Brahmasūtrabhāṣya; Upaniṣad commentaries"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A philosopher in the Advaita Vedānta tradition",
+        "paragraphs": [
+          "Śaṅkara is traditionally dated to the eighth century CE, though the details of his life are difficult to establish and later accounts include hagiographic elements. He is a central teacher of Advaita Vedānta, a nondual interpretation of the Upaniṣads, Bhagavad Gītā, and Brahma Sūtras. The texts reliably attributed to him are fewer than the many works later associated with his name. A profile should distinguish the historical philosopher, the major commentaries, and the long lineage of teachers who inherited the title Śaṅkarācārya."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Advaita and the relation of self and Brahman",
+        "paragraphs": [
+          "Advaita means \"not two.\" Śaṅkara’s interpretation holds that ultimate reality, Brahman, is not divided into independent subjects and objects, and that the deepest self, atman, is not ultimately separate from Brahman. This claim is argued through scriptural interpretation and philosophical reasoning. It should not be simplified to \"everything is one\" without explaining what kind of reality is being denied and what remains true at the level of ordinary experience. The relation between ultimate knowledge and everyday plurality is a central interpretive problem, not a slogan that resolves the work’s arguments."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Nondualism"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ignorance and superimposition",
+        "paragraphs": [
+          "Śaṅkara explains ordinary experience through avidya, often translated ignorance, and adhyasa, superimposition: features of self and non-self are mistakenly attributed to one another. The error is not merely a lack of information; it structures how a person experiences agency, body, and world. Knowledge removes this misidentification rather than producing Brahman as a new object. Scholars debate how to understand ignorance in Śaṅkara’s own writings and in later Advaita systems. It is therefore important not to attribute every later technical account to Śaṅkara without qualification."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Ignorance and superimposition"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Knowledge, scripture, and reasoning",
+        "paragraphs": [
+          "For Śaṅkara, the Upaniṣads are a source of knowledge about Brahman that cannot be obtained through perception alone. Reasoning remains important: it helps interpret scripture, examine objections, and remove misunderstandings. But reason does not independently manufacture the realization that the texts communicate. His commentaries therefore work through close reading, linguistic analysis, and debate with rival philosophical schools. Understanding Advaita requires attention to this method and to the authority of the Sanskrit sources within the broader Vedanta tradition."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Scripture and knowledge"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The status of the world",
+        "paragraphs": [
+          "Advaita’s account of the world is often described through levels of reality, but such terms require care. Ordinary objects and ethical practices function within experience, even if they are not ultimately independent of Brahman. This does not mean the world is simply nonexistent in the same way as a square circle. Śaṅkara’s arguments concern dependence, error, and what knowledge finally reveals. Later Advaita writers systematize these distinctions in different ways, so readers should separate Śaṅkara’s own commentarial arguments from later formulations about maya and appearance."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 The world and levels of reality"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Liberation and the role of practice",
+        "paragraphs": [
+          "Liberation, moksha, is tied to knowledge of the self’s non-difference from Brahman. Ethical discipline, meditation, and ritual can prepare and steady a seeker, but they do not produce liberation as an effect in time in the same way as an ordinary action produces a result. This distinction helps explain why Śaṅkara debates the relation between knowledge and ritual action. It should not be turned into a claim that conduct is irrelevant; preparatory disciplines shape the person capable of inquiry, and the tradition’s account of the path is more layered than a single moment of intellectual assent."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Liberation and practice"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Works and questions of authorship",
+        "paragraphs": [
+          "Śaṅkara’s commentaries on major Upaniṣads, the Bhagavad Gītā, and the Brahma Sūtras are central to his philosophical reputation. Many short treatises, hymns, and devotional works are also attributed to him, but their authorship is disputed; later monastic teachers bearing his title contributed to the growth of the corpus. A responsible reading guide should label uncertain works rather than treating every text in a traditional collection as securely authored by the eighth-century philosopher. The distinction matters because later Advaita doctrine and devotional practice developed over centuries.",
+          "Śaṅkara is traditionally associated with commentaries on the Upaniṣads, Bhagavad Gītā, and Brahma Sūtras, alongside independent works. Modern scholarship does not treat every text attributed to him as equally secure. This matters because a verse text or devotional hymn may differ in style and doctrine from commentarial works used to reconstruct his philosophy. Note genre, transmission history, and scholarly judgment attached to each text. This caution does not diminish the tradition’s importance; it clarifies which arguments can confidently be assigned to the historical author."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §7 Authorship and reception"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §7 Authorship and reception"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "How to begin reading Śaṅkara",
+        "paragraphs": [
+          "Start with a reliable translation of the Brahma Sutra commentary or selected Upanishad commentaries, accompanied by an introduction to Vedanta terminology. Compare passages where Śaṅkara interprets scriptural statements about the self and Brahman, and note how he answers rival schools. Use works such as Vivekachudamani only with an authorship caveat, since its traditional attribution is disputed. Read the argument in its scriptural and debate context rather than importing modern \"nonduality\" language as if it were equivalent to Śaṅkara’s technical claims."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Nondualism; §4 Scripture and knowledge"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Śaṅkara",
+        "href": "https://plato.stanford.edu/entries/shankara/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Stanford Encyclopedia of Philosophy: Śaṅkara, primary literature guide",
+        "href": "https://plato.stanford.edu/entries/shankara/#PriLit",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

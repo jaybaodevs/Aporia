@@ -2,8 +2,9 @@ import { createInterface } from 'node:readline/promises';
 import { stdin, stdout } from 'node:process';
 import { spawnSync } from 'node:child_process';
 import { createClient } from '@supabase/supabase-js';
-import { normalizeMigrationRecords, planHostedImport } from './migrate-content-core.mjs';
+import { normalizeExpandedProfileRecords, normalizeMigrationRecords, planHostedImport } from './migrate-content-core.mjs';
 import { readStaticContent } from './static-content-export.mjs';
+import { readExpandedPhilosopherRecords } from './profile-expansion-source.mjs';
 import { validateHostedImportSettings } from './hosted-import-guard.mjs';
 
 function readPassword(prompt) {
@@ -56,7 +57,7 @@ function countKinds(records) {
   ]));
 }
 
-async function prepareImport(client, records) {
+async function prepareImport(client, records, { replacePublished = false } = {}) {
   const plans = [];
   const conflicts = [];
   for (const record of records) {
@@ -69,7 +70,7 @@ async function prepareImport(client, records) {
       : { data: [], error: null };
     if (versionsResult.error) throw new Error('Could not read hosted content versions.');
     const versions = versionsResult.data ?? [];
-    const { action } = planHostedImport(record.payload, versions);
+    const { action } = planHostedImport(record.payload, versions, { replacePublished });
     plans.push({ record, item, versions, action });
     if (action === 'conflict') conflicts.push(record.kind + ':' + record.slug);
   }
@@ -125,12 +126,22 @@ async function main() {
     process.env.APORIA_HOSTED_SUPABASE_PUBLISHABLE_KEY,
   );
   ensureCompiledContent();
-  const source = await readStaticContent();
-  const records = normalizeMigrationRecords(source.entries, source.featuredQuotes);
+  const profilesOnly = process.argv.includes('--profiles-only');
+  let records;
+  if (profilesOnly) {
+    records = normalizeExpandedProfileRecords(await readExpandedPhilosopherRecords());
+  } else {
+    const source = await readStaticContent();
+    records = normalizeMigrationRecords(source.entries, source.featuredQuotes);
+  }
   const counts = countKinds(records);
   stdout.write('Target: hosted Aporia project (jyiewaqbmlcflpblunph)\n');
   stdout.write('Validated import: ' + JSON.stringify(counts) + ' — ' + records.length + ' records.\n');
-  stdout.write('This publishes the initial catalog in Supabase. It does not deploy the public site.\n');
+  if (profilesOnly) {
+    stdout.write('Profile-only mode publishes the authored expanded philosopher profiles; ideas, works, and featured quotes are untouched.\n');
+  } else {
+    stdout.write('This publishes the initial catalog in Supabase. It does not deploy the public site.\n');
+  }
 
   const rl = createInterface({ input: stdin, output: stdout });
   try {
@@ -148,11 +159,16 @@ async function main() {
       throw new Error('This account is not the configured owner.');
     }
     try {
-      const plans = await prepareImport(client, records);
+      const plans = await prepareImport(client, records, { replacePublished: profilesOnly });
+      if (profilesOnly) {
+        stdout.write('Profiles in scope: ' + plans.map((plan) => plan.record.slug).join(', ') + '\n');
+      }
       const planned = plans.filter((plan) => plan.action !== 'skip').length;
       const alreadyCurrent = plans.length - planned;
       stdout.write('Ready to publish: ' + planned + ' record(s); already current: ' + alreadyCurrent + '.\n');
-      const confirmation = 'IMPORT ' + records.length + ' RECORDS TO APORIA HOSTED PROJECT';
+      const confirmation = profilesOnly
+        ? 'PUBLISH ' + records.length + ' PHILOSOPHER PROFILES TO APORIA HOSTED PROJECT'
+        : 'IMPORT ' + records.length + ' RECORDS TO APORIA HOSTED PROJECT';
       const confirmRl = createInterface({ input: stdin, output: stdout });
       let response;
       try {

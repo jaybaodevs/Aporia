@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "al-ghazali",
+  "payload": {
+    "title": "Al-Ghazali",
+    "lifespan": "c. 1056–1111 CE",
+    "editorialDepth": "standard",
+    "summary": "Al-Ghazali’s work spans Islamic theology, jurisprudence, philosophy, and spiritual practice. His critique of selected metaphysical claims in The Incoherence of the Philosophers is often misrepresented as a rejection of reason or all philosophy. His own arguments use careful analysis and distinguish forms of knowledge, making his relationship to philosophical inquiry more complex than a simple opposition.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Al-Ghazali_by_Khalil_Gibran.png",
+      "alt": "Kahlil Gibran’s imaginative depiction of al-Ghazali; it is not a verified likeness.",
+      "creator": "Kahlil Gibran",
+      "sourceTitle": "Al-Ghazali by Khalil Gibran.png",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A scholar across disciplines",
+        "paragraphs": [
+          "Abu Hamid al-Ghazali lived from 1058 to 1111 and studied and taught within the institutions of the Seljuk period. His career included law, theology, philosophical study, and periods of withdrawal and return to teaching. The autobiographical Deliverance from Error narrates an intellectual crisis, but it is also a carefully composed account of how certainty and authority should be assessed."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Engaging the philosophers",
+        "paragraphs": [
+          "Al-Ghazali studied philosophical works before criticizing positions he associated with the falasifa, especially Avicenna and al-Farabi. The Incoherence of the Philosophers examines twenty claims, arguing that some are demonstrative failures and that three conflict with Islamic doctrine. He does not condemn every mathematical or logical discipline; his critique depends on distinguishing fields and evaluating their arguments."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "The philosophers"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Causation and divine power",
+        "paragraphs": [
+          "A famous discussion challenges the claim that observed causes necessitate their effects independently of divine action. Al-Ghazali argues that the connection between events is not a logical necessity that rules out God’s agency. This argument is often called occasionalist, though the exact interpretation and its relation to his wider theology are debated. It should not be simplified into denial that regular patterns occur."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Causation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Knowledge, doubt, and certainty",
+        "paragraphs": [
+          "In Deliverance from Error, al-Ghazali recounts testing the reliability of sense perception, reason, and inherited belief. The narrative presents doubt as a stage in a search for secure knowledge, not as a permanent skeptical conclusion. His account distinguishes intellectual demonstration from forms of understanding grounded in spiritual transformation, while leaving open how these forms relate and who can claim them."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Epistemology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ethics and spiritual practice",
+        "paragraphs": [
+          "Al-Ghazali’s ethical writings connect outward action, intention, character, and the purification of the heart. The Revival of the Religious Sciences treats worship and social conduct together with inner dispositions. This work reflects a project of integrating legal, theological, and Sufi concerns, rather than separating philosophical reflection from religious life. Its prescriptions belong to a specific historical tradition and should be contextualized."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Ethics and Sufism"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A more accurate starting point",
+        "paragraphs": [
+          "Read selected arguments from The Incoherence with the responses in Averroes’s Incoherence of the Incoherence, then compare al-Ghazali’s own account in Deliverance from Error. This makes the disagreement legible as a debate about proof, causation, and revelation. Scholarly sources caution against the familiar “end of Islamic philosophy” narrative, which obscures continued philosophical work."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary literature"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "The Incoherence of the Philosophers; Deliverance from Error"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A career in law, teaching, and spiritual inquiry",
+        "paragraphs": [
+          "Abu Hamid al-Ghazali was born in 1058 in Tus and became a major scholar of Islamic law and theology. He taught at the Nizamiyya madrasa in Baghdad before experiencing a crisis that he later described as undermining his ability to speak and teach. His account of withdrawal and return appears in Deliverance from Error, an autobiographical and spiritual work rather than a detached chronology. He later wrote on theology, philosophy, law, and Sufism. The phases of his career matter: his positions and aims differ across genres and controversies."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The aims of philosophy and the limits of critique",
+        "paragraphs": [
+          "Al-Ghazali studied the philosophical sciences and presented their arguments in works such as The Intentions of the Philosophers before criticizing particular doctrines in The Incoherence of the Philosophers. His critique is selective: he accepts some logical and mathematical results while challenging metaphysical claims he considers incompatible with Islamic teaching. It is misleading to say he rejected philosophy wholesale or single-handedly ended scientific inquiry in the Islamic world. His work shows close engagement with Avicenna and the philosophical tradition, and later thinkers responded to that engagement in different ways.",
+          "A useful way to read the critique is to separate the validity of a discipline from the truth of a particular conclusion. Al-Ghazali accepts that logic can clarify inference while disputing arguments he finds unsound or incompatible with revelation. His evaluation depends on the claim being made, the kind of proof offered, and the subject matter. The Incoherence is a sequence of examinations, not a declaration that intellectual inquiry is forbidden. Reading its individual discussions alongside his own philosophical summaries shows how criticism can depend on detailed knowledge of the position under review."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Philosophy and its critics"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Philosophy and its critics"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Causation and divine power",
+        "paragraphs": [
+          "In the famous discussion of fire and cotton, al-Ghazali challenges the claim that created things possess necessary causal powers independent of God. Observing that fire accompanies burning does not, by itself, prove that fire must produce the effect. God may create events in regular sequences, while miracles remain possible. This argument concerns metaphysical necessity and divine agency, not a denial that patterns can be observed or that people can act practically on expectations. Later interpreters disagree about whether al-Ghazali denies secondary causes entirely or seeks to explain their dependence on divine action."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Causality in al-Ghazali"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Knowledge, doubt, and certainty",
+        "paragraphs": [
+          "Al-Ghazali’s account of doubt in Deliverance from Error describes a search for knowledge secure against deception. He considers the limits of sense perception and discursive reasoning before presenting a form of certainty grounded in divine illumination. This narrative should not be turned into a modern skeptical method detached from its theological goal. His concern is how a person can be assured of truth and rightly oriented in life. The text also reflects his critique of groups that claimed exclusive access to certainty, including philosophers, theologians, and esoteric movements."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Deliverance from Error; §4 Knowledge and certainty"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Theology, revelation, and interpretation",
+        "paragraphs": [
+          "Al-Ghazali’s theology belongs to the Ashʿarite tradition, which emphasizes God’s power and the dependence of created events on divine will. He argues that demonstrative reasoning has limits and that philosophical conclusions should be examined where they conflict with revelation. At the same time, he uses logic and argument extensively in his own work. The relationship between reason and scripture is not a simple opposition: the question is what kinds of reasoning are appropriate to which subject and audience. His position developed within debates among Muslim theologians, philosophers, jurists, and Sufis."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Theology and philosophical method"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ethics, practice, and the purification of the heart",
+        "paragraphs": [
+          "The Revival of the Religious Sciences connects outward religious practice with inward moral formation. Al-Ghazali analyzes intention, habit, self-deception, and the ethical risks of knowledge pursued for status. The work draws on Sufi practices while remaining rooted in Islamic law and theology. It asks how ritual and learning can transform the heart rather than merely display conformity. His treatment is practical and spiritual, not just a theoretical account of virtue. Readers should situate its guidance in its religious setting rather than reframe it as generic self-help."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Ethics and Sufism"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What the famous “incoherence” debate does and does not show",
+        "paragraphs": [
+          "The Incoherence of the Philosophers targets twenty positions associated especially with Avicenna and Farabi; al-Ghazali declares three especially serious because he believes they contradict core doctrines about creation, divine knowledge, and resurrection. Averroes responds in The Incoherence of the Incoherence, defending philosophical demonstration and criticizing al-Ghazali’s arguments. This exchange is a central episode in intellectual history, but it did not end debate. It generated further responses in Islamic philosophy and later European thought. Reading both sides makes the disagreement more precise than repeating the claim that faith simply defeated reason.",
+          "The later exchange with Averroes is not a simple contest in which one thinker defeats the other and ends the discussion. Each author writes from a distinct account of demonstration, causation, and the relation between philosophical inquiry and religious teaching. The debate continued through later commentary and theological argument. Readers should avoid using “incoherence” as a general label for Islamic philosophy: al-Ghazali identifies specific theses and develops reasons for challenging them. The scope of those objections, especially concerning causation, remains an interpretive question rather than a settled summary."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Philosophy and its critics; §8 Reception"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Philosophy and its critics; §8 Reception"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "How to begin reading al-Ghazali",
+        "paragraphs": [
+          "Start with Deliverance from Error for his account of intellectual and spiritual searching, then read selected discussions from The Incoherence alongside Averroes’s response. For ethical practice, choose passages from the Revival of the Religious Sciences with a reliable scholarly introduction. Translation and genre matter: a theological argument, a spiritual autobiography, and a practical manual do different kinds of work. Keep the distinction between what al-Ghazali reports, what he argues, and how later communities interpret him. Avoid treating one work as a complete statement of a career that spans multiple disciplines and phases."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 Deliverance from Error"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: al-Ghazali",
+        "href": "https://plato.stanford.edu/entries/al-ghazali/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Stanford Encyclopedia of Philosophy: al-Ghazali, primary literature guide",
+        "href": "https://plato.stanford.edu/entries/al-ghazali/#PriLit",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

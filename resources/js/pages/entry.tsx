@@ -1,5 +1,6 @@
 import EntryList from '../components/entry-list';
 import EntryArtwork from '../components/entry-artwork';
+import PhilosopherProfile from '../components/philosopher-profile';
 import {
   collectionHref,
   entryKindLabel,
@@ -12,23 +13,10 @@ type EntryPageProps = {
 };
 
 export default function EntryPage({ entry }: EntryPageProps) {
+  if (entry.kind === 'philosopher') return <PhilosopherProfile entry={entry} />;
+
   const relatedEntries =
-    entry.kind === 'philosopher'
-      ? [
-          ...libraryEntries.filter(
-            (candidate) =>
-              candidate.kind === 'work' &&
-              (candidate.author === entry.title || candidate.attribution?.includes(entry.title)),
-          ),
-          ...libraryEntries.filter(
-            (candidate) =>
-              candidate.kind === 'idea' ||
-              (candidate.kind === 'work' &&
-                candidate.author !== entry.title &&
-                !candidate.attribution?.includes(entry.title)),
-          ),
-        ]
-      : entry.kind === 'idea'
+    entry.kind === 'idea'
         ? libraryEntries.filter((candidate) => candidate.kind === 'philosopher')
         : libraryEntries.filter(
             (candidate) =>
@@ -59,15 +47,6 @@ export default function EntryPage({ entry }: EntryPageProps) {
             <h1>{entry.title}</h1>
             <p className="eyebrow">{entryKindLabel(entry.kind)}</p>
             <p className="reading-header__summary">{entry.summary}</p>
-
-            {entry.kind === 'philosopher' && (
-              <dl className="reading-metadata">
-                <div>
-                  <dt>Life</dt>
-                  <dd>{entry.lifespan}</dd>
-                </div>
-              </dl>
-            )}
 
             {entry.kind === 'work' && (
               <dl className="reading-metadata">

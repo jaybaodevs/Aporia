@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "avicenna",
+  "payload": {
+    "title": "Avicenna (Ibn Sina)",
+    "lifespan": "c. 970–1037 CE",
+    "editorialDepth": "standard",
+    "summary": "Avicenna (Ibn Sina) built a far-reaching philosophical system across logic, natural philosophy, psychology, and metaphysics. His distinction between essence and existence and his account of a Necessary Existent shaped philosophical debates across Arabic, Persian, Jewish, and Latin traditions. His writings should be understood within the scholarly worlds of medieval Islamic philosophy and medicine.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Avicenna-miniatur.png/500px-Avicenna-miniatur.png",
+      "alt": "Persian miniature depicting the philosopher and physician Avicenna.",
+      "creator": "Artist not identified on the Commons file page",
+      "sourceTitle": "Avicenna-miniatur.png",
+      "license": "CC0",
+      "licenseHref": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "sections": [
+      {
+        "heading": "Scholar, physician, and author",
+        "paragraphs": [
+          "Ibn Sina lived from 980 to 1037 in the Persianate intellectual world. He served at courts and wrote across medicine and philosophy, often under demanding political circumstances. His autobiography, continued by a student, offers important evidence but is not a complete record. The immense range of his writing means that no single treatise represents every stage or aspect of his thought."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A systematic curriculum",
+        "paragraphs": [
+          "The Healing organizes logic, natural science, mathematics, and metaphysics as connected fields of inquiry; its title does not mean it is a medical manual. The Book of Salvation presents a more concise account of parts of this system. Avicenna’s works rework Aristotelian and Neoplatonic materials rather than simply transmit them, and they became central points of debate in later traditions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Philosophical system"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Essence, existence, and necessity",
+        "paragraphs": [
+          "Avicenna distinguishes what a thing is from the fact that it exists. Contingent beings do not contain the reason for their own existence, and his metaphysical argument moves toward a Necessary Existent that depends on nothing else. The argument has multiple steps and interpretations; it is not merely a slogan that everything needs a cause. Readers should follow how modal concepts structure the proof."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Essence and existence"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The soul and knowledge",
+        "paragraphs": [
+          "Avicenna develops a detailed account of perception, imagination, memory, and intellect. His famous “floating person” thought experiment asks whether a person deprived of sensory awareness would still affirm existence of the self, motivating a distinction between self-awareness and bodily perception. The example does not settle every mind-body question, but it makes his theory of the rational soul vivid."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Psychology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Medicine and intellectual transmission",
+        "paragraphs": [
+          "The Canon of Medicine systematized medical knowledge and circulated widely, while Avicenna’s philosophical works prompted agreement and criticism. Latin translations influenced European scholastic teaching, but his thought remained part of debates in Islamic philosophy as well. The story of influence should not be reduced to a one-way transfer from an “Eastern” source to a passive “Western” recipient."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Reception"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Avicenna",
+        "paragraphs": [
+          "Begin with a guided selection from The Metaphysics of The Healing and compare it with a scholarly overview of essence, existence, and necessity. The primary text is demanding and translation-sensitive. Read his psychology alongside the metaphysical claims rather than isolating the floating-person argument from its larger account of the soul and knowledge."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary literature"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "The Healing; The Book of Salvation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A polymath in the Persianate Islamic world",
+        "paragraphs": [
+          "Avicenna, or Ibn Sina, lived from 980 to 1037 and wrote across philosophy, medicine, logic, and the sciences. His autobiography, continued by a student, is an important but shaped source for his life; later biographies add traditions that require caution. He worked under changing political circumstances and composed major writings while moving among courts and centers of learning. His philosophical project draws on Aristotle and late antique commentators while reorganizing inherited materials into a distinctive system. It should be studied within Arabic philosophy, not as a mere transmission belt between Greece and Europe."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Essence and existence",
+        "paragraphs": [
+          "Avicenna distinguishes what a thing is—its essence or quiddity—from the fact that it exists. Knowing the definition of a horse, for example, does not by itself establish that any horse exists. Created things are possible in themselves: their essence does not explain why they are actual rather than absent. Their existence therefore depends on a cause. This distinction becomes a central tool in his metaphysics and later scholastic thought. It should not be reduced to the simple claim that existence is a property added to every thing; Avicenna’s account concerns modalities of being and explanatory dependence."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Essence and existence"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The Necessary Existent",
+        "paragraphs": [
+          "Avicenna argues from the existence of possible beings toward a Necessary Existent: that which cannot fail to exist and does not depend on another cause. The argument is not simply a first event in time; it concerns the explanatory structure of what exists. The Necessary Existent is unique and simple, while the existence of contingent things depends on it. Readers should distinguish this proof from later formulations of cosmological arguments and ask how each premise works. The metaphysical conclusion is connected to Avicenna’s accounts of divine knowledge, causality, and the ordered emanation of the cosmos."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 The Necessary Existent"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The “floating human” and self-awareness",
+        "paragraphs": [
+          "In a thought experiment, Avicenna imagines a person created fully formed but suspended, deprived of sensory contact with the world and even with the parts of their body. Such a person, he argues, would still affirm their own existence. The example is intended to show that self-awareness does not depend entirely on bodily sensation. It is not a modern experiment about infant development or proof that the self is a separate substance in every sense. Its role is part of a larger account of the soul’s relation to the body and the intellect’s capacity for knowledge.",
+          "The “floating human” thought experiment asks readers to imagine a person created with no sensory contact, suspended and unable to touch their own body. Avicenna argues that such a person would still affirm existence, although not identify a body. The argument concerns immediate self-awareness and the soul’s relation to bodily perception; it is not a claim that actual human development occurs without sensation. Nor does it by itself establish every feature of an immortal soul. Read the example alongside his wider psychology, where sensation, imagination, and intellect have distinct roles."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 The soul and self-awareness"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 The soul and self-awareness"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Soul, intellect, and knowledge",
+        "paragraphs": [
+          "Avicenna describes the human soul as an immaterial principle associated with a living body, with intellectual powers that distinguish humans from other animals. The intellect moves from potential understanding toward actual knowledge through experience, abstraction, and intellectual development. His account includes several levels of intellect and a relation to an Active Intellect that helps explain how universal knowledge becomes available. These terms belong to a medieval philosophical framework and should not be mapped directly onto modern psychology. The theory asks how embodied individuals can know universal truths, not how a brain stores information in contemporary scientific terms."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§8 Intellect and knowledge"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Causation and the order of the world",
+        "paragraphs": [
+          "Avicenna’s metaphysics treats causes as necessary within a divinely ordered chain: a possible being becomes necessary through its cause, while remaining possible when considered in itself. This modal structure lets him explain the dependence of the cosmos on God without making God one event among others. It also contributes to debates about divine knowledge, providence, and the eternity of the world. Al-Ghazali later criticizes key Aristotelian positions, including claims about necessary causal connections. Understanding that debate requires distinguishing Avicenna’s framework from the later Latin reception often grouped under “Avicennism.”"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Causality and emanation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Medicine and philosophical practice",
+        "paragraphs": [
+          "The Canon of Medicine became one of Avicenna’s most influential works, but his identity as a philosopher cannot be reduced to his medical reputation. His writing draws connections among bodily health, observation, classification, and theoretical explanation. The Canon organized medical knowledge for teaching and practice and circulated widely in Arabic and Latin contexts. It is a historical work, not a current clinical guide. Reading it alongside his philosophical writings makes visible how he aimed to order diverse fields of knowledge while maintaining distinctions between demonstration, experience, and inherited authority.",
+          "Avicenna’s Canon of Medicine organized medical knowledge for centuries, while his philosophical works addressed logic, natural philosophy, psychology, and metaphysics. These projects should not be separated into “practical” and “abstract” interests: both depend on classifying evidence, explaining causes, and arranging knowledge for readers. The Canon reflects its own medical era and should not be treated as current clinical guidance. Its reception across Arabic, Persian, and Latin scholarly settings shows how a work can function as a reference, a teaching text, and a subject of criticism at once."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 The Canon"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 The Canon"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading route through the system",
+        "paragraphs": [
+          "A new reader can begin with selections from the Metaphysics of the Healing, especially the discussion of essence, existence, and the Necessary Existent, then turn to the “floating human” in the psychology. A modern scholarly guide is useful because terminology and argument structure are demanding. Compare the Arabic philosophical context with later Latin scholastic uses rather than assuming the same concepts meant the same thing in both settings. Avicenna’s system is extensive; focused reading on one question-being, soul, or knowledge-gives a clearer start than attempting to summarize the whole corpus at once."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Metaphysics; §4 Essence and existence"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Ibn Sina (Avicenna)",
+        "href": "https://plato.stanford.edu/entries/ibn-sina/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Stanford Encyclopedia of Philosophy: Avicenna, primary literature guide",
+        "href": "https://plato.stanford.edu/entries/ibn-sina/#PriLit",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

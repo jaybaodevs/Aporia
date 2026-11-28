@@ -99,3 +99,21 @@ test('returns multiple published quotes in stable slug order', async () => {
   assert.deepEqual(result.featuredQuotes.map((quote) => quote.slug), ['alpha', 'zeta']);
 });
 
+
+test('includes safe PostgREST error details when published content request fails', async () => {
+  await assert.rejects(loadPublishedContent({
+    url: 'http://127.0.0.1:55521',
+    publishableKey: 'public-test-key',
+    fetchImpl: async () => new Response(JSON.stringify({
+      code: 'PGRST205',
+      message: "Could not find the table 'public.content_versions' in the schema cache",
+      details: 'sensitive details are not included',
+    }), { status: 404 }),
+  }), (error) => {
+    assert.match(error.message, /HTTP 404/);
+    assert.match(error.message, /PGRST205/);
+    assert.match(error.message, /public\.content_versions/);
+    assert.doesNotMatch(error.message, /sensitive details/);
+    return true;
+  });
+});

@@ -1,0 +1,190 @@
+{
+  "slug": "friedrich-nietzsche",
+  "kind": "philosopher",
+  "payload": {
+    "title": "Friedrich Nietzsche",
+    "lifespan": "1844–1900",
+    "editorialDepth": "standard",
+    "summary": "A German classical philologist and philosopher whose books investigate how moral values arise, how interpretation shapes knowledge, and whether inherited ideals can sustain an affirmative life.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Edvard_Munch_-_Friedrich_Nietzsche_-_MM.M.00254_-_Munch_Museum.jpg/500px-Edvard_Munch_-_Friedrich_Nietzsche_-_MM.M.00254_-_Munch_Museum.jpg",
+      "alt": "Painted portrait of Friedrich Nietzsche by Edvard Munch.",
+      "creator": "Edvard Munch",
+      "sourceTitle": "Edvard Munch - Friedrich Nietzsche - MM.M.00254 - Munch Museum.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "Intellectual overview",
+        "paragraphs": [
+          "Nietzsche’s writing asks readers to investigate the histories and psychological forces behind ideas that often appear timeless. His targets include moral ideals, religious belief, philosophical certainty, and the modern confidence that reason or progress has already settled the deepest questions. He does not answer these questions in one systematic treatise: his books move among aphorism, essay, dialogue, polemic, and philosophical drama.",
+          "The result is a body of work that is both argumentative and literary. A claim may be tested through a character, image, provocation, or thought experiment as well as through explicit reasoning. Nietzsche’s positions also change over time, and interpreters disagree about how far the published books form a coherent philosophy. This profile follows those changes and marks unsettled readings as such rather than treating one doctrine as the master key to every text."
+        ],
+        "paragraphCitations": [
+          [{ "sourceId": "sep-nietzsche", "locator": "§§1, 5" }],
+          [{ "sourceId": "sep-nietzsche", "locator": "§§5–6" }, { "sourceId": "iep-nietzsche", "locator": "§§2–3" }]
+        ]
+      },
+      {
+        "heading": "Early life and education",
+        "paragraphs": [
+          "Friedrich Wilhelm Nietzsche was born on 15 October 1844 in Röcken, in Prussia, into a Lutheran minister’s family. After his father died in 1849, the family moved to Naumburg. Nietzsche attended the Schulpforta boarding school, where he received a strong education in classical languages, theology, and literature. At Bonn and then Leipzig he concentrated on classical philology under Friedrich Ritschl, publishing research on Greek authors before he had completed a conventional doctorate.",
+          "In 1869, at twenty-four, Nietzsche was appointed to teach classical philology at the University of Basel. He continued to teach and publish in the field, while his inaugural lecture, ‘Homer and Classical Philology,’ already treated philology as an activity with philosophical stakes. Basel placed him among historians and classicists, including Jacob Burckhardt, and gave him the institutional setting for his first independent books."
+        ],
+        "paragraphCitations": [
+          [{ "sourceId": "sep-nietzsche", "locator": "§1" }, { "sourceId": "basel-history", "locator": "Nietzsche in Basel" }],
+          [{ "sourceId": "sep-nietzsche", "locator": "§1" }, { "sourceId": "basel-history", "locator": "appointment and teaching" }]
+        ]
+      },
+      {
+        "heading": "Philology, art, and intellectual development",
+        "paragraphs": [
+          "Nietzsche’s first book, The Birth of Tragedy (1872), reads ancient Greek tragedy through the paired artistic drives he names Apollonian and Dionysian. It argues that tragic art could hold order and individuation together with excess, suffering, and dissolution. The book also looks toward Richard Wagner’s music drama as a possible cultural renewal. Its speculative method drew sharp criticism from classicists, and Nietzsche later revised his view of the work; it should be read as an ambitious early intervention, not as the settled result of his mature philosophy.",
+          "Nietzsche had met Wagner in Leipzig and became a frequent guest of Wagner and Cosima at Tribschen. The relationship was both intellectual and personal, but it changed as Nietzsche became dissatisfied with Wagner’s later art and the cultural atmosphere around Bayreuth. The shift is visible in Human, All Too Human (1878), which turns toward historical and psychological explanation and away from the Wagnerian metaphysics of art. The break matters because it illustrates a recurring practice in Nietzsche: treating one’s own former commitments as material for criticism and revision.",
+          "Chronic illness increasingly limited Nietzsche’s teaching. He resigned from Basel in 1879 and thereafter lived in rented rooms across Switzerland, France, and Italy, often following seasonal conditions. This independent period was also his most productive: Daybreak, The Gay Science, Thus Spoke Zarathustra, Beyond Good and Evil, and On the Genealogy of Morality appeared between 1881 and 1887. The books do not simply repeat one another; their differences are part of the history of the thought."
+        ],
+        "paragraphCitations": [
+          [{ "sourceId": "sep-nietzsche", "locator": "§1" }, { "sourceId": "basel-history", "locator": "early publications" }],
+          [{ "sourceId": "sep-nietzsche", "locator": "§1" }, { "sourceId": "iep-nietzsche", "locator": "§2" }],
+          [{ "sourceId": "sep-nietzsche", "locator": "§1" }, { "sourceId": "basel-history", "locator": "resignation and later works" }]
+        ]
+      },
+      {
+        "heading": "Historical and cultural setting",
+        "paragraphs": [
+          "Nietzsche wrote during a period of rapid change in European scholarship, science, religious life, and public culture. His classical training brought him into arguments about historical method and the authority of ancient models; his books also respond to the cultural nationalism and artistic ambitions of nineteenth-century Germany. Rather than treating these surroundings as background alone, Nietzsche asks how institutions and inherited practices shape what people experience as truth, virtue, or common sense.",
+          "His work is not a neutral survey of every tradition, and it reflects the exclusions and hierarchies of its time. Readers should examine both his criticisms of European Christianity and morality and the questions raised by his own rhetoric about rank, strength, gender, and culture. Historical context helps explain the stakes of his language; it does not excuse or settle the philosophical evaluation of it."
+        ],
+        "paragraphCitations": [
+          [{ "sourceId": "sep-nietzsche", "locator": "§§1–3" }, { "sourceId": "iep-nietzsche", "locator": "§§2, 8" }],
+          [{ "sourceId": "iep-nietzsche", "locator": "§8" }, { "sourceId": "sep-moral-politics", "locator": "§§1–2" }]
+        ]
+      },
+      {
+        "heading": "Critique of inherited morality and religion",
+        "paragraphs": [
+          "Nietzsche’s genealogical method asks how a value came to be authoritative, what kinds of life it expresses, and what psychological work it performs. In On the Genealogy of Morality, he contrasts an aristocratic ‘good/bad’ valuation with a later ‘good/evil’ framework and offers ressentiment as one part of an account of how moral condemnation can grow from powerlessness. This is a provocative historical-psychological interpretation, not an uncontested description of how all moral traditions developed. Scholars dispute the scope, evidence, and logic of the proposed ‘slave revolt.’",
+          "His critique of religion is connected to a broader question about the foundations of value. ‘God is dead’ names a cultural and intellectual crisis in which inherited religious guarantees lose their authority while the values formed under them continue to shape modern life. Nietzsche does not present the phrase as a simple celebration of unbelief. The problem is how people might respond to nihilism—the loss or collapse of binding meaning—without smuggling the old foundations back in under new names.",
+          "Revaluation, in this setting, means reassessing values and their effects, not merely reversing every moral judgment. Nietzsche’s challenge is whether forms of life can be cultivated that are intellectually honest, creative, and capable of affirming becoming and change. His own proposals remain difficult: readers disagree about whether his evaluative standards are sufficiently argued, whether they rely on a naturalistic account of flourishing, and how his ideal of cultural creation relates to political equality."
+        ],
+        "paragraphCitations": [
+          [{ "sourceId": "sep-nietzsche", "locator": "§2" }, { "sourceId": "sep-moral-politics", "locator": "§§2–3" }],
+          [{ "sourceId": "iep-nietzsche", "locator": "§4" }, { "sourceId": "sep-nietzsche", "locator": "§2" }],
+          [{ "sourceId": "sep-nietzsche", "locator": "§§3–4" }, { "sourceId": "sep-moral-politics", "locator": "§§2–4" }]
+        ]
+      },
+      {
+        "heading": "Central concepts and interpretive questions",
+        "paragraphs": [
+          "Nietzsche’s concepts are not isolated definitions. They recur in different genres and periods, sometimes as claims Nietzsche seems to endorse and sometimes as voices or hypotheses his readers must evaluate. The following explanations identify the questions they open and the limits of confident summary."
+        ],
+        "paragraphCitations": [[{ "sourceId": "sep-nietzsche", "locator": "§§5–6" }]],
+        "subsections": [
+          {
+            "heading": "Nihilism and revaluation",
+            "paragraphs": [
+              "Nihilism names a crisis in which the highest inherited values no longer command belief or provide a convincing account of why life matters. Nietzsche examines how European ideals may undermine their own foundations, especially when the demand for truth turns against the metaphysical guarantees that once supported them. Revaluation is his name for the difficult work of assessing and creating values after that crisis. Whether his writings provide a stable standard for this work is itself debated."
+            ],
+            "paragraphCitations": [[{ "sourceId": "iep-nietzsche", "locator": "§4" }, { "sourceId": "sep-nietzsche", "locator": "§3" }]]
+          },
+          {
+            "heading": "Perspectivism",
+            "paragraphs": [
+              "Perspectivism begins from the thought that knowing is shaped by a knower’s bodily capacities, concepts, interests, and historical position. It does not automatically mean that every belief is equally true or that evidence is useless. In the Genealogy, Nietzsche suggests that objectivity may improve when inquiry can bring multiple perspectives and affects into view rather than pretending to occupy a view from nowhere. The exact commitments grouped under ‘perspectivism’ remain contested."
+            ],
+            "paragraphCitations": [[{ "sourceId": "sep-nietzsche", "locator": "§6.2" }]]
+          },
+          {
+            "heading": "Will to power",
+            "paragraphs": [
+              "Will to power is among Nietzsche’s most disputed ideas. Some interpreters read it as a broad account of life or reality; others understand it psychologically, as a way to explain drives and their efforts to expand or reorganize their activity; still others see it chiefly as an expression of Nietzsche’s evaluative commitments. These readings have different textual costs. It is therefore misleading to reduce the phrase to a slogan about domination or to treat a posthumous notebook collection called The Will to Power as a finished book Nietzsche published."
+            ],
+            "paragraphCitations": [[{ "sourceId": "sep-nietzsche", "locator": "§6.1" }, { "sourceId": "sep-moral-politics", "locator": "§§4–5" }, { "sourceId": "nietzsche-source", "locator": "critical-edition description" }]]
+          },
+          {
+            "heading": "Eternal recurrence",
+            "paragraphs": [
+              "In The Gay Science §341, a demon asks whether a person could will the return of every event in their life, in the same order, again and again. The passage can be read as a cosmological possibility, an existential test, or a literary device that measures one’s relation to life. Nietzsche’s published presentations are brief and indirect, and scholars continue to disagree about which interpretation best explains their role. The thought experiment is not a ready-made instruction to approve of every experience."
+            ],
+            "paragraphCitations": [[{ "sourceId": "sep-nietzsche", "locator": "§6.3" }, { "sourceId": "nietzsche-source", "locator": "The Gay Science §341" }]]
+          },
+          {
+            "heading": "Übermensch and self-overcoming",
+            "paragraphs": [
+              "The Übermensch appears in Thus Spoke Zarathustra as a figure associated with overcoming inherited ideals and creating possibilities for human life. Translations vary—‘overhuman,’ ‘overman,’ and ‘superman’ each carry different implications—and the figure is presented through Zarathustra’s dramatic speech, not as a simple political program. Self-overcoming likewise describes struggle with one’s own habits, values, and inherited identities. Neither concept should be collapsed into a contemporary productivity slogan or a claim of biological superiority."
+            ],
+            "paragraphCitations": [[{ "sourceId": "sep-nietzsche", "locator": "§§3.2, 4" }, { "sourceId": "iep-nietzsche", "locator": "§5" }, { "sourceId": "nietzsche-source", "locator": "Thus Spoke Zarathustra, Prologue" }]]
+          }
+        ]
+      },
+      {
+        "heading": "Influences and intellectual relationships",
+        "paragraphs": [
+          "Schopenhauer offered Nietzsche an early philosophical model and a powerful account of will and pessimism. Nietzsche later rejected important parts of Schopenhauer’s conclusions, while continuing to argue with the problems Schopenhauer had made vivid. This is best described as an influence followed by sustained criticism, not as simple agreement.",
+          "Wagner’s influence was at once artistic, cultural, and personal. Nietzsche initially hoped Wagner’s music could help renew German culture; later works attack Wagner’s art and values. Paul Rée’s naturalistic writing and conversations during the 1870s also belong to the context of Nietzsche’s turn toward historical and psychological accounts of morality. The evidence supports intellectual engagement, but not the claim that Nietzsche merely copied any one of these figures."
+        ],
+        "paragraphCitations": [
+          [{ "sourceId": "sep-nietzsche", "locator": "§§1, 6.1" }, { "sourceId": "iep-nietzsche", "locator": "§2" }],
+          [{ "sourceId": "sep-nietzsche", "locator": "§1" }, { "sourceId": "iep-nietzsche", "locator": "§2" }]
+        ]
+      },
+      {
+        "heading": "Major works and publications",
+        "paragraphs": [
+          "A useful first map follows publication rather than imposing a rigid system: The Birth of Tragedy (1872) and the Untimely Meditations (1873–76); Human, All Too Human (1878–80), Daybreak (1881), and The Gay Science (1882; expanded 1887); Thus Spoke Zarathustra (1883–85), Beyond Good and Evil (1886), and On the Genealogy of Morality (1887); then the shorter, more polemical books of 1888, including Twilight of the Idols and The Wagner Case. Dates identify original publication, not the publication date of every English translation.",
+          "Nietzsche’s notebooks and letters are essential to scholarship, but they are not interchangeable with works he prepared for publication. The posthumous compilation The Will to Power was assembled from notebook material by editors after his collapse and death; it should not be presented as a completed book authored in that form by Nietzsche. For close research, the Colli–Montinari critical edition and Nietzsche Source provide a better way to locate published writings and fragments."
+        ],
+        "paragraphCitations": [
+          [{ "sourceId": "sep-nietzsche", "locator": "§1 and primary literature bibliography" }],
+          [{ "sourceId": "sep-nietzsche", "locator": "§1 and primary literature bibliography" }, { "sourceId": "nietzsche-source", "locator": "edition documentation" }]
+        ]
+      },
+      {
+        "heading": "Criticisms, debates, and legacy",
+        "paragraphs": [
+          "Nietzsche’s arguments raise questions about historical evidence, psychological explanation, and the standards by which values can be criticized. His account of moral genealogy can illuminate the interests and affects within moral life, yet it can also seem to generalize too quickly from selected historical cases. His prose invites interpretation, but ambiguity should not be treated as permission to attribute any attractive idea to him. A careful reading asks what a claim does in its passage, how it changes across books, and what evidence supports a proposed interpretation.",
+          "His reception has been shaped by selective editing and political appropriation. Nietzsche’s sister Elisabeth controlled much of the literary estate after his collapse and helped shape the publication and public image of his work; the notebook compilation called The Will to Power is one reason the editorial history matters. Later readers have drawn Nietzsche into existentialist, analytic, continental, literary, and political debates, often emphasizing different parts of the corpus. There is no single uncontested legacy to summarize.",
+          "Nietzsche remains useful to readers because he makes the evaluation of values part of philosophy itself. His work asks what our ideals do to people, which forms of life they enable, and whether inherited answers can survive honest scrutiny. Those questions remain open; they are best approached through the published texts, their historical setting, and scholarly disagreements rather than through isolated aphorisms."
+        ],
+        "paragraphCitations": [
+          [{ "sourceId": "sep-nietzsche", "locator": "§§2, 5–6" }, { "sourceId": "iep-nietzsche", "locator": "§§3, 8" }],
+          [{ "sourceId": "sep-nietzsche", "locator": "§1" }, { "sourceId": "iep-nietzsche", "locator": "§8" }, { "sourceId": "nietzsche-source", "locator": "edition documentation" }],
+          [{ "sourceId": "sep-nietzsche", "locator": "§§3–4" }, { "sourceId": "sep-moral-politics", "locator": "§§1–5" }]
+        ]
+      }
+    ],
+    "timeline": [
+      { "date": "15 October 1844", "datePrecision": "exact", "description": "Born in Röcken, Prussia.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§1" }] },
+      { "date": "1849", "datePrecision": "exact", "description": "His father dies; the family later settles in Naumburg.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§1" }] },
+      { "date": "1864–1869", "datePrecision": "range", "description": "Studies classical philology at Bonn and Leipzig under Friedrich Ritschl.", "citations": [{ "sourceId": "iep-nietzsche", "locator": "§1" }] },
+      { "date": "1869", "datePrecision": "exact", "description": "Appointed to teach classical philology at the University of Basel.", "citations": [{ "sourceId": "basel-history", "locator": "appointment" }, { "sourceId": "sep-nietzsche", "locator": "§1" }] },
+      { "date": "1872", "datePrecision": "exact", "description": "Publishes The Birth of Tragedy.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§1" }] },
+      { "date": "1876–1878", "datePrecision": "range", "description": "Health problems interrupt teaching; his relationship with Wagner deteriorates, and Human, All Too Human marks a new direction.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§1" }, { "sourceId": "basel-history", "locator": "health and publications" }] },
+      { "date": "1879", "datePrecision": "exact", "description": "Resigns from his Basel professorship and begins a decade of independent writing and travel.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§1" }, { "sourceId": "basel-history", "locator": "resignation" }] },
+      { "date": "1881–1887", "datePrecision": "range", "description": "Publishes Daybreak, The Gay Science, Thus Spoke Zarathustra, Beyond Good and Evil, and On the Genealogy of Morality.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§1" }] },
+      { "date": "January 1889", "datePrecision": "approximate", "description": "Suffers a mental collapse in Turin and is thereafter cared for by family and associates.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§1" }, { "sourceId": "basel-history", "locator": "final years" }] },
+      { "date": "25 August 1900", "datePrecision": "exact", "description": "Dies in Weimar.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§1" }] }
+    ],
+    "readingGuide": [
+      { "audience": "new-to-philosophy", "title": "The Gay Science", "reason": "Aphorisms and short scenes offer a varied introduction to Nietzsche’s questions about knowledge, morality, and affirmation. Aporia does not yet have a catalogued edition, so this is a proposed Library addition.", "proposed": true },
+      { "audience": "new-to-nietzsche", "title": "Beyond Good and Evil", "reason": "The existing Library record offers a route into Nietzsche’s critique of inherited philosophical assumptions; read its compressed arguments slowly and alongside a scholarly guide.", "workSlug": "beyond-good-and-evil" },
+      { "audience": "deeper-study", "title": "On the Genealogy of Morality", "reason": "Its three essays provide a sustained case study in Nietzsche’s historical and psychological critique of moral values. This work is a proposed Library addition.", "proposed": true },
+      { "audience": "deeper-study", "title": "Thus Spoke Zarathustra", "reason": "The dramatic form, recurring symbols, and layered speeches reward slower reading after some familiarity with Nietzsche’s other works. This work is a proposed Library addition.", "proposed": true }
+    ],
+    "relationships": [
+      { "targetKind": "philosopher", "targetSlug": "arthur-schopenhauer", "targetTitle": "Arthur Schopenhauer", "type": "influenced-by", "note": "Nietzsche engaged deeply with Schopenhauer’s account of will and pessimism, later criticizing important conclusions while continuing to work through the problems they raised.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§§1, 6.1" }, { "sourceId": "iep-nietzsche", "locator": "§1" }] },
+      { "targetKind": "philosopher", "targetSlug": "richard-wagner", "targetTitle": "Richard Wagner", "type": "associated-with", "note": "An early artistic and personal friendship shaped Nietzsche’s first book and cultural hopes; his later break with Wagner became an explicit subject of criticism.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§1" }, { "sourceId": "basel-history", "locator": "Wagner relationship" }] },
+      { "targetKind": "philosopher", "targetSlug": "paul-ree", "targetTitle": "Paul Rée", "type": "associated-with", "note": "Their friendship and shared period of work formed part of the context for Nietzsche’s naturalistic investigations of morality; this does not establish that the two held identical views.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§1" }] },
+      { "targetKind": "work", "targetSlug": "beyond-good-and-evil", "targetTitle": "Beyond Good and Evil", "type": "authored", "note": "A published 1886 work in which Nietzsche criticizes dogmatic philosophy and examines the drives and values behind philosophical claims.", "citations": [{ "sourceId": "sep-nietzsche", "locator": "§1 and primary literature bibliography" }] }
+    ],
+    "sources": [
+      { "id": "sep-nietzsche", "label": "R. Lanier Anderson, ‘Friedrich Nietzsche,’ Stanford Encyclopedia of Philosophy", "href": "https://plato.stanford.edu/archives/fall2026/entries/nietzsche/", "bibliography": "Fall 2026 Edition, Edward N. Zalta and Uri Nodelman (eds.); Metaphysics Research Lab, Stanford University, 2026. Stable archived scholarly overview." },
+      { "id": "iep-nietzsche", "label": "‘Friedrich Nietzsche (1844–1900),’ Internet Encyclopedia of Philosophy", "href": "https://iep.utm.edu/nietzsch/", "bibliography": "Sections on life, periodization, interpretive problems, nihilism, will to power, recurrence, and reception. Used as a complementary scholarly overview; interpretive claims are cross-checked against SEP." },
+      { "id": "basel-history", "label": "‘Friedrich Nietzsche,’ University of Basel History", "href": "https://unigeschichte.unibas.ch/fakultaeten-und-faecher/philhist-fakultaet/philosophie/friedrich-nietzsche", "bibliography": "University of Basel institutional history, in German; used for the appointment, teaching, resignation, and later years." },
+      { "id": "nietzsche-source", "label": "Digital Critical Edition of Nietzsche’s Works and Letters (eKGWB), Nietzsche Source", "href": "https://doc.nietzschesource.org/en/ekgwb", "bibliography": "Edited by Paolo D’Iorio; digital version of the Colli–Montinari critical edition. Primary-text locators cited here use work and section numbers; the source includes published works, posthumous fragments, and correspondence." },
+      { "id": "sep-moral-politics", "label": "‘Nietzsche’s Moral and Political Philosophy,’ Stanford Encyclopedia of Philosophy", "href": "https://plato.stanford.edu/archives/spr2025/entries/nietzsche-moral-political/", "bibliography": "Spring 2025 Edition. Used for debates about moral genealogy, value, power, and the political implications of Nietzsche’s criticism." }
+    ]
+  }
+}

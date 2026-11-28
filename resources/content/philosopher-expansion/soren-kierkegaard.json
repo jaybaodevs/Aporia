@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "soren-kierkegaard",
+  "payload": {
+    "title": "Søren Kierkegaard",
+    "lifespan": "1813–1855",
+    "editorialDepth": "standard",
+    "summary": "Søren Kierkegaard’s authorship examines faith, anxiety, choice, despair, and the ways a person becomes a self. Many works are pseudonymous, and their speakers present perspectives that should not be identified automatically with Kierkegaard’s own conclusions. His literary strategies are part of the philosophy, not ornamental disguises around a single system.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Christian_Olavius_Zeuthen_-_S%C3%B8ren_Kierkegaard_som_caf%C3%A9-g%C3%A6st_-_1843.png/500px-Christian_Olavius_Zeuthen_-_S%C3%B8ren_Kierkegaard_som_caf%C3%A9-g%C3%A6st_-_1843.png",
+      "alt": "Engraved scene depicting Søren Kierkegaard as a café guest.",
+      "creator": "Christian Olavius Zeuthen",
+      "sourceTitle": "Christian Olavius Zeuthen - Søren Kierkegaard som café-gæst - 1843.png",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A Danish writer and pseudonymous author",
+        "paragraphs": [
+          "Kierkegaard lived in Copenhagen from 1813 to 1855 and published works under his own name and several pseudonyms. The pseudonymous books stage distinct voices and points of view. Treating each narrator as a direct spokesperson collapses a deliberate literary structure. His signed religious discourses and journals provide other contexts but do not erase the interpretive distance."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and authorship"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Choice and becoming a self",
+        "paragraphs": [
+          "Kierkegaard investigates how a person relates to possibilities, commitments, and limitations. Becoming a self is not simply discovering a fixed inner identity; it involves taking responsibility for how one lives. His discussions of aesthetic, ethical, and religious modes appear through pseudonymous works and should not be turned into a simple ladder every person must climb."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Selfhood"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Anxiety and possibility",
+        "paragraphs": [
+          "The Concept of Anxiety connects anxiety with freedom and possibility rather than treating it only as a clinical symptom. The work’s pseudonymous author, Vigilius Haufniensis, analyzes the relation between possibility, innocence, and the conditions of sin. Modern readers should distinguish this theological and philosophical argument from contemporary psychology even as they explore its account of human openness."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Anxiety"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Faith, paradox, and Fear and Trembling",
+        "paragraphs": [
+          "Fear and Trembling, written by Johannes de silentio, reflects on Abraham’s binding of Isaac and asks whether faith can be understood through universal ethical categories. The pseudonym admits limits in understanding the religious movement he describes. The work does not offer a straightforward endorsement of violence; its unsettling questions are designed to resist easy moral resolution."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Faith and paradox"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Despair and inwardness",
+        "paragraphs": [
+          "The Sickness Unto Death, by Anti-Climacus, treats despair as a misrelation in the self and situates healing in a theological account of dependence. “Inwardness” in Kierkegaard is not mere private feeling; it concerns how a person lives and takes responsibility for commitments. The argument’s Christian framework should remain explicit when drawing comparisons to secular existentialism."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Despair"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Kierkegaard",
+        "paragraphs": [
+          "Read each pseudonymous work with its author identified, and compare the book’s voice with Kierkegaard’s signed writings. Fear and Trembling is a compact starting point if its framing is kept in view. Scholarly accounts caution that labeling him simply the founder of existentialism projects a later category backward and obscures his theological purposes."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Preface; Problema I–III"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Authorship as a philosophical method",
+        "paragraphs": [
+          "Kierkegaard published many works under pseudonyms, each with a distinctive voice and perspective. This is not simply a device for hiding his identity; it lets him stage positions and expose the limits of detached doctrinal summary. A claim made by Johannes de silentio, Judge William, or another pseudonymous author should not automatically be attributed directly to Kierkegaard. His signed religious discourses and journals provide different kinds of evidence. The reader must ask who is speaking, to whom, and what the literary form is meant to make possible."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The individual and inwardness",
+        "paragraphs": [
+          "Kierkegaard criticizes the assumption that a system can explain existence from a view outside it. Human beings are situated, choosing, and responsible; the question is not only what is true but how a person relates to truth in living. “Inwardness” does not mean private feeling is automatically correct. It names the personally involved character of commitment, especially where objective knowledge cannot make a choice on one’s behalf. This emphasis later influenced existential philosophy, but Kierkegaard’s own thought is deeply shaped by Christian concerns."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Kierkegaard’s analysis of human existence"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Anxiety, possibility, and the self",
+        "paragraphs": [
+          "In The Concept of Anxiety, Kierkegaard explores anxiety as connected with freedom and possibility rather than merely as fear of a particular object. The self can relate to what it might become, and that openness can be vertiginous. In The Sickness Unto Death, despair is a failure in the self’s relation to itself and its grounding. These are psychological and theological analyses, not clinical diagnostic categories. They examine how possibility, responsibility, and dependence shape human existence."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Kierkegaard’s analysis of human existence: despair and anxiety"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The aesthetic and ethical ways of living",
+        "paragraphs": [
+          "Kierkegaard’s pseudonymous works describe different “spheres” or modes of existence. The aesthetic orientation seeks immediacy, novelty, and avoidance of commitment; the ethical emphasizes continuity, responsibility, and chosen obligations. These are not simply stages everyone must pass through in a fixed order. They are contrasting ways to understand a life, often presented through literary voices that reveal their strengths and limits. The reader is invited to recognize a choice rather than receive a neutral taxonomy.",
+          "Either/Or presents contrasting ways of organizing a life through pseudonymous voices rather than a neutral exposition. The aesthetic life seeks novelty and immediate satisfaction; the ethical life involves continuity, commitment, and responsibility. The contrast is philosophically staged, and readers should not assume every voice directly states Kierkegaard’s final view. The form makes the reader confront a choice rather than receive a detached proof. Later works complicate this opposition, especially through religious categories. Track who speaks and how the editor frames the papers before drawing conclusions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.1 The aesthetic; §3.2 The ethical"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.1 The aesthetic; §3.2 The ethical"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Faith and the limits of universal explanation",
+        "paragraphs": [
+          "Fear and Trembling presents Abraham’s story through Johannes de silentio, who struggles to understand the relation between faith and ethical universality. The book does not give a straightforward endorsement of violence or a simple rule for religious exceptions. Its pseudonymous narrator repeatedly emphasizes his inability to perform or comprehend Abraham’s faith. The text asks how religious commitment can relate to shared ethical norms and whether the individual can stand in an absolute relation to God. Interpretation must preserve the difficulty rather than turn the story into a license for private certainty."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.3 The religious and the life of faith"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The crowd, public opinion, and responsibility",
+        "paragraphs": [
+          "Kierkegaard’s social critique targets the crowd and an abstract public that can dissolve individual responsibility. His concern is not that people should never participate in collective life, but that anonymous opinion allows individuals to evade accountability for what they affirm. The newspapers and public culture of his Copenhagen become objects of criticism. His diagnosis has been applied to modern mass society, though those applications should be distinguished from the nineteenth-century institutions he addressed."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Kierkegaard’s analysis of human existence: social critique"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Christianity and a life of love",
+        "paragraphs": [
+          "Kierkegaard’s signed discourses and Works of Love examine religious life through practices such as patience, forgiveness, and care for one’s neighbor. Love is not only a feeling toward those one naturally prefers; it is an ethical and religious obligation that transforms how one treats others. This account complicates the picture of Kierkegaard as focused only on isolated individuality. The self becomes responsible in relation to others, even as the grounding of that responsibility is explicitly Christian.",
+          "Kierkegaard’s Christian writing centers on becoming a self before God and on forms of love that cannot be reduced to preference or social approval. Works such as Works of Love ask what it means to will the good of a neighbor, including people one may not naturally favor. This ethical demand differs from a simple celebration of inward feeling. His arguments remain tied to Christian scripture and the problem of faith, so describing him only as a secular existentialist misses their setting. Read pseudonymous and signed works as related but distinct voices."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.3 The religious and the life of faith: love"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.3 The religious and the life of faith: love"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A careful reading path",
+        "paragraphs": [
+          "Begin with Either/Or for the aesthetic and ethical voices, then read Fear and Trembling with close attention to its pseudonymous narrator. The Concept of Anxiety and The Sickness Unto Death explore freedom and despair, while Works of Love develops a different, signed account of religious ethics. Do not assemble a single doctrine by quoting each work without its authorial frame. Kierkegaard’s relation to Hegel is contested and more complex than a simple opposition between individual and system. A scholarly edition with notes on pseudonyms and Danish context is essential."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §4 Trajectories in Kierkegaard scholarship"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Søren Kierkegaard",
+        "href": "https://plato.stanford.edu/entries/kierkegaard/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Søren Kierkegaard, Fear and Trembling, trans. Walter Lowrie",
+        "href": "https://www.gutenberg.org/ebooks/2459",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

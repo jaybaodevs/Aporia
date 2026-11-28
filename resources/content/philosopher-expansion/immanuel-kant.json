@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "immanuel-kant",
+  "payload": {
+    "title": "Immanuel Kant",
+    "lifespan": "1724–1804",
+    "editorialDepth": "standard",
+    "summary": "Immanuel Kant’s critical philosophy investigates the conditions and limits of knowledge, the grounds of moral obligation, and the possibility of judgment. His mature work reshaped metaphysics and ethics by asking what reason contributes to experience and action. Kant’s arguments are influential and contested, and some of his writings also contain hierarchical claims that demand critical historical attention.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Immanuel_Kant%2C_PA05999.jpg/500px-Immanuel_Kant%2C_PA05999.jpg",
+      "alt": "Engraved portrait of Immanuel Kant by Johann Leonhard Raab.",
+      "creator": "Johann Leonhard Raab",
+      "sourceTitle": "Immanuel Kant, PA05999.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A life devoted to teaching and inquiry",
+        "paragraphs": [
+          "Kant lived in Königsberg from 1724 to 1804, where he taught for decades and wrote across natural science, metaphysics, ethics, and aesthetics. His “critical” period followed earlier work in natural philosophy. The familiar image of an uneventful life can distract from the intellectual and political contexts in which his arguments were formed."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The critical project",
+        "paragraphs": [
+          "The Critique of Pure Reason asks what human reason can know and where it overreaches. Kant argues that experience requires forms of intuition and concepts supplied by our cognitive capacities. The claim is not that the mind invents the external world; it is that objects as experienced are knowable through conditions that structure human cognition. Scholars dispute how to interpret this framework."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Critical philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Knowledge, appearances, and things in themselves",
+        "paragraphs": [
+          "Kant distinguishes appearances, objects as they can be experienced, from things considered independently of our mode of cognition. This distinction limits claims to theoretical knowledge beyond possible experience. It does not straightforwardly divide reality into two worlds of objects. Reading the distinction carefully prevents the common error of treating “noumena” as a hidden realm Kant claims to describe."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Appearance and things in themselves"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Duty and the categorical imperative",
+        "paragraphs": [
+          "Kant’s moral philosophy asks what principle could guide action as a law for all rational agents. The categorical imperative has several formulations, including testing maxims for universal law and treating humanity as an end. These are related tests, not a mechanical checklist that decides every case without judgment. Kant grounds moral worth in acting from duty, a view subject to debate."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Moral philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Freedom, autonomy, and practical reason",
+        "paragraphs": [
+          "Kant links autonomy with giving oneself rational moral law rather than following impulse or external command. Freedom is not simply doing whatever one wants; it is connected to responsibility and the standpoint of practical reason. This account raises difficult questions about how freedom fits with the causal explanation of events in nature."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Freedom and autonomy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Kant critically",
+        "paragraphs": [
+          "Start with the Groundwork for moral argument and selected passages from the first Critique for knowledge, using a guide to track technical terms. Kant’s historical writings include racist and sexist classifications that conflict with claims about universal dignity; they must be examined directly, not hidden behind the abstract system. Contemporary scholarship offers multiple interpretations of both strengths and failures."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Sections I–II"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The critical turn",
+        "paragraphs": [
+          "Kant’s critical philosophy asks how knowledge, morality, and judgment are possible and what their limits are. He presents his project as a “Copernican” turn: rather than assuming the mind simply conforms to objects, he investigates how the mind’s forms and concepts structure possible experience. This does not mean that people freely invent reality. Kant distinguishes appearances as objects of experience from things considered apart from our way of knowing them. The critical method aims to explain both the reach and the boundary of human reason."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Kant’s project in the Critique of Pure Reason"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Space, time, and the conditions of experience",
+        "paragraphs": [
+          "Kant argues that space and time are forms through which human beings experience objects, not properties known to belong to things independently of all experience. The categories of understanding, such as causality and substance, also help organize experience into an intelligible world. This account is transcendental idealism: it concerns the conditions under which objects can be experienced by us. It is not the claim that tables and trees are imaginary. Scholars debate whether Kant’s distinction between appearances and things in themselves is best understood as two objects or two aspects of one object."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Transcendental idealism"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The self and the unity of experience",
+        "paragraphs": [
+          "Kant argues that experiences must be capable of being combined under a unified “I think.” This unity is a condition for judgment and objective knowledge, but it does not give theoretical knowledge of the soul as a simple, immortal substance. Kant criticizes rational psychology for making that leap. The distinction matters: the self is necessary for organizing experience, while its metaphysical nature remains beyond what theoretical reason can establish. This argument responds to Descartes and other rationalists, and it continues to shape debates about consciousness and personal identity."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.1 Self-consciousness"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The limits of speculative reason",
+        "paragraphs": [
+          "The Critique of Pure Reason examines why reason is drawn toward questions about God, freedom, and the world as a whole, even when experience cannot settle them. Kant argues that traditional metaphysical proofs exceed the conditions of possible knowledge. This is not a simple declaration that such matters are meaningless. He distinguishes theoretical knowledge from rational belief grounded in practical concerns. The critical philosophy aims to restrain claims of knowledge so that reason can understand its legitimate use in science and morality.",
+          "Kant’s critique limits knowledge in order to clarify what reason can and cannot establish. Human experience is structured by forms of intuition and concepts of understanding, so we know objects as they appear under these conditions rather than from a view independent of them. This is not a claim that an external world is unreal. Nor does it make every metaphysical question meaningless: Kant redirects some questions toward practical reason. Follow the distinction between appearances and things in themselves through the argument rather than treating it as a simple two-world picture."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.1 The crisis of the Enlightenment; §3.5 God and sensory error"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.1 The crisis of the Enlightenment; §3.5 God and sensory error"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Autonomy and the moral law",
+        "paragraphs": [
+          "Kant’s ethics centers on autonomy: rational agents are bound by principles they can will as universal laws, rather than acting only from inclination or external command. The categorical imperative offers tests for maxims, including whether one could will them as universal law and whether one treats humanity as an end. This does not mean emotions have no place in moral life; it concerns what grounds moral obligation. Critics debate whether Kant’s tests produce determinate guidance and how his own historical exclusions fit with the universal scope he claims."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Morality and freedom; §5.4 The categorical imperative"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Freedom and practical reason",
+        "paragraphs": [
+          "Kant does not claim that theoretical science can observe a free will as an object. Freedom is connected to the standpoint of practical reasoning: when people deliberate, they regard themselves as responsible agents under moral laws. The “fact of reason” names our consciousness of moral obligation as a starting point for practical philosophy. This relation between freedom and moral law is difficult because it uses a different standpoint from causal explanation in nature. Understanding it helps prevent a false choice between scientific causation and moral responsibility in Kant’s system."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5.2 Freedom; §5.3 The fact of reason"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Judgment, aesthetics, and purposiveness",
+        "paragraphs": [
+          "In the Critique of the Power of Judgment, Kant studies aesthetic judgment and the way people experience organisms as organized wholes. Judgments of beauty are not ordinary reports of private pleasure, yet they are not based on a determinate concept that proves an object beautiful. Reflective judgment helps connect the realms of nature and freedom without collapsing one into the other. This third Critique is not an optional appendix: it addresses how human beings find purposiveness and share judgments where theoretical proof is unavailable.",
+          "The Critique of Judgment addresses judgments of beauty and living organization, where ordinary rule-based explanation seems incomplete. A judgment of beauty is not merely private liking, yet it also does not apply a determinate concept as a proof would. Kant asks why such judgments invite agreement and how they relate to our cognitive capacities. His account of organisms likewise considers purposive organization as a way of judging nature. These arguments connect the first two Critiques, but scholars disagree about how much systematic unity the third achieves."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 The unity of nature and freedom"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 The unity of nature and freedom"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "How to approach Kant",
+        "paragraphs": [
+          "Start with the Prefaces and Introduction to the Critique of Pure Reason, then study one argument—such as the categories, the self-consciousness argument, or the antinomies?before attempting the entire work. The Groundwork of the Metaphysics of Morals offers a shorter introduction to autonomy and the categorical imperative. Kant’s terminology is technical and translation choices matter; use a scholarly edition with explanatory notes. Keep theoretical and practical reason distinct while asking how Kant intends them to form one critical system."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 Kant’s project; §5 Morality and freedom"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Immanuel Kant",
+        "href": "https://plato.stanford.edu/entries/kant/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Immanuel Kant, Fundamental Principles of the Metaphysics of Morals",
+        "href": "https://www.gutenberg.org/ebooks/5682",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

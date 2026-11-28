@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "ibn-khaldun",
+  "payload": {
+    "title": "Ibn Khaldun",
+    "lifespan": "1332–1406 CE",
+    "editorialDepth": "standard",
+    "summary": "Ibn Khaldun’s Muqaddimah develops a critical method for assessing historical reports and explaining how social organization, political power, and economic life change. His concept of ʿasabiyya describes group solidarity as a force in the formation of dynasties. He wrote as a Muslim scholar and statesman, not as a modern secular sociologist, and his work resists easy categorization.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg/500px-Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg",
+      "alt": "Modern bust of Ibn Khaldun at the Kasbah of Béjaïa, Algeria.",
+      "creator": "Reda Kerbush",
+      "sourceTitle": "Bust of Ibn Khaldun (Casbah of Bejaia, Algeria).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "sections": [
+      {
+        "heading": "A scholar moving through political worlds",
+        "paragraphs": [
+          "Ibn Khaldun was born in Tunis in 1332 to a family with Andalusian roots. His career included administration, diplomacy, teaching, and judicial service across North Africa and Egypt. Political shifts repeatedly disrupted his work. His autobiography offers unusually rich evidence, but his life should not be reduced to the later image of a detached founder of sociology."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The Muqaddimah and a science of society",
+        "paragraphs": [
+          "The Muqaddimah introduces a larger history and asks what makes historical reports plausible. Ibn Khaldun proposes studying the conditions of human social organization (ʿumrān), including geography, livelihood, political authority, and cultural life. His method checks narratives against what is possible within social conditions instead of repeating chronicles without criticism."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Historical method"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Group solidarity and dynastic power",
+        "paragraphs": [
+          "ʿAsabiyya, often translated as group feeling or solidarity, helps explain how cohesive groups can establish political rule. Dynasties may weaken as court life and dependence alter the bonds that supported their rise. This is an analytical pattern, not a universal clock that predicts every state’s exact lifespan. Ibn Khaldun’s account connects political authority with social organization and material conditions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "ʿAsabiyya"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Economic life and historical explanation",
+        "paragraphs": [
+          "The Muqaddimah discusses labor, taxation, craft, trade, and urban life as parts of historical change. Ibn Khaldun argues that excessive taxation can undermine the economic activity from which revenue is drawn. His observations are embedded in a medieval political economy and should not be directly mapped onto modern economic models without argument. They nevertheless show how material incentives enter his analysis of power."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Economy and state"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Religion, scholarship, and intellectual limits",
+        "paragraphs": [
+          "Ibn Khaldun’s account of society remains connected to Islamic learning and a theological view of human history. He criticizes some forms of metaphysics while valuing logic and other disciplines in particular roles. It is inaccurate to portray him as simply secular or as having founded a modern social science centuries early. His originality lies in how he reasons about historical evidence and social causes."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Religion and knowledge"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading the Muqaddimah",
+        "paragraphs": [
+          "Start with the introduction’s account of historical method, then compare the sections on group solidarity, dynasties, and taxation. Franz Rosenthal’s translation is a major English rendering, but a translation and editorial apparatus remain part of the reading experience. Use recent scholarship to situate the work in its North African and Islamic contexts."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Introduction; Book I"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A scholar shaped by political upheaval",
+        "paragraphs": [
+          "Ibn Khaldun was born in Tunis in 1332 to a family with roots in al-Andalus. He served in political and administrative roles across North Africa and wrote amid dynastic conflict, shifting alliances, and repeated changes of patronage. His autobiography records parts of this unsettled life, though?as with any retrospective account—it presents events through his later understanding. The Muqaddimah, his introduction to a larger universal history, grew from this experience and from his effort to explain why states rise, consolidate power, and decline."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A new method for historical writing",
+        "paragraphs": [
+          "The Muqaddimah argues that reports about the past should be tested against what is possible in social and political life. A report may be repeated by reliable transmitters and still be implausible if it conflicts with the conditions of population, economy, geography, or state power. Ibn Khaldun calls for a science of human civilization that can assess such claims. This is not modern archival history in its full method, but it is a striking attempt to make social explanation a standard for judging historical narratives."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 The science of civilization"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Asabiyya and group solidarity",
+        "paragraphs": [
+          "Asabiyya is often translated as group feeling or social solidarity. It helps explain how closely connected groups can coordinate action and acquire political power. Ibn Khaldun associates strong solidarity with the emergence of dynasties, while ruling institutions can gradually alter the relations that sustained their founders. The term should not be reduced to tribal loyalty alone: the text explores how kinship, shared danger, religious commitments, and political organization can support collective action. Its meaning varies with context, and modern uses sometimes simplify the concept into a single cause of history.",
+          "Ibn Khaldun uses asabiyya to explain how solidarity enables a group to act together and establish authority. The term is broader than a modern notion of ethnic identity: kinship can strengthen it, but shared allegiance and social conditions also matter. A ruling group’s cohesion may weaken as dynastic life changes, opening space for another group with stronger solidarity. This is an explanatory pattern, not a law that mechanically predicts every political outcome. Read the account through its examples and ask which parts are causal analysis and which reflect the author’s political judgments."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Group solidarity"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Group solidarity"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Dynasty, authority, and political change",
+        "paragraphs": [
+          "Ibn Khaldun describes dynastic rule as a process with recurring phases: solidarity enables a group to establish authority; rulers centralize power and build institutions; later generations inherit comfort and distance from the conditions that created the dynasty. This cycle is a framework for historical analysis rather than a fixed clock that predicts the fall of every state at an exact interval. His descriptions also reflect the political forms he observed. Readers should ask where the model explains historical patterns and where its assumptions need qualification."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Dynastic power"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Economy, labor, and urban life",
+        "paragraphs": [
+          "The Muqaddimah discusses labor, taxation, crafts, markets, and the growth of cities as part of political history. Ibn Khaldun argues that productive activity and taxation influence the strength of a state, while excessive fiscal demands can undermine the wealth from which government draws revenue. His account links material life with social organization instead of treating politics as the actions of rulers alone. These observations belong to a medieval framework and should not be presented as an early version of modern economics without noting differences in concepts and aims.",
+          "The Muqaddimah examines how livelihood, taxation, labor, and settlement shape political power and social life. Ibn Khaldun’s comparisons between nomadic and urban settings can illuminate interdependence, but they should not be mistaken for a simple ranking of cultures. Economic practices occur within institutions and historical circumstances; they are not isolated variables. His discussion of taxation connects revenue to incentives and dynastic strength. Modern economic readings are possible, yet they should preserve the text’s medieval categories and purpose."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Economy and urban life"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Economy and urban life"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Environment and social organization",
+        "paragraphs": [
+          "Ibn Khaldun considers climate, geography, and modes of livelihood in his account of human communities. His comparisons between pastoral, rural, and urban life can contain broad generalizations that modern readers should examine critically. Their analytical purpose is to connect material conditions with patterns of organization and political capacity. The text’s explanatory reach is ambitious, but the evidence and assumptions are those of its time. A useful reading separates the method—asking how conditions shape institutions—from claims that rely on historical categories or stereotypes no longer acceptable as universal descriptions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Environment and society"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Religion and political solidarity",
+        "paragraphs": [
+          "Ibn Khaldun argues that religious commitment can strengthen group solidarity and help unify political movements, especially when it is joined to an existing social base. He does not treat religious belief as an isolated force that automatically creates a state. Its political effects depend on organization, leadership, and historical circumstance. This account complicates simple explanations that attribute dynastic success either to religion alone or to material power alone. It also invites care in distinguishing his sociological analysis from a judgment about the truth or spiritual value of religion."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Religion and political authority"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The Muqaddimah as an introduction",
+        "paragraphs": [
+          "The Muqaddimah was designed as an introduction to Ibn Khaldun’s broader history, not a standalone modern textbook of sociology. Its arguments move from the conditions of human society to political authority, economic life, and forms of knowledge. Start with the opening discussion of civilization and asabiyya, then follow one topic such as taxation or dynastic change through the relevant chapters. A scholarly translation with notes helps with Arabic terms and historical examples. Keep the distinction between Ibn Khaldun’s explanatory framework and later claims that he “invented” a modern discipline."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 The science of civilization"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Medieval Political Philosophy (Ibn Khaldun sections)",
+        "href": "https://plato.stanford.edu/entries/medieval-political/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Ibn Khaldun, The Muqaddimah, trans. Franz Rosenthal",
+        "href": "https://archive.org/details/muqaddimahintro00ibnk",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

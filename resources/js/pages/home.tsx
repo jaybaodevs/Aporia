@@ -35,7 +35,7 @@ export default function HomePage() {
           />
           <figcaption>
             <span>Caspar David Friedrich</span>
-            <span>Wanderer above the Sea of Fog, c. 1818</span>
+            <span>Wanderer above the Sea of Fog, c. 1818 · Source: <a href="https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
           </figcaption>
         </figure>
 

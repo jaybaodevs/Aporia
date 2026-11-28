@@ -1,5 +1,5 @@
 import type { EntryArtwork } from './artwork';
-import type { EntrySection, EntrySource } from './library';
+import type { EntrySection, EntrySource, PhilosopherReadingRecommendation, PhilosopherRelationship, PhilosopherTimelineEvent } from './library';
 
 export type ContentKind = 'philosopher' | 'idea' | 'work' | 'featured_quote';
 export type ContentVersionStatus = 'draft' | 'published' | 'archived';
@@ -19,6 +19,10 @@ export type ContentArtwork = EntryArtwork & {
 
 export type PhilosopherContentPayload = ContentBase & {
   lifespan: string;
+  editorialDepth?: 'introductory' | 'standard' | 'comprehensive';
+  timeline?: PhilosopherTimelineEvent[];
+  readingGuide?: PhilosopherReadingRecommendation[];
+  relationships?: PhilosopherRelationship[];
 };
 
 export type IdeaContentPayload = ContentBase;
@@ -162,6 +166,101 @@ function requireText(
   if (!hasText(payload[field])) issues.push({ field, code });
 }
 
+function validateCitationRefs(value: unknown, sourceIds: Set<string>, field: string, issues: ContentValidationIssue[]) {
+  if (!Array.isArray(value) || value.some((citation) =>
+    !isRecord(citation) || !hasText(citation.sourceId) ||
+    (citation.locator !== undefined && !hasText(citation.locator))
+  )) {
+    issues.push({ field, code: 'citations.invalid' });
+    return;
+  }
+  if (value.some((citation) => !sourceIds.has((citation as { sourceId: string }).sourceId))) {
+    issues.push({ field, code: 'citations.source_missing' });
+  }
+}
+
+function validateProfileSections(sections: unknown[], sourceIds: Set<string>, field: string, issues: ContentValidationIssue[]) {
+  for (const [index, section] of sections.entries()) {
+    if (!isRecord(section)) continue;
+    const sectionPath = `${field}.${index}`;
+    if (section.paragraphCitations !== undefined) {
+      if (!Array.isArray(section.paragraphCitations) || section.paragraphCitations.length !== (Array.isArray(section.paragraphs) ? section.paragraphs.length : 0)) {
+        issues.push({ field: sectionPath + '.paragraphCitations', code: 'citations.paragraph_count' });
+      } else {
+        section.paragraphCitations.forEach((refs, paragraphIndex) =>
+          validateCitationRefs(refs, sourceIds, `${sectionPath}.paragraphCitations.${paragraphIndex}`, issues),
+        );
+      }
+    }
+    if (section.subsections !== undefined) {
+      if (!Array.isArray(section.subsections) || section.subsections.some((subsection) =>
+        !isRecord(subsection) || !hasText(subsection.heading) || !Array.isArray(subsection.paragraphs) ||
+        subsection.paragraphs.length === 0 || subsection.paragraphs.some((paragraph) => !hasText(paragraph))
+      )) {
+        issues.push({ field: sectionPath + '.subsections', code: 'sections.invalid' });
+      } else {
+        validateProfileSections(section.subsections, sourceIds, sectionPath + '.subsections', issues);
+      }
+    }
+  }
+}
+
+function validateOptionalPhilosopherData(value: Record<string, unknown>, sources: unknown[], issues: ContentValidationIssue[]) {
+  if (value.editorialDepth !== undefined && !['introductory', 'standard', 'comprehensive'].includes(String(value.editorialDepth))) {
+    issues.push({ field: 'editorialDepth', code: 'editorialDepth.invalid' });
+  }
+
+  const sourceIds = new Set<string>();
+  const sourceRecords = sources.filter(isRecord);
+  for (const source of sourceRecords) {
+    if (source.bibliography !== undefined && !hasText(source.bibliography)) {
+      issues.push({ field: 'sources.bibliography', code: 'sources.bibliography_invalid' });
+    }
+    if (source.id === undefined) continue;
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(source.id)) || sourceIds.has(String(source.id))) {
+      issues.push({ field: 'sources.id', code: 'sources.id_invalid' });
+    } else {
+      sourceIds.add(String(source.id));
+    }
+  }
+  if (Array.isArray(value.sections)) validateProfileSections(value.sections, sourceIds, 'sections', issues);
+
+  if (value.timeline !== undefined) {
+    if (!Array.isArray(value.timeline) || value.timeline.some((event) =>
+      !isRecord(event) || !hasText(event.date) ||
+      !['exact', 'approximate', 'range'].includes(String(event.datePrecision)) || !hasText(event.description) ||
+      !Array.isArray(event.citations) || event.citations.length === 0
+    )) {
+      issues.push({ field: 'timeline', code: 'timeline.invalid' });
+    } else {
+      value.timeline.forEach((event, index) => validateCitationRefs((event as Record<string, unknown>).citations, sourceIds, `timeline.${index}.citations`, issues));
+    }
+  }
+
+  if (value.readingGuide !== undefined && (!Array.isArray(value.readingGuide) || value.readingGuide.some((item) =>
+    !isRecord(item) || !['new-to-philosophy', 'new-to-philosopher', 'new-to-nietzsche', 'deeper-study'].includes(String(item.audience)) ||
+    !hasText(item.title) || !hasText(item.reason) ||
+    (item.workSlug !== undefined && !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(item.workSlug))) ||
+    (item.proposed === true && item.workSlug !== undefined) ||
+    (item.workSlug === undefined && item.proposed !== true)
+  ))) {
+    issues.push({ field: 'readingGuide', code: 'readingGuide.invalid' });
+  }
+
+  const relationTypes = ['authored', 'discusses', 'developed', 'criticized', 'influenced', 'influenced-by', 'associated-with', 'scholarly-debate'];
+  if (value.relationships !== undefined && (!Array.isArray(value.relationships) || value.relationships.some((relation) =>
+    !isRecord(relation) || !['philosopher', 'idea', 'work'].includes(String(relation.targetKind)) ||
+    !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(relation.targetSlug ?? '')) || !hasText(relation.targetTitle) ||
+    !relationTypes.includes(String(relation.type)) || !hasText(relation.note) || !Array.isArray(relation.citations) || relation.citations.length === 0
+  ))) {
+    issues.push({ field: 'relationships', code: 'relationships.invalid' });
+  } else if (Array.isArray(value.relationships)) {
+    value.relationships.forEach((relation, index) => {
+      if (isRecord(relation)) validateCitationRefs(relation.citations, sourceIds, `relationships.${index}.citations`, issues);
+    });
+  }
+}
+
 export function validateContentPayload(
   kind: ContentKind,
   slug: string,
@@ -206,6 +305,7 @@ export function validateContentPayload(
   }
 
   if (kind === 'philosopher') requireText(value, 'lifespan', issues);
+  if (kind === 'philosopher' && Array.isArray(value.sources)) validateOptionalPhilosopherData(value, value.sources, issues);
   if (kind === 'work') {
     for (const field of ['author', 'originalTitle', 'compositionDate', 'translator', 'readingLabel', 'rightsNote']) {
       requireText(value, field, issues);

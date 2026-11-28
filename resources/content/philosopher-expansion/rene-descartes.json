@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "rene-descartes",
+  "payload": {
+    "title": "René Descartes",
+    "lifespan": "1596–1650",
+    "editorialDepth": "standard",
+    "summary": "René Descartes sought secure knowledge by examining the grounds of belief and developing a method for inquiry. His work connects metaphysics, mathematics, natural philosophy, and accounts of mind and body. The famous cogito is one step in a larger argument, and his texts should be read as historically situated projects rather than as isolated slogans about a “Cartesian” split.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Frans_Hals%2C_Portrait_of_Ren%C3%A9_Descartes.jpg/500px-Frans_Hals%2C_Portrait_of_Ren%C3%A9_Descartes.jpg",
+      "alt": "Painted portrait of René Descartes by Frans Hals.",
+      "creator": "Frans Hals",
+      "sourceTitle": "Frans Hals, Portrait of René Descartes.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A life of study and publication",
+        "paragraphs": [
+          "Descartes was born in France in 1596 and spent much of his adult life in the Dutch Republic. He worked in mathematics, optics, metaphysics, and natural philosophy. The Discourse on the Method appeared in French in 1637 with scientific essays, while the Meditations followed in 1641. The variety of genres matters for understanding the scope of his project."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Method and intellectual order",
+        "paragraphs": [
+          "The Discourse presents rules for guiding inquiry: accept only what is clear, divide problems, proceed in an ordered way, and review comprehensively. These rules are not an algorithm guaranteeing truth. They express Descartes’s ambition to discipline judgment and rebuild knowledge from secure foundations, and their relation to his actual scientific work deserves study rather than rote memorization."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Method"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Doubt and the cogito",
+        "paragraphs": [
+          "In the Meditations, Descartes subjects beliefs to systematic doubt, including beliefs grounded in the senses and mathematics, in order to find something that withstands the test. The cogito—thinking entails that the thinker exists while thinking—provides a first-person certainty within this exercise. It does not by itself prove every later claim or establish a complete theory of personal identity."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Meditations and doubt"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Mind, body, and the external world",
+        "paragraphs": [
+          "Descartes argues that mind and body are distinct substances, yet human beings experience them as closely united. His account of interaction and bodily sensation has generated persistent criticism. The “Cartesian dualism” label can conceal differences among his arguments about essence, union, and the nature of a human being; readers should compare the Meditations with his correspondence and later writings."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Mind and body"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "God, certainty, and science",
+        "paragraphs": [
+          "Descartes’s metaphysical arguments for God play a role in his effort to secure reliable knowledge and explain the relation between finite minds and truth. These arguments have been disputed from his own time onward. His natural philosophy also treats bodies mechanically and contributed to debates that helped shape early modern science, though many of its particular theories are no longer accepted."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "God and natural philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading path",
+        "paragraphs": [
+          "Start with the Discourse for a compact account of method, then read the Meditations in sequence, including the objections and replies where available. The cogito and mind-body arguments become clearer as stages in a connected project. Historical scholarship helps distinguish Descartes’s own positions from later “Cartesianism” and from textbook caricatures."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Parts II–IV"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Method and the search for secure knowledge",
+        "paragraphs": [
+          "Descartes presents method as a disciplined way to order inquiry, taking mathematics as a model of clarity while extending the project to natural philosophy and metaphysics. His method of doubt is not a permanent refusal to believe anything. In the Meditations, he temporarily withholds assent from beliefs that can be doubted in order to find a foundation that withstands skeptical challenge. This methodological exercise differs from ordinary skepticism: its goal is to establish knowledge and rebuild the sciences, not to conclude that knowledge is impossible."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1.2 First results, a new mission, and method; §3 A new metaphysics and epistemology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The cogito and the thinking self",
+        "paragraphs": [
+          "The cogito—“I am, I exist,” whenever thought establishes the meditator’s existence at the moment of thinking. It does not by itself prove that the self is an immaterial substance or that the body does not exist. Descartes develops those further claims through additional arguments about clear and distinct perception, God, and the nature of mind and matter. The distinction matters because popular summaries often treat the first-person certainty of the cogito as if it settled the entire mind-body problem in one step."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.1 How do our minds know?; §3.3 The nature of reality"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Mind and body",
+        "paragraphs": [
+          "Descartes characterizes mind through thought and body through spatial extension. The distinction supports his account of the body as governed by mechanical laws, while human beings experience a close union of mind and body in sensation, emotion, and action. How these distinct substances interact became a major problem for later philosophy and remains a central interpretive challenge. Descartes does not describe people as minds merely inhabiting machines; his discussions of passions and bodily sensation emphasize the lived union, even as his metaphysics distinguishes its components."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.4 Mind-body relation; §6 Passions and emotions"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "God, error, and clear perception",
+        "paragraphs": [
+          "Descartes argues that a non-deceiving God can secure the reliability of clear and distinct perceptions, answering the skeptical possibility that even mathematics may be doubted. The argument has generated extensive debate: critics question whether the reasoning relies circularly on the very perceptions it seeks to certify. The Meditations includes replies to objections, and those exchanges are part of the philosophical work. A careful profile presents both the intended role of the argument and the controversy over whether it succeeds, instead of reporting the conclusion as uncontested.",
+          "Descartes argues that a non-deceiving God can secure confidence in what is clearly and distinctly perceived, but the steps and their order have generated extensive debate. The possibility of error remains important: finite minds can assent beyond what they understand. His method involves discipline in judgment, not merely collecting self-evident truths. Follow how the Meditations moves from doubt to the cogito, arguments about God, and claims about the external world. Objections and replies are part of the philosophical work and clarify which premises remain contested."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.2 The mark of truth and the circle; §3.5 God and sensory error"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.2 The mark of truth and the circle; §3.5 God and sensory error"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The new science of nature",
+        "paragraphs": [
+          "Descartes’s natural philosophy aims to explain physical phenomena through matter in motion and general laws, rather than relying on scholastic forms and occult qualities. He contributed to mathematics, optics, and accounts of the physical world, including the analytic geometry that links algebra and geometry. His specific physics was later superseded, but the explanatory ambition mattered: nature could be understood through a small set of principles applied systematically. Reading him only as a metaphysician misses the scientific project that shaped his intellectual identity and influenced later debates."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 The new science"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Sensation and the passions",
+        "paragraphs": [
+          "Descartes does not treat sensory experience as a transparent copy of external reality. Sensations help guide an embodied organism, but they can mislead when used to judge the precise nature of things. In The Passions of the Soul, he analyzes emotions through the interaction of mind and body and argues that understanding them can support their regulation. His account is not a claim that emotion should simply be suppressed by reason. It asks how bodily processes and judgments combine to produce passions and how a person can respond wisely.",
+          "Descartes does not treat sensation as useless simply because it can mislead. Sensory ideas help guide embodied beings through ordinary life, though they do not always reveal the nature of things with precision. The Passions of the Soul examines how bodily processes and mental experience interact, offering an account more nuanced than reason suppressing feeling. This work complicates some readings of a strict separation between mind and body. Read it alongside the Meditations to see how metaphysical claims connect with practical life and human vulnerability."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Theory of sense perception; §6 Passions and emotions"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Theory of sense perception; §6 Passions and emotions"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Works, publication, and controversy",
+        "paragraphs": [
+          "Descartes published the Discourse on the Method and its scientific essays in French in 1637, the Meditations in Latin in 1641, and the Principles of Philosophy in 1644. Objections and replies accompany the Meditations, showing that his arguments entered public debate from the outset. The correspondence and posthumously published works add important context but should not be treated as if Descartes prepared them all for the same audience. His reception has shifted across eras, making it useful to distinguish his own aims from the later image of \"Cartesian rationalism.\""
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1.3 Metaphysical turn; §1.5 Theological controversy, Passions, and death; §7 Reception and legacy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A route through the Meditations",
+        "paragraphs": [
+          "Read the Meditations as a sequence rather than a collection of famous claims. Meditation I stages doubt; II establishes the thinking self; III and V develop arguments about God; VI addresses material things and the mind-body distinction. The Objections and Replies reveal how readers challenged the reasoning. Pair the metaphysical text with the Discourse to see how method and science are presented for a broader audience. Descartes’s own works should come before a verdict on his legacy, especially because later textbook versions often simplify the arguments."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 A new metaphysics and epistemology; §7 Reception and legacy"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: René Descartes",
+        "href": "https://plato.stanford.edu/entries/descartes/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "René Descartes, Discourse on the Method",
+        "href": "https://www.gutenberg.org/ebooks/59",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

@@ -3,8 +3,12 @@ import { stat } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { extname, resolve, sep } from 'node:path';
 
-const root = resolve('dist');
+const root = resolve(process.env.APORIA_SERVE_DIRECTORY ?? 'dist');
+const projectRoot = resolve();
 const port = Number(process.env.PORT ?? 4173);
+if (root === projectRoot || !root.startsWith(projectRoot + sep)) {
+  throw new Error('Refusing to serve outside a project output directory.');
+}
 const contentTypes = new Map([
   ['.css', 'text/css; charset=utf-8'],
   ['.html', 'text/html; charset=utf-8'],

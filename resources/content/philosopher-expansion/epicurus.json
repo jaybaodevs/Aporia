@@ -1,0 +1,339 @@
+{
+  "kind": "philosopher",
+  "slug": "epicurus",
+  "payload": {
+    "title": "Epicurus",
+    "lifespan": "341–270 BCE",
+    "editorialDepth": "standard",
+    "summary": "Epicurus built a philosophy for living without needless fear. His atomist account of nature rejects supernatural intervention as an explanation of events, while his ethics treats pleasure as the good and understands the most stable pleasure as freedom from bodily pain and mental disturbance. He does not recommend excess: practical wisdom helps distinguish desires worth satisfying from those that create dependence and anxiety. Because most of his many books are lost, his thought is reconstructed from a few surviving letters and maxims, inscriptions, and reports by later writers.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Marble_head_of_Epikouros_MET_DP122999.jpg/500px-Marble_head_of_Epikouros_MET_DP122999.jpg",
+      "alt": "Roman marble portrait head identified as the ancient Greek philosopher Epicurus.",
+      "creator": "The Metropolitan Museum of Art",
+      "sourceTitle": "Marble head of Epikouros MET DP122999.jpg",
+      "license": "CC0",
+      "licenseHref": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "sections": [
+      {
+        "heading": "The Garden and a philosophical community",
+        "paragraphs": [
+          "Epicurus was born on Samos in 341 BCE and spent part of his youth in the Greek settlement there. He later studied and taught in several places before establishing a community in Athens around 306 BCE. Its meeting place was known as the Garden. Epicurean philosophy was not only a set of arguments but a shared practice of study and friendship. Ancient reports describe a community that included people excluded from some other philosophical schools, although the details and social character of the Garden require careful treatment of the sources.",
+          "Epicurus wrote extensively, but most of his books have not survived. The principal direct evidence includes letters preserved by Diogenes Laertius, a collection of Principal Doctrines, fragments, and later testimonies. These sources do not all have the same status: a surviving letter offers Epicurus' own compressed teaching, while later authors may quote, criticize, or reshape Epicurean positions. The reconstruction of his thought therefore depends on distinguishing the preserved writings from the broader school tradition and from hostile or selective reports."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§1"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§1; §2"
+            },
+            {
+              "sourceId": "epicurus-letter",
+              "locator": "opening; closing"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A connected account of nature and human life",
+        "paragraphs": [
+          "Epicurus regarded physics, the study of nature, as practically important. A person troubled by imagined divine punishments or by frightening explanations of natural events cannot easily live without disturbance. Epicurean atomism holds that bodies consist of atoms moving through void; change involves the combinations and separations of these material constituents. This is a philosophical account from antiquity, not a version of modern atomic physics. Its role is to explain the natural world without making the gods responsible for every event.",
+          "Epicurus also advances a way of evaluating explanations: when evidence does not decide among possible accounts of a distant or difficult phenomenon, one should not claim certainty beyond what observation supports. Explanations should remain consistent with what appears to us, and the thinker should resist fear-driven speculation. The Letter to Pythocles presents multiple possible explanations for celestial phenomena. The Stanford Encyclopedia notes some doubt about whether Epicurus himself wrote it or whether it came from a follower, so it is best treated as a text transmitted within the Epicurean school rather than an unquestioned personal statement. The methodological caution is part of an ethical project: sound inquiry helps loosen anxieties that rest on unsupported beliefs."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§3; §4"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§1; §4"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Pleasure, pain, and the measure of desire",
+        "paragraphs": [
+          "Epicurus calls pleasure the beginning and end of a blessed life, but the claim is easily misunderstood if pleasure is taken to mean constant stimulation or indulgence. He argues that the limit of pleasure is reached when bodily pain and mental disturbance are absent. This stable condition is often described with the Greek terms aponia, freedom from bodily pain, and ataraxia, freedom from mental disturbance. Pleasure includes active enjoyments, but a life of reliable satisfaction depends on keeping needs manageable and avoiding choices whose later costs outweigh their immediate appeal.",
+          "The Letter to Menoeceus distinguishes desires that are natural and necessary, natural but not necessary, and empty or groundless. Food and shelter answer basic needs; some refinements can be pleasant without being indispensable; desires for limitless wealth, fame, or power often have no natural stopping point. The categories are not merely a list of approved and forbidden wants. They invite practical judgment about what a desire promises, what it requires, and whether pursuing it secures a more peaceful life or makes a person vulnerable to fear and dependence."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "epicurus-letter",
+              "locator": "§128–132"
+            },
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§5"
+            }
+          ],
+          [
+            {
+              "sourceId": "epicurus-letter",
+              "locator": "§127–130"
+            },
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§5"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Death and the limits of fear",
+        "paragraphs": [
+          "Epicurus argues that death is nothing to us because good and bad depend on sensation, while death is the absence of sensation. While a person exists, death is not present; when death is present, the person is no longer there to experience it. This argument aims to challenge fear of being harmed by one's own nonexistence. It does not show that dying can never be painful for those who are dying, nor that grief for another person is irrational. Its target is the imagined state of being dead as an experience that could injure the deceased.",
+          "Epicurus' materialism also denies that the soul survives as a conscious subject after bodily dissolution. His argument is connected to his view of soul as composed of fine material atoms, not to a claim that human lives lack value. The point is that fear of posthumous punishment should not control present life. Readers may still question whether the argument addresses every kind of concern about death, including the loss of future goods or the effect of mortality on those who remain. Stating the reasoning clearly makes room for evaluating its limits rather than repeating it as a slogan."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "epicurus-letter",
+              "locator": "§124–127"
+            },
+            {
+              "sourceId": "epicurus-doctrines",
+              "locator": "Principal Doctrine 2"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§3; §5"
+            },
+            {
+              "sourceId": "epicurus-letter",
+              "locator": "§124–127"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The gods, justice, and living together",
+        "paragraphs": [
+          "Epicurus does not simply deny that gods exist. In the Letter to Menoeceus he describes divine beings as blessed and immortal, and argues that such beings should not be imagined as angry rulers who intervene in human affairs. The standard beliefs that assign the gods responsibility for every fortune, storm, or punishment create fear, while Epicurus' account seeks to separate divine blessedness from human anxieties. The exact status of the gods in Epicurean physics remains a topic of scholarly debate, and the surviving sources do not settle every interpretive question.",
+          "Epicurus treats justice as a mutual agreement not to harm or be harmed, arising where people can make such agreements. Justice is therefore understood in relation to human security and circumstances, rather than as an independently existing rule identical in every place and time. The Principal Doctrines say that what counts as just can vary when circumstances change. This conventional account does not make every action acceptable: the point is to explain why agreements against harm benefit people and how law depends on the conditions of a community."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "epicurus-letter",
+              "locator": "§123–124"
+            },
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§4"
+            }
+          ],
+          [
+            {
+              "sourceId": "epicurus-doctrines",
+              "locator": "Principal Doctrines 31–38"
+            },
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§5"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Friendship, self-sufficiency, and everyday practice",
+        "paragraphs": [
+          "Friendship is one of the most important goods in Epicurean life. It provides trust and mutual help, but it is also valued for its own sake within a community shaped by care. Epicurus' letters and later Epicurean sayings repeatedly connect friendship with security and happiness. This emphasis complicates the stereotype of the Epicurean as a solitary seeker of private pleasure. The Garden's communal setting and the school's practices show that a tranquil life is sustained through relationships, shared inquiry, and dependable forms of support.",
+          "Self-sufficiency in this tradition does not mean refusing all help or living without society. It means learning to be content with simple goods so that wellbeing is not held hostage to expensive or unstable pleasures. Epicurus recommends reflection, remembering past pleasures, and rehearsing arguments against fear. His ethical teaching is practical: philosophy should change what a person fears and desires, and it should help them live more freely with others. The advice is not a promise that pain or misfortune can be eliminated, but a discipline for reducing avoidable distress."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§6"
+            },
+            {
+              "sourceId": "epicurus-doctrines",
+              "locator": "Principal Doctrines 27–28"
+            }
+          ],
+          [
+            {
+              "sourceId": "epicurus-letter",
+              "locator": "§129–132"
+            },
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§5–6"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Criticism, transmission, and influence",
+        "paragraphs": [
+          "Ancient critics often portrayed Epicureans as crude hedonists, and later uses of the word epicurean still carry the sense of luxury-seeking. That image conflicts with Epicurus' emphasis on moderation, friendship, and freedom from disturbance. A careful reading should not turn this correction into the opposite simplification: Epicurus really does make pleasure the ethical standard, and debates remain about how to understand pleasure, virtue, and the status of external goods within his system.",
+          "Epicurean texts influenced later debates about materialism, nature, pleasure, and death. The Roman poet Lucretius' On the Nature of Things is a major exposition of Epicurean thought, though it is not a work by Epicurus. Because the founder's writings are mostly lost, later Epicureans, opponents, and doxographers are important witnesses, each with their own purposes. The tradition should therefore be studied as both Epicurus' surviving arguments and a school that developed and transmitted them over time."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§4; §6"
+            },
+            {
+              "sourceId": "epicurus-doctrines",
+              "locator": "Principal Doctrine 5"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§1; §6"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Perception, inference, and practical knowledge",
+        "paragraphs": [
+          "Epicurean epistemology gives a foundational role to sensations, feelings of pleasure and pain, and preconceptions formed through repeated experience. Sensation is not itself a mistaken judgment; error arises when a person adds an unsupported belief about what a sensation means. This distinction allows Epicurus to treat perception as a starting point for inquiry while recognizing that people can draw false conclusions from what they perceive. The surviving material is compressed, and scholars debate how the criteria fit together in detailed cases.",
+          "This account connects knowledge with ethical practice. A person can test a belief by asking whether it fits experience and whether the inference goes beyond the evidence. When several accounts of an inaccessible phenomenon remain consistent with what is observed, Epicurus advises retaining the alternatives instead of choosing one with unjustified certainty. Such disciplined uncertainty is not skepticism about everything: it is a way to avoid letting vivid but unsupported stories govern one's fears and desires."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§4"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§4"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Politics and the conditions of a peaceful life",
+        "paragraphs": [
+          "Epicurean advice about politics is often summarized as withdrawal, but the school treats the question through the practical aim of security and freedom from disturbance. Participation may expose a person to competition, danger, and desires for status; in some circumstances, public activity may nevertheless protect a community or its members. The surviving evidence supports caution about political ambition more clearly than an absolute rule that every person must avoid civic life. Later Epicureans also developed the tradition in differing political settings."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-epicurus",
+              "locator": "§5–6"
+            }
+          ]
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "341 BCE",
+        "datePrecision": "exact",
+        "description": "Epicurus is born on Samos, according to the standard chronology.",
+        "citations": [
+          {
+            "sourceId": "sep-epicurus",
+            "locator": "§1"
+          }
+        ]
+      },
+      {
+        "date": "307/306 BCE",
+        "datePrecision": "range",
+        "description": "After teaching in several locations, Epicurus returns to Athens, buys the property known as the Garden, and develops his school there.",
+        "citations": [
+          {
+            "sourceId": "sep-epicurus",
+            "locator": "§2"
+          }
+        ]
+      },
+      {
+        "date": "270 BCE",
+        "datePrecision": "exact",
+        "description": "Epicurus dies in Athens; his school and writings continue through later generations of Epicureans.",
+        "citations": [
+          {
+            "sourceId": "sep-epicurus",
+            "locator": "§1; §7"
+          }
+        ]
+      }
+    ],
+    "readingGuide": [
+      {
+        "audience": "new-to-philosophy",
+        "title": "Letter to Menoeceus",
+        "reason": "A short introduction to Epicurus' practical ethics, treatment of desires, account of pleasure, and argument about death.",
+        "proposed": true
+      },
+      {
+        "audience": "new-to-philosopher",
+        "title": "Principal Doctrines",
+        "reason": "These compact statements are useful when read alongside a scholarly guide, especially for the school's views on pleasure, justice, and friendship.",
+        "proposed": true
+      },
+      {
+        "audience": "deeper-study",
+        "title": "Letter to Herodotus",
+        "reason": "Study Epicurus' surviving outline of natural philosophy and compare its atomism with his ethical effort to reduce fear.",
+        "proposed": true
+      },
+      {
+        "audience": "deeper-study",
+        "title": "On the Nature of Things",
+        "reason": "Lucretius is a later Roman poet, not Epicurus; his poem offers an extended exposition of Epicurean physics and ethics.",
+        "proposed": true
+      }
+    ],
+    "relationships": [
+      {
+        "targetKind": "idea",
+        "targetSlug": "epicureanism",
+        "targetTitle": "Epicureanism",
+        "type": "developed",
+        "note": "Epicurus founded the school whose connected account of nature and ethics is known as Epicureanism.",
+        "citations": [
+          {
+            "sourceId": "sep-epicurus",
+            "locator": "§1–2"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "sep-epicurus",
+        "label": "Stanford Encyclopedia of Philosophy: Epicurus",
+        "href": "https://plato.stanford.edu/entries/epicurus/",
+        "bibliography": "David Konstan, 'Epicurus,' The Stanford Encyclopedia of Philosophy, Summer 2025 Edition."
+      },
+      {
+        "id": "epicurus-letter",
+        "label": "Epicurus: Letter to Menoeceus",
+        "href": "https://classics.mit.edu/Epicurus/menoec.html",
+        "bibliography": "Epicurus, Letter to Menoeceus, translated by Robert Drew Hicks, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "epicurus-doctrines",
+        "label": "Epicurus: Principal Doctrines",
+        "href": "https://classics.mit.edu/Epicurus/princdoc.html",
+        "bibliography": "Epicurus, Principal Doctrines, translated by Robert Drew Hicks, Internet Classics Archive, Perseus Project."
+      }
+    ]
+  }
+}

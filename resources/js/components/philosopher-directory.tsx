@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import type { PhilosopherEntry } from '../content/library';
-import { DirectoryHeader, DirectoryPagination } from './directory-controls';
+import { DirectoryHeader, DirectoryPagination, DirectorySelect } from './directory-controls';
 import {
   directoryPageSizes,
   useDirectoryState,
@@ -99,124 +99,6 @@ const periodOptions: Array<{ value: HistoricalPeriod | 'all'; label: string }> =
   ...historicalPeriods,
 ];
 
-function HistoricalPeriodDropdown({
-  value,
-  onChange,
-}: {
-  value: HistoricalPeriod | 'all';
-  onChange: (value: HistoricalPeriod | 'all') => void;
-}) {
-  const [open, setOpen] = useState(false);
-  const [activeIndex, setActiveIndex] = useState(() => periodOptions.findIndex((option) => option.value === value));
-  const rootRef = useRef<HTMLDivElement>(null);
-  const triggerRef = useRef<HTMLButtonElement>(null);
-  const optionRefs = useRef<Array<HTMLButtonElement | null>>([]);
-  const selected = periodOptions.find((option) => option.value === value) ?? periodOptions[0];
-
-  useEffect(() => {
-    if (!open) return;
-    const handlePointerDown = (event: PointerEvent) => {
-      if (!rootRef.current?.contains(event.target as Node)) setOpen(false);
-    };
-    document.addEventListener('pointerdown', handlePointerDown);
-    return () => document.removeEventListener('pointerdown', handlePointerDown);
-  }, [open]);
-
-  useEffect(() => {
-    if (open) optionRefs.current[activeIndex]?.focus();
-  }, [activeIndex, open]);
-
-  function choose(index: number) {
-    const option = periodOptions[index];
-    if (!option) return;
-    onChange(option.value);
-    setOpen(false);
-    triggerRef.current?.focus();
-  }
-
-  function openMenu() {
-    setActiveIndex(Math.max(0, periodOptions.findIndex((option) => option.value === value)));
-    setOpen(true);
-  }
-
-  function handleTriggerKeyDown(event: React.KeyboardEvent<HTMLButtonElement>) {
-    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-      event.preventDefault();
-      if (!open) {
-        openMenu();
-        return;
-      }
-      const direction = event.key === 'ArrowDown' ? 1 : -1;
-      const nextIndex = (activeIndex + direction + periodOptions.length) % periodOptions.length;
-      setActiveIndex(nextIndex);
-      optionRefs.current[nextIndex]?.focus();
-    } else if (event.key === 'Escape' && open) {
-      event.preventDefault();
-      setOpen(false);
-    }
-  }
-
-  function handleOptionKeyDown(event: React.KeyboardEvent<HTMLButtonElement>, index: number) {
-    let nextIndex: number | null = null;
-    if (event.key === 'ArrowDown') nextIndex = (index + 1) % periodOptions.length;
-    if (event.key === 'ArrowUp') nextIndex = (index - 1 + periodOptions.length) % periodOptions.length;
-    if (event.key === 'Home') nextIndex = 0;
-    if (event.key === 'End') nextIndex = periodOptions.length - 1;
-    if (event.key === 'Escape') {
-      event.preventDefault();
-      setOpen(false);
-      triggerRef.current?.focus();
-    }
-    if (nextIndex !== null) {
-      event.preventDefault();
-      setActiveIndex(nextIndex);
-      optionRefs.current[nextIndex]?.focus();
-    }
-  }
-
-  return (
-    <div className="philosopher-directory__period-field">
-      <span className="philosopher-directory__field-label" id="philosopher-period-label">Historical period</span>
-      <div className="philosopher-period-dropdown" ref={rootRef}>
-        <button
-          className="philosopher-period-dropdown__trigger"
-          type="button"
-          aria-label="Historical period"
-          aria-haspopup="menu"
-          aria-expanded={open}
-          aria-controls="philosopher-period-menu"
-          onClick={() => open ? setOpen(false) : openMenu()}
-          onKeyDown={handleTriggerKeyDown}
-          ref={triggerRef}
-        >
-          <span>{selected.label}</span>
-          <span className="philosopher-period-dropdown__chevron" aria-hidden="true" />
-        </button>
-        {open && (
-          <div className="philosopher-period-dropdown__menu" id="philosopher-period-menu" role="menu" aria-labelledby="philosopher-period-label">
-            {periodOptions.map((option, index) => (
-              <button
-                className="philosopher-period-dropdown__option"
-                type="button"
-                role="menuitemradio"
-                aria-checked={option.value === value}
-                key={option.value}
-                onClick={() => choose(index)}
-                onKeyDown={(event) => handleOptionKeyDown(event, index)}
-                ref={(element) => { optionRefs.current[index] = element; }}
-                tabIndex={index === activeIndex ? 0 : -1}
-              >
-                <span>{option.label}</span>
-                {option.value === value && <span aria-hidden="true">✓</span>}
-              </button>
-            ))}
-          </div>
-        )}
-      </div>
-    </div>
-  );
-}
-
 export default function PhilosopherDirectory({ entries }: { entries: PhilosopherEntry[] }) {
   const { state, update } = useDirectoryState(philosopherDirectoryConfig);
   const [entering, setEntering] = useState(true);
@@ -276,28 +158,24 @@ export default function PhilosopherDirectory({ entries }: { entries: Philosopher
               onChange={(event) => update({ ...state, query: event.currentTarget.value, page: 1 }, 'replaceState')}
             />
           </label>
-          <HistoricalPeriodDropdown
-              value={state.filters.period as HistoricalPeriod | 'all'}
-              onChange={(period) => update({ ...state, filters: { ...state.filters, period }, page: 1 })}
+          <DirectorySelect
+            label="Historical period"
+            value={state.filters.period}
+            options={periodOptions}
+            onChange={(period) => update({ ...state, filters: { ...state.filters, period: period as HistoricalPeriod | 'all' }, page: 1 })}
           />
-          <label>
-            <span>Sort philosophers</span>
-            <select
-              value={state.sort}
-              onChange={(event) => update({ ...state, sort: event.currentTarget.value as PhilosopherSort, page: 1 })}
-            >
-              {sortOptions.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
-            </select>
-          </label>
-          <label>
-            <span>Philosophers per page</span>
-            <select
-              value={state.pageSize}
-              onChange={(event) => update({ ...state, pageSize: Number(event.currentTarget.value), page: 1 })}
-            >
-              {directoryPageSizes.map((size) => <option key={size} value={size}>{size} per page</option>)}
-            </select>
-          </label>
+          <DirectorySelect
+            label="Sort philosophers"
+            value={state.sort}
+            options={sortOptions}
+            onChange={(sort) => update({ ...state, sort: sort as PhilosopherSort, page: 1 })}
+          />
+          <DirectorySelect
+            label="Philosophers per page"
+            value={String(state.pageSize)}
+            options={directoryPageSizes.map((size) => ({ value: String(size), label: `${size} per page` }))}
+            onChange={(pageSize) => update({ ...state, pageSize: Number(pageSize), page: 1 })}
+          />
           {hasCriteria && pageEntries.length > 0 && <button className="philosopher-directory__clear" type="button" onClick={clearFilters}>Clear filters</button>}
         </div>
 

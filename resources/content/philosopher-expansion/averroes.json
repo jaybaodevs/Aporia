@@ -1,0 +1,263 @@
+{
+  "kind": "philosopher",
+  "slug": "averroes",
+  "payload": {
+    "title": "Averroes (Ibn Rushd)",
+    "lifespan": "1126–1198 CE",
+    "editorialDepth": "standard",
+    "summary": "Ibn Rushd (Averroes) was an Andalusian jurist, physician, and philosopher whose commentaries on Aristotle reshaped medieval debates. He argued that demonstrative reasoning and revealed law need not conflict when each is understood properly. His texts address philosophy, theology, law, and politics, and later Latin reception is only one part of their history.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Averroes._Line_engraving_by_D._Cunego%2C_1785%2C_after_A._R._Men_Wellcome_V0000252.jpg/500px-Averroes._Line_engraving_by_D._Cunego%2C_1785%2C_after_A._R._Men_Wellcome_V0000252.jpg",
+      "alt": "Engraved depiction of Averroes by D. Cunego, after a work attributed to A. R. Mengs.",
+      "creator": "Artist not identified on the Commons file page",
+      "sourceTitle": "Averroes. Line engraving by D. Cunego, 1785, after A. R. Men Wellcome V0000252.jpg",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "sections": [
+      {
+        "heading": "An Andalusian scholar",
+        "paragraphs": [
+          "Ibn Rushd was born in Córdoba in 1126 into a family of legal scholars and died in 1198 after a career serving Almohad rulers. He worked as a judge and physician as well as a philosopher. Accounts of his temporary disgrace and exile survive through later sources; the political circumstances remain debated and should not be presented as a simple story of persecution for philosophy."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Aristotle through commentaries",
+        "paragraphs": [
+          "Ibn Rushd wrote short, middle, and long commentaries on Aristotelian works, adapting the form to different audiences and purposes. His project was not just translation: he reconstructed arguments, clarified concepts, and challenged interpretations he considered mistaken. The range of commentary forms also cautions against treating one text as his final word on every issue."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Commentaries"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Demonstration and revealed law",
+        "paragraphs": [
+          "In the Decisive Treatise, Ibn Rushd argues that study of beings through demonstration is compatible with religious law and may be required for those capable of it. When demonstrative conclusions seem to conflict with the apparent meaning of scripture, he allows for interpretation under appropriate conditions. This is not a claim that all interpretations are equal; expertise and methods matter."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Religion and philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Critique of al-Ghazali",
+        "paragraphs": [
+          "The Incoherence of the Incoherence responds point by point to al-Ghazali’s critique of the philosophers. Ibn Rushd argues that several positions had been misrepresented and distinguishes demonstrative philosophy from speculative theology. The exchange reveals disagreements about causation, eternity, knowledge, and the authority of proof. Presenting al-Ghazali as simply anti-reason and Averroes as simply pro-reason misses their shared concern with disciplined argument."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "The Incoherence"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reason, religion, and interpretive community",
+        "paragraphs": [
+          "Ibn Rushd’s account assigns different modes of assent to different capacities and audiences. His framework has prompted debate about who may interpret scripture and how philosophical knowledge relates to public religious teaching. It belongs to a medieval Islamic legal and intellectual setting; it should not be recast as a modern separation of church and state or as an unrestricted defense of private opinion."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Interpretation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Ibn Rushd",
+        "paragraphs": [
+          "Read the Decisive Treatise alongside a current scholarly discussion, then sample the Incoherence of the Incoherence in parallel with al-Ghazali. His Aristotelian commentaries show another side of the project. Keep the Arabic intellectual context central, and treat the Latin “Commentator” reception as influential but not exhaustive."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary literature"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Decisive Treatise; Incoherence of the Incoherence"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A judge and philosopher in al-Andalus",
+        "paragraphs": [
+          "Ibn Rushd, known in Latin Europe as Averroes, was born in Cordova in 1126 into a family of legal scholars. He served as a judge and physician and wrote across philosophy, medicine, and Islamic law. Many details of his life remain uncertain, and surviving biographical sources offer only a partial record. He was commissioned to comment on Aristotle’s works, but his intellectual activity was broader than commentary. His work should be read within the Muslim Andalusian context and not only through the later European image of “the Commentator.”"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Aristotle as a guide, not an authority beyond question",
+        "paragraphs": [
+          "Ibn Rushd regarded Aristotle as the most important philosophical guide and produced short, middle, and long commentaries that differ in aim and detail. The commentaries seek to clarify Aristotle’s arguments and develop philosophical science, but Ibn Rushd does not merely repeat them. His positions evolve, especially on the intellect and human knowledge. Comparing different stages of his commentaries can reveal philosophical development rather than inconsistency alone. Aristotle’s authority for Ibn Rushd is a starting point for inquiry, not a reason to ignore the argumentative work he undertakes."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Commentaries on Aristotle"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Demonstration and religious law",
+        "paragraphs": [
+          "In The Decisive Treatise, Ibn Rushd argues that the study of philosophy is permitted—and for those capable of demonstration, required—by Islamic law. He maintains that truth cannot conflict with truth, so sound demonstration and correctly understood revelation ultimately agree. This is not a claim that every reader should interpret scripture in the same way. Ibn Rushd distinguishes demonstrative, dialectical, and rhetorical forms of reasoning and considers the capacities of different audiences. The treatise places philosophy within religious inquiry instead of framing the two as rival authorities."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6.2 Law"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Interpretation and the limits of public disputation",
+        "paragraphs": [
+          "Ibn Rushd’s account of interpretation recognizes that scriptural language can require explanation when its apparent sense conflicts with demonstration. He argues that qualified interpreters may pursue such readings, while warning against exposing difficult demonstrations to audiences unprepared to assess them. This position has often been reduced to a doctrine of “double truth,” but that label does not capture his claim that truth is ultimately coherent. The more difficult question is who counts as qualified and how knowledge should circulate. His theory connects epistemology with education, law, and the social responsibilities of scholars."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Religion and philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The intellect and individual thought",
+        "paragraphs": [
+          "Ibn Rushd’s writings on Aristotle’s De Anima develop a distinctive account of intellect, including the controversial idea that the material intellect is separate and shared rather than individually embodied in the ordinary way. He also tries to explain how thinking can still count as each person’s act, connecting intellect with imagination and the images supplied by individual human beings. The theory changed through his career and drew sharp criticism from later Christian and Muslim thinkers. Readers should not summarize it as “one shared mind” without explaining the problem it was meant to solve.",
+          "Ibn Rushd’s writings on intellect are difficult partly because his commentaries change over time and engage different stages of Aristotle’s text. The disputed question is how a shared or separate intellect relates to individual human thought. It is misleading to collapse this debate into a single doctrine attributed to every work. Comparing the short, middle, and long commentaries makes the problem visible and keeps later Latin debates from standing in for Ibn Rushd’s own setting. The surviving arguments invite careful reconstruction rather than a confident one-sentence answer."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Psychology and intellect"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Psychology and intellect"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Philosophy, medicine, and law together",
+        "paragraphs": [
+          "Ibn Rushd’s work shows that he used different methods in different fields. Demonstrative commentary on Aristotle, legal reasoning, medical writing, and theological debate have distinct audiences and standards. A full account of his thought must attend to this range rather than extracting a single doctrine from the commentaries. His medical encyclopedia, the Colliget, became influential in Latin translation, while his legal work remained important in Maliki jurisprudence. The combination makes him a scholar of institutions and practice as well as a metaphysician."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §3 Medicine and law"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The response to al-Ghazali",
+        "paragraphs": [
+          "The Incoherence of the Incoherence answers al-Ghazali’s critique of the philosophers point by point. Ibn Rushd argues that al-Ghazali sometimes misrepresents the philosophers' positions and relies on arguments that do not establish the conclusions he wants. The controversy does not fit a simple conflict between religion and reason: both thinkers work within Islamic intellectual traditions and use theological and philosophical argument. Their disagreement concerns how demonstration should operate, how divine agency is understood, and what revelation requires. Reading the exchange in context makes the philosophical stakes clearer."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 The Incoherence of the Incoherence"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reception and the limits of the Latin image",
+        "paragraphs": [
+          "In medieval Latin Europe, Ibn Rushd’s commentaries shaped debates about Aristotle and intellect, earning him the title “the Commentator.” That reception sometimes detached his arguments from their Islamic legal and theological setting. Modern scholarship has increasingly emphasized his own philosophical contributions rather than viewing him only as a conduit for Greek thought. The historical reception remains important, but the profile distinguishes it from Ibn Rushd’s own projects. This helps avoid making his significance depend solely on the later uses made of his work elsewhere.",
+          "Medieval Latin readers translated and debated Ibn Rushd’s commentaries, and “Averroism” became a label for positions that were not always his own. That reception is important, but it should not obscure the Andalusian jurist and Muslim thinker who wrote about law, medicine, religion, and Aristotle. His account of interpretation addresses audiences and intellectual capacities; it is not simply a proposal to hide truth from the public. Keep original treatises and later European controversies distinct, then ask how translation and institutional context shaped the ideas that traveled."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Reception"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Reception"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading route",
+        "paragraphs": [
+          "Begin with The Decisive Treatise for the relation between philosophy and law, then compare selected passages from his commentaries on Aristotle’s Physics or De Anima. Read The Incoherence of the Incoherence alongside a guide to al-Ghazali’s arguments rather than treating the title as self-explanatory. Ibn Rushd’s technical vocabulary and changing positions are difficult to approach through isolated quotations. A scholarly introduction that explains the short, middle, and long commentary traditions will help readers trace how his interpretation of Aristotle develops over time."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Commentaries on Aristotle; §6 Religion and philosophy"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Ibn Rushd (Averroes)",
+        "href": "https://plato.stanford.edu/entries/ibn-rushd/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Stanford Encyclopedia of Philosophy: Averroes, primary literature guide",
+        "href": "https://plato.stanford.edu/entries/ibn-rushd/#PriLit",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

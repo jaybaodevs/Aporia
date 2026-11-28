@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "zhuangzi",
+  "payload": {
+    "title": "Zhuangzi",
+    "lifespan": "Traditionally late 4th century BCE; dates uncertain",
+    "editorialDepth": "standard",
+    "summary": "The Zhuangzi is a layered collection of parables, dialogues, and reflections associated with Zhuang Zhou. Its literary play probes distinctions between perspectives, names, and standards of judgment. Rather than offering a single systematic doctrine, the text uses shifts in voice and scale to unsettle confidence and explore responsive ways of living.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Zhuangzi.png/500px-Zhuangzi.png",
+      "alt": "Traditional portrait of the Chinese philosopher Zhuangzi.",
+      "creator": "Artist not identified on the Commons file page",
+      "sourceTitle": "Zhuangzi.png",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "Zhuang Zhou and a composite book",
+        "paragraphs": [
+          "Early sources place Zhuang Zhou in the late fourth century BCE, but details of his life are sparse. The received Zhuangzi contains inner, outer, and miscellaneous chapters with different textual histories; it should not be treated as a uniform work written all at once by one author. The traditional attribution matters, but modern readers must distinguish it from evidence about every passage."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Parable, humor, and philosophical form",
+        "paragraphs": [
+          "Stories of cooks, swimmers, dreamers, and disputants carry much of the text’s argument. Their humor and strange transformations make readers experience how a settled viewpoint can shift. The tales are not decorative examples attached to a thesis; their form is part of the inquiry. Interpretation remains open, but the text’s literary choices constrain readings and reward attention to context."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Literary form"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Perspectives and the use of distinctions",
+        "paragraphs": [
+          "The text questions rigid distinctions such as right and wrong, useful and useless, or self and other. This is not simply the claim that all opinions are equally good. Zhuangzi’s arguments ask how standards arise from particular perspectives and what happens when those standards are mistaken for a view from nowhere. The challenge is to remain responsive without replacing one dogmatism with another."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Perspectivism"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Language and knowing",
+        "paragraphs": [
+          "Zhuangzi’s dialogues examine how names and arguments guide action while failing to capture every feature of a changing world. Skeptical passages test whether disputants can establish an absolute standpoint from within language. The text still communicates through language, making its strategy more subtle than a rejection of speech: parable can loosen attachment to fixed formulations and invite renewed attention."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Language and skepticism"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Transformation and living with change",
+        "paragraphs": [
+          "Images of transformation, dreaming, and shifting identity complicate the idea of a stable self standing outside nature. The famous butterfly dream does not deliver a simple proof that reality is unreal; it dramatizes uncertainty about how one distinguishes states and identities. Read in context, such episodes ask how a person might live when boundaries and judgments are less secure than they first appear."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Transformation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading path",
+        "paragraphs": [
+          "Start with the Inner Chapters, while remembering that their traditional grouping does not settle authorship of every passage. Compare parables and track how the narrator changes standards of value. The Stanford discussion helps situate the book’s textual layers and debates. Do not convert its wit into a single doctrine of relativism or romantic escape from society."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Inner Chapters 1–7"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A text with more than one voice",
+        "paragraphs": [
+          "The received Zhuangzi has thirty-three chapters, arranged as Inner, Outer, and Miscellaneous Chapters. The Inner Chapters are most closely associated with Zhuang Zhou, while the later portions preserve work from other hands and intellectual settings. The collection is therefore not best approached as a single author’s continuous treatise. Its stories can disagree in tone and argument, and that variety is part of the evidence readers use to ask how ideas developed across the text. When an interpretation attributes a view to “Zhuangzi,” it should say whether it means the historical figure, the Inner Chapters, or the received book."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Evolving text theory"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Knowing how rather than possessing a formula",
+        "paragraphs": [
+          "Stories of skilled action—including the cook who works with the natural joints of an ox—shift attention from abstract rules to trained responsiveness. The point is not that expertise requires no thought. The stories suggest that sustained practice can transform perception, allowing a person to notice features that a novice overlooks and to act without forcing a rigid scheme onto each situation. This emphasis on know-how complicates the idea that good judgment always consists in applying a universal rule. It also invites a question: how can skill remain flexible without becoming mere habit or unexamined confidence?",
+          "The cook’s skill is acquired through years of practice and attention to the structure of what he cuts. The story describes a changing relation between a body, a tool, and a task: rather than forcing a blade through resistance, the skilled practitioner follows openings and adjusts when conditions change. The episode has inspired later ideas about expertise, but it should first be read as a crafted story in the Zhuangzi’s discussion of life and skill. Its lesson concerns responsiveness, not a universal method that guarantees success."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 The skillful and the natural"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 The skillful and the natural"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Language and the making of distinctions",
+        "paragraphs": [
+          "Zhuangzi repeatedly examines shi-fei?\"this\" and \"not this\", or right and wrong?as distinctions people use to navigate the world. He does not simply claim that all statements are equally true. The text asks how a standpoint, a community’s habits, and the terms available to speakers shape what appears obvious. The famous debate about whether Zhuangzi knows that fish are happy makes the reader participate in a dispute about what counts as knowing another perspective. Its humor is philosophical: it exposes the limits of a confident claim without replacing it with a new dogma.",
+          "The text’s skepticism about fixed judgments does not eliminate meaningful differences between careful and careless speech. Zhuangzi questions whether a single standpoint can claim authority over every dispute, especially when rival speakers rely on different standards. The dialogue with Hui Shi makes this problem playful and recursive: the reader is asked to notice how an argument’s terms shape what can count as an answer. This is a critique of dogmatism, not an instruction to stop distinguishing truth from falsehood in every practical context."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Language and disputation"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Language and disputation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Transformation and the limits of fixed identity",
+        "paragraphs": [
+          "The butterfly dream asks whether Zhuang Zhou dreamed he was a butterfly or a butterfly dreamed it was Zhuang Zhou. The passage unsettles certainty about identity and the boundary between waking and dreaming, but it need not be read as a proof that ordinary distinctions disappear. Across the collection, transformation is also a feature of a changing world in which beings take different forms and perspectives. The text invites readers to loosen attachment to a single fixed description of the self. It leaves open how far this destabilization should extend into practical judgment and ethical responsibility.",
+          "The butterfly dream ends by asking whether there is a difference between Zhuang Zhou and the butterfly, rather than supplying a final theory of personal identity. The passage can unsettle the confidence with which a person treats the present perspective as absolute. Its resonance with transformation across the text should not erase the literary setting or turn it into a claim that all states of consciousness are interchangeable. The question remains philosophically productive precisely because it does not settle itself."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Transformation and perspective"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Transformation and perspective"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Freedom from a single measure",
+        "paragraphs": [
+          "The Zhuangzi’s stories often contrast conventional measures of usefulness with different ways of flourishing. A tree considered useless for timber may live long precisely because it escapes the woodcutter’s plans. These episodes question the assumption that every being should be judged by one external standard. They do not establish that all choices are equally wise: the stories remain concerned with skill, survival, and responsiveness. Their challenge is to ask who defines usefulness, for what purpose, and what forms of life disappear when one measure is treated as universal.",
+          "The text’s stories of unusual bodies and overlooked beings also challenge the assumption that a life should be evaluated by social usefulness. Some characters flourish by refusing the roles expected of them; others discover a way to survive by adapting their skills. These are not identical strategies, and the stories do not guarantee safety for anyone who rejects convention. Together they broaden the question of value: what forms of flourishing become visible when the standards of the powerful are no longer treated as universal?"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Freedom and the useless"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Freedom and the useless"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Dao, paths, and situated action",
+        "paragraphs": [
+          "Dao can mean a way or path, including the practices through which individuals and communities move. The Zhuangzi’s naturalism treats human beings as part of a larger world of interacting lives, rather than as detached observers imposing order from outside. Yet paths are not simply prewritten routes: language and choice help shape them. This makes the text’s skepticism practical. A person can act from a situated perspective while recognizing that other perspectives arise from different histories and habits. The aim is less to find a final view from nowhere than to remain open to how a path may change."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 The nature of things; §5 Language and disputation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading the stories without turning them into slogans",
+        "paragraphs": [
+          "Begin with the Inner Chapters, especially ?Free and Easy Wandering,? ?Discussion on Making All Things Equal,? and ?The Secret of Caring for Life.? Note who speaks, what the story makes vivid, and where humor or reversal changes its direction. Then compare one Outer Chapter, remembering that the received book contains multiple layers. Translation is especially consequential for dao, skill, and the paired terms shi-fei. Treat famous anecdotes as parts of a crafted argument rather than detachable advice; the collection often creates a question for readers instead of delivering a maxim to memorize."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Evolving text theory; §8 Reading the Zhuangzi"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Zhuangzi",
+        "href": "https://plato.stanford.edu/entries/zhuangzi/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Chinese Text Project: Zhuangzi",
+        "href": "https://ctext.org/zhuangzi",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

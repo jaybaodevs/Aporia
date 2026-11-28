@@ -1,5 +1,6 @@
 node_modules/
 dist/
+.local-preview/
 .build/
 .supabase-home/
 playwright-report/

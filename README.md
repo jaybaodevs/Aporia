@@ -33,6 +33,20 @@ Remove-Item Env:APORIA_HOSTED_SUPABASE_PUBLISHABLE_KEY
 
 The importer will ask for the invited owner's email and password; the password is masked and is not saved. Re-running skips records whose latest published payload already matches.
 
+### Content release workflow
+
+Whenever new catalog content is authored in the project files, include the hosted Supabase import in the same release. Run `npm run migrate:content:hosted`, review its target and record counts, sign in with the owner account, and enter the full confirmation phrase only after the preview is correct. Do not consider file-authored content released until the hosted import succeeds. Admin-created or edited content is already stored in Supabase when it is published.
+
+The hosted importer intentionally refuses to overwrite a published record whose payload differs from the authored catalog. Make edits to existing published records through the admin draft-and-publish workflow; use the importer for new records and records that are already identical. After hosted content is published, redeploy the Vercel site so its build includes the updated Supabase catalog, then verify the deployed page. The importer itself does not deploy the site.
+
+To show the expanded Nietzsche profile at its normal local philosopher URL without changing Supabase or starting Docker, run:
+
+~~~powershell
+npm run preview:local-profile
+~~~
+
+Open `http://127.0.0.1:4176/philosophers/friedrich-nietzsche/`. This replaces only the local build's Nietzsche profile using `resources/content/friedrich-nietzsche-profile.json`, writes to isolated ignored `.local-preview/` output, and marks the page `noindex`. It does not write an admin CMS draft or affect the normal production build. Stop the server with Ctrl+C. See [the content expansion audit](docs/audits/PHILOSOPHER-CONTENT-EXPANSION-AUDIT.md).
+
 To build the public pages from local Supabase and serve them, use:
 
 ~~~powershell

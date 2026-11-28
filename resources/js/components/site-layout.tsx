@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { EntryKind } from '../content/library';
 
 import GlobalSearch, { GlobalSearchTrigger } from './global-search';
+import SiteFooter from './site-footer';
 
 const navigation = [
   { href: '/', label: 'Home' },
@@ -67,7 +68,7 @@ export default function SiteLayout({ children, path, directory, entryKind }: Sit
         Skip to content
       </a>
 
-      <header className="site-header" ref={headerRef}>
+      <header className="site-header" id="site-top" ref={headerRef}>
         <div className="masthead">
           <a className="wordmark" href="/" aria-label="Aporia home">
             <span className="wordmark__symbol" aria-hidden="true">
@@ -108,33 +109,7 @@ export default function SiteLayout({ children, path, directory, entryKind }: Sit
 
       <main id="main-content">{children}</main>
 
-      <footer className="site-footer">
-        <div className="site-footer__inner page-frame">
-          <div className="site-footer__brand">
-            <a className="wordmark wordmark--footer" href="/">
-              APORIA
-            </a>
-            <p>The Pursuit of Understanding</p>
-          </div>
-          <p className="site-footer__credit">
-            Artwork: Caspar David Friedrich, <em>Wanderer above the Sea of Fog</em>, c. 1818.{' '}
-            <a
-              href="https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Wikimedia Commons
-            </a>
-            .
-          </p>
-          <a className="site-footer__approach" href="/about/">
-            Editorial approach
-          </a>
-          <a className="site-footer__top" href="#main-content">
-            Back to top
-          </a>
-        </div>
-      </footer>
+      <SiteFooter path={path} />
     </>
   );
 }

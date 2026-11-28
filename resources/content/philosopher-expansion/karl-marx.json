@@ -1,0 +1,263 @@
+{
+  "kind": "philosopher",
+  "slug": "karl-marx",
+  "payload": {
+    "title": "Karl Marx",
+    "lifespan": "1818–1883",
+    "editorialDepth": "standard",
+    "summary": "Karl Marx analyzes capitalism as a historically specific social order organized through production, property, class, and political power. His work combines philosophy, political economy, history, and activism, and changed substantially across his career. Concepts such as alienation, exploitation, and ideology require attention to the texts in which they appear rather than a single simplified “Marxism.”",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Karl_Marx%2C_May_1861.jpg/500px-Karl_Marx%2C_May_1861.jpg",
+      "alt": "Photograph of Karl Marx made in London in May 1861 by Richard Beard.",
+      "creator": "Richard Beard",
+      "sourceTitle": "Karl Marx, May 1861.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A collaborative and politically engaged life",
+        "paragraphs": [
+          "Marx was born in Trier in 1818 and spent much of his adult life in exile, including decades in London. He worked as a journalist, organizer, and researcher and collaborated closely with Friedrich Engels. The surviving corpus ranges from early manuscripts to extensive economic notebooks; later movements often systematized claims that Marx himself left unfinished or revised."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Historical materialism",
+        "paragraphs": [
+          "Marx’s historical analysis emphasizes how people produce the conditions of life and how social relations around production shape institutions and ideas. This is not the claim that economics mechanically explains every event. The relation between productive forces, class conflict, law, politics, and culture is a subject of continuing interpretation among scholars and traditions influenced by Marx."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Historical materialism"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Capitalism, labor, and exploitation",
+        "paragraphs": [
+          "In Capital, Marx analyzes commodities, wage labor, and the production of surplus value. Exploitation is not simply unfair pay by an individual employer; it describes a structural relation in which workers sell labor power and production generates value appropriated by capital. The argument depends on technical distinctions that should be followed in the text rather than equated with ordinary uses of the word."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Capital"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Alienation and human activity",
+        "paragraphs": [
+          "Early writings use alienation to examine how labor can confront workers as an external power and separate them from the products, activity, and social capacities of work. Scholars debate how this account relates to the mature critique of political economy. It is useful to read early and later texts together without assuming that one vocabulary appears unchanged throughout."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Alienation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ideology, class, and political change",
+        "paragraphs": [
+          "Marx and Engels connect dominant ideas with material and political relations, while their writing also treats ideas as forces in struggle. The Communist Manifesto is a political intervention and compressed historical argument, not a neutral overview of every Marxist theory. Marx’s analyses of class and revolution must be situated in nineteenth-century Europe and assessed against later histories made in his name."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Politics and ideology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Marx",
+        "paragraphs": [
+          "Use the Manifesto for a short political entry, then turn to Capital Volume I for the analysis of commodity and wage labor. Pair texts with current scholarship because terminology shifts across Marx’s career and between translations. Distinguish Marx’s own claims from later political doctrines and from governments that claimed his authority."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "chapters I–II"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A philosopher of social relations",
+        "paragraphs": [
+          "Marx studied philosophy in Berlin and completed a doctorate on ancient materialism before turning to journalism, political organizing, and critique of political economy. His work developed through collaboration and argument, especially with Friedrich Engels. The surviving corpus includes early manuscripts, journalism, political writings, and the unfinished Capital. These texts differ in genre and maturity. A careful account avoids presenting Marx as either only an activist or the author of a complete blueprint for a future society."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Alienation and human flourishing; §8 Marx’s legacy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Alienation and human flourishing",
+        "paragraphs": [
+          "In the early writings, Marx uses alienation to describe how workers can become separated from the products of their labor, the activity of work, other people, and their own capacities. The concept relies on a view of human flourishing tied to creative, social activity. Later Marx focuses more directly on economic structures and capitalist production. Scholars debate how the early account relates to the mature critique. The texts should be compared rather than treated as if Marx’s terminology remained unchanged throughout his career."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Alienation and human flourishing"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Historical materialism",
+        "paragraphs": [
+          "Marx’s theory of history examines how productive forces, social relations, and political institutions interact. Forms of society can enable production for a time and later constrain it, generating conflict and transformation. This is not a simple claim that economics mechanically determines every idea or event. Marx’s account includes agency, struggle, and political organization, and interpreters disagree about how strong the explanatory laws are. Reading the 1859 Preface alongside his historical works helps clarify what the model claims and what it leaves open."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Theory of history"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Capital, labor, and exploitation",
+        "paragraphs": [
+          "In Capital, Marx analyzes commodities, money, wage labor, and the production of surplus value. Exploitation does not mean only that an employer violates a fair wage in a market transaction; it concerns how surplus value arises within the capitalist production process even when labor-power is bought at its value. The argument is technical and relies on distinctions among labor, labor-power, value, and price. A summary should not confuse Marx’s analysis with a simple moral complaint about greedy individuals.",
+          "In Capital, Marx analyzes how commodities and wage labor appear within a system of exchange. Exploitation is not simply a charge that individual employers are greedy; it concerns the structure through which workers sell labor power and surplus value is appropriated. The analysis distinguishes what appears in market transactions from the social relations that make them possible. Marx’s account is extensive and contested, especially concerning value and the interpretation of his economic categories. Begin with the concrete analysis of production and exchange rather than reducing the work to political slogans."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Economics; §3.3 Exploitation"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Economics; §3.3 Exploitation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ideology and the appearance of social relations",
+        "paragraphs": [
+          "Marx’s critique of ideology examines how historically specific social relations can appear natural, universal, or inevitable. In commodity fetishism, relations among people take the form of relations among things and prices. This does not mean that every belief is false or that only economic interests matter. The concept asks how institutions and everyday practices shape what people can readily see and say about their society. Interpretations of ideology differ, particularly about whether Marx provides a theory of false consciousness or a broader critique of social appearance."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Ideology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The state, politics, and class",
+        "paragraphs": [
+          "Marx analyzes the modern state in relation to civil society, property, and class power. He does not treat the state as a mere puppet in every instance; political institutions can have relative autonomy and their own histories. His writings on the Paris Commune and political struggles show attention to organization and institutional form. The relation between economic structure and state power is a central debate in Marx scholarship. Avoid reducing his political theory to the slogan that all politics is directly controlled by a single class."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 State and politics"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Morality, justice, and capitalism",
+        "paragraphs": [
+          "Marx’s critique of capitalism is morally charged, but he is famously skeptical of applying timeless standards of justice without examining their historical conditions. Scholars dispute whether his analysis condemns capitalism as unjust or exposes contradictions in the very framework of bourgeois justice. His language of exploitation and human flourishing supports critical judgment, even when he resists a simple moral theory. The issue matters because it changes how readers understand Marx’s political aim: as a moral appeal, a scientific diagnosis, a revolutionary critique, or some combination.",
+          "Marx’s relation to moral language is debated. He often criticizes capitalism by analyzing its historical dynamics and social relations rather than presenting a timeless theory of justice, yet his writing gives readers resources to assess domination, alienation, and human possibilities. The tension should not be resolved by claiming either that Marx has no normative commitments or that he simply applies a conventional moral code. Compare his early writings with Capital and note how the mode of criticism changes. Distinguish Marx’s own texts from later regimes that claimed his authority."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Morality"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Morality"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Communism and the refusal of a blueprint",
+        "paragraphs": [
+          "Marx writes relatively little about the detailed institutions of a future communist society. He criticizes utopian projects that design ideal communities without explaining the historical relations that could make change possible. In the Critique of the Gotha Programme he discusses principles of distribution during different phases of communist society, but he does not offer a full constitution or administrative manual. This restraint is sometimes read as a strength and sometimes as a gap. It cautions against attributing every twentieth-century regime that claimed Marx as its source directly to his own political design."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Utopianism; §6.2 The fate of the state in communist society"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A route through Marx",
+        "paragraphs": [
+          "Begin with the Communist Manifesto for a concise political intervention, then read selected chapters of Capital on commodities and labor-power. The 1844 manuscripts offer an early account of alienation; the 1859 Preface summarizes one formulation of historical materialism; The Eighteenth Brumaire shows historical analysis in practice. Read the works in sequence and distinguish Marx’s texts from later Marxist traditions. A scholarly guide is useful because terminology changes across genres and decades, and there is no settled consensus on how all parts of the system fit together."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Alienation and human flourishing; §2 Theory of history; §3 Economics"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Karl Marx",
+        "href": "https://plato.stanford.edu/entries/marx/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Karl Marx and Friedrich Engels, Manifesto of the Communist Party",
+        "href": "https://www.gutenberg.org/ebooks/61",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

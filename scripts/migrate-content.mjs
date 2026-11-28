@@ -1,33 +1,13 @@
 import { randomBytes, randomUUID } from 'node:crypto';
-import { execFileSync, spawnSync } from 'node:child_process';
-import { resolve } from 'node:path';
-import { migrationAction, normalizeMigrationRecords } from './migrate-content-core.mjs';
+import { spawnSync } from 'node:child_process';
+import { migrationAction, normalizeExpandedProfileRecords, normalizeMigrationRecords } from './migrate-content-core.mjs';
+import { loadLocalSupabaseEnv } from './local-supabase-env.mjs';
+import { readExpandedPhilosopherRecords } from './profile-expansion-source.mjs';
 import { readStaticContent } from './static-content-export.mjs';
 
 function localSettings() {
-  const cli = resolve(process.platform === 'win32' ? 'node_modules/.bin/supabase.cmd' : 'node_modules/.bin/supabase');
-  let output;
-  try {
-    output = execFileSync(cli, ['status', '--output', 'env'], {
-      encoding: 'utf8',
-      shell: process.platform === 'win32',
-      env: { ...process.env, SUPABASE_HOME: resolve('.supabase-home') },
-    });
-  } catch {
-    throw new Error('Start the unlinked local Supabase stack before importing content.');
-  }
-  const values = new Map();
-  for (const line of output.split(/\r?\n/)) {
-    const match = line.match(/^([A-Z_]+)=(.*)$/);
-    if (match) values.set(match[1], match[2].replace(/^"|"$/g, ''));
-  }
-  const url = values.get('API_URL');
-  const publishableKey = values.get('PUBLISHABLE_KEY') ?? values.get('ANON_KEY');
-  const serviceKey = values.get('SERVICE_ROLE_KEY');
-  if (!url?.startsWith('http://127.0.0.1:') || !publishableKey || !serviceKey) {
-    throw new Error('Content import only supports an unlinked loopback Supabase stack.');
-  }
-  return { url, publishableKey, serviceKey };
+  const { url, publishableKey, serviceRoleKey } = loadLocalSupabaseEnv({ includeServiceRoleKey: true });
+  return { url, publishableKey, serviceKey: serviceRoleKey };
 }
 
 function ensureCompiledContent() {
@@ -135,8 +115,14 @@ let localServiceKey = '';
 const settings = localSettings();
 localServiceKey = settings.serviceKey;
 ensureCompiledContent();
-const staticContent = await readStaticContent();
-const records = normalizeMigrationRecords(staticContent.entries, staticContent.featuredQuotes);
+const profilesOnly = process.argv.includes('--profiles-only');
+let records;
+if (profilesOnly) {
+  records = normalizeExpandedProfileRecords(await readExpandedPhilosopherRecords());
+} else {
+  const staticContent = await readStaticContent({ includeExpandedProfiles: true });
+  records = normalizeMigrationRecords(staticContent.entries, staticContent.featuredQuotes);
+}
 const counts = Object.fromEntries(['philosopher', 'idea', 'work', 'featured_quote'].map((kind) => [
   kind,
   records.filter((record) => record.kind === kind).length,

@@ -1,0 +1,529 @@
+{
+  "kind": "philosopher",
+  "slug": "aristotle",
+  "payload": {
+    "title": "Aristotle",
+    "lifespan": "384–322 BCE",
+    "editorialDepth": "comprehensive",
+    "summary": "Aristotle treated philosophy as an organized inquiry into living things, change, reasoning, political community, art, and the good life. His surviving works are often compressed and difficult, but they share a practical ambition: to explain things by studying their causes, forms, purposes, and activities. His ethics asks how a human life can flourish through virtue and judgment, while his investigations of nature and argument helped shape centuries of scholarship. The texts survive through a complex history of teaching materials, editing, and transmission.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg/500px-%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg",
+      "alt": "Marble bust of Aristotle from the Wellcome collection.",
+      "creator": "Artist not identified on the Commons file page",
+      "sourceTitle": "'Portrait' of Aristotle, bust of a marble sculpture Wellcome L0013816.jpg",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "sections": [
+      {
+        "heading": "A life between Macedonia and Athens",
+        "paragraphs": [
+          "Aristotle was born in 384 BCE at Stagira, a Greek-speaking city in northern Greece. Around 367 he joined Plato's Academy in Athens, where he remained for roughly two decades. After Plato's death he traveled in the eastern Aegean and later became associated with the Macedonian court. Ancient sources say he taught the young Alexander, though the surviving evidence does not justify turning that brief connection into a simple explanation of Alexander's later policies. Aristotle returned to Athens and established a school traditionally called the Lyceum.",
+          "The outline is better supported than many details in ancient biographies. Stories about Aristotle's family, travels, court life, and departure from Athens come through later accounts and should not all be treated with equal confidence. What is clearer is the range of inquiry associated with his school: students collected constitutions, studied animals and plants, investigated argument, and developed work across ethics, politics, metaphysics, and natural philosophy. Aristotle's philosophy emerged within a community of research, not from an isolated author working in one field."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§1"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§1; §2"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A school organized around inquiry",
+        "paragraphs": [
+          "The works that survive under Aristotle's name do not read like a single polished system. Many are treatises, notes, or materials associated with teaching and research. Their style can be compressed, with arguments revisited from different starting points. The corpus was organized and transmitted after Aristotle's lifetime, and its present order is not a straightforward record of the sequence in which he wrote. Readers therefore need to distinguish the arguments in a particular text from claims about a unified doctrine across the entire collection.",
+          "Aristotle nevertheless gives inquiry a recognizable architecture. He often begins by collecting reputable opinions and puzzles, then tests them against distinctions and explanations. The goal is not to accept tradition uncritically: inherited views can disclose where a problem lies, but they must be examined. Different subjects also demand different levels of precision. Ethical and political questions do not allow the same exactness as mathematics, while biological inquiry depends on observing living forms and their characteristic activities."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§1"
+            }
+          ],
+          [
+            {
+              "sourceId": "aristotle-ethics",
+              "locator": "Book I, chapter 3, 1094b11–27"
+            },
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§2"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Nature, change, and explanation",
+        "paragraphs": [
+          "Aristotle asks what makes change intelligible. A natural thing has an internal source of movement and rest: an acorn develops in ways a manufactured object does not, even though both can be described in terms of materials and shape. In Physics, explanation is not complete when it identifies only what something is made from or what event preceded it. Aristotle distinguishes material, formal, efficient, and final causes—the material involved, the structure or account, the source of change, and the end toward which a process is organized.",
+          "These causes are not four competing forces that must each push an object. They are different answers to explanatory questions, and which answer matters depends on the subject. In biology, for example, an account of a part may include what it is made of, its organization, how it develops, and the activity it serves in the animal. Aristotle's use of ends in nature has been debated, especially when compared with modern mechanistic science. It is important to explain his teleological approach historically rather than equate it with a modern claim that nature plans consciously."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-causality",
+              "locator": "§1; §2"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-causality",
+              "locator": "§2–3"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Substance, form, and the changing world",
+        "paragraphs": [
+          "Aristotle's account of substance starts from the individual things encountered in experience: this person, this animal, this tree. He asks how a thing can persist through change and what makes it the kind of thing it is. In many natural beings, matter and form are related rather than treated as two separately existing objects. Matter is what can take on organization; form is the structure and activity by which a living thing is the living thing it is. This approach is often called hylomorphism, from Greek terms for matter and form.",
+          "Aristotle's position develops in response to earlier accounts, including Plato's Forms, but it should not be reduced to the slogan that he simply rejected Plato. He questions whether universal Forms explain the particular substances around us, and he investigates form as present in the things whose nature is being explained. The relation between an individual substance and its form is a central interpretive problem: Aristotle's works do not offer one short formula that settles every case. His categories and metaphysics instead provide several connected tools for asking what exists and in what ways it can be said to exist."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§8; §10"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§8–10"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Flourishing and the shape of a good life",
+        "paragraphs": [
+          "The Nicomachean Ethics opens by observing that actions, crafts, and inquiries aim at goods. Aristotle asks whether there is a highest end that gives a human life direction; he calls it eudaimonia, often translated as happiness or flourishing. It is not a mood or a reward that can be possessed once and for all. Aristotle describes it as activity in accordance with virtue over a complete life, while recognizing that external goods and circumstances affect how people can act.",
+          "The function argument links the human good with the kind of activity characteristic of human beings: living and perceiving are not uniquely human, while rational activity is. This argument has been read in different ways and does not mean that every human purpose can be reduced to one isolated capacity. Aristotle's account asks how reason, character, relationships, and practical circumstances combine across a life. It also raises a difficult question: if flourishing depends partly on fortune and social conditions, how much can ethical achievement remain within a person's control?"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "aristotle-ethics",
+              "locator": "Book I, chapters 1–7, 1094a–1098a"
+            },
+            {
+              "sourceId": "sep-aristotle-ethics",
+              "locator": "§2"
+            }
+          ],
+          [
+            {
+              "sourceId": "aristotle-ethics",
+              "locator": "Book I, chapter 7, 1097b22–1098a20"
+            },
+            {
+              "sourceId": "sep-aristotle-ethics",
+              "locator": "§2"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Virtue, habit, and practical wisdom",
+        "paragraphs": [
+          "Aristotle distinguishes intellectual virtues, developed largely through teaching, from virtues of character, which are formed through habituation. People become just by doing just actions and temperate by practicing temperate actions, though an action counts as virtuous in the full sense only when it is chosen knowingly and from a stable disposition. Ethical education is therefore not only the transfer of rules. It involves training desire and emotion so that a person can take pleasure in what is genuinely worth choosing.",
+          "The doctrine of the mean describes virtue as a fitting response between excess and deficiency, relative to the person and situation. It is not a mechanical midpoint or instruction to compromise. Courage, for example, concerns fear and confidence, but a courageous action depends on what the danger is, why one faces it, and how one judges the circumstances. Practical wisdom, or phronesis, enables sound deliberation about action and human goods. It is closely connected to good character: good judgment is not simply technical cleverness detached from worthy ends."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "aristotle-ethics",
+              "locator": "Book II, chapters 1–4, 1103a–1105b"
+            },
+            {
+              "sourceId": "sep-aristotle-ethics",
+              "locator": "§2"
+            }
+          ],
+          [
+            {
+              "sourceId": "aristotle-ethics",
+              "locator": "Book II, chapters 6–9; Book VI, chapters 5 and 13"
+            },
+            {
+              "sourceId": "sep-aristotle-ethics",
+              "locator": "§2; §4"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Friendship, politics, and human community",
+        "paragraphs": [
+          "Aristotle gives friendship a major place in the good life. He distinguishes relationships grounded in utility, pleasure, and mutual appreciation of character. These kinds can overlap, but they do not offer the same stability. A friendship of virtue involves wishing good for another for that person's sake and requires time, familiarity, and reciprocity. The discussion treats friendship as ethically important and politically relevant: communities rely on forms of mutual recognition, not only on written law.",
+          "In the Politics Aristotle calls the human being a political animal and considers the household and city as settings in which capacities for speech, judgment, and shared conceptions of justice develop. This account is tied to the ancient polis and contains hierarchies that modern readers must scrutinize, including exclusionary assumptions about citizenship, gender, and slavery. Explaining Aristotle's historical argument does not endorse those assumptions. His work remains useful both for its account of political association and for the questions it raises about who has been permitted to count as a participant in public life."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "aristotle-ethics",
+              "locator": "Books VIII–IX"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§12"
+            },
+            {
+              "sourceId": "aristotle-politics",
+              "locator": "Book I, chapters 1–2, 1252a–1253a"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Knowledge, argument, and the arts",
+        "paragraphs": [
+          "Aristotle's logical works analyze how arguments are built and when conclusions follow from premises. The Prior Analytics develops a theory of syllogistic deduction, while the Posterior Analytics asks what scientific knowledge is and how explanatory demonstrations proceed. His investigations are not limited to formal reasoning: the Topics examines dialectical argument from reputable opinions, and the Rhetoric analyzes persuasion in civic settings. Taken together, these works show a philosopher concerned with both the standards of knowledge and the practices through which people reason together.",
+          "The Poetics studies tragedy and epic through their structures and effects. Aristotle treats plot as central to tragedy and analyzes how recognizable actions, reversals, and discoveries shape an audience's experience. His brief account of catharsis has generated long-running disagreement; it should not be presented as a single settled theory of emotional purification. The text is fragmentary in the larger history of the work, and its examples reflect a particular Greek dramatic culture. Even so, its close attention to form made it a lasting resource for literary criticism and aesthetics."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§4"
+            }
+          ],
+          [
+            {
+              "sourceId": "aristotle-poetics",
+              "locator": "chapters 6–14"
+            },
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§13"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Criticism, reception, and continuing debates",
+        "paragraphs": [
+          "Aristotle's influence has not meant constant agreement. His explanations of nature, motion, cosmology, biology, and the structure of the heavens were challenged as empirical inquiry and mathematical physics changed. Modern scientific methods reject many specific conclusions, while historians continue to study how his questions and explanatory distinctions shaped earlier sciences. The distinction matters: one can assess an ancient theory historically without claiming that it remains scientifically correct today.",
+          "Interpretations of Aristotle's ethics also remain contested. Scholars debate whether flourishing centers on contemplation, how much external fortune it requires, and how practical wisdom relates to moral virtue. His political writings invite debate over the relation between ethical life and institutions, as well as critical examination of their exclusions. Aristotle's value for readers lies neither in treating him as a timeless authority nor in dismissing him as a relic, but in tracing the arguments carefully and testing where they illuminate or fail to explain human life."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§14"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-aristotle-ethics",
+              "locator": "§5–6"
+            },
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§12"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Choice, responsibility, and weakness of will",
+        "paragraphs": [
+          "Aristotle's account of action asks when praise and blame are appropriate. An action is voluntary when its source lies in the agent and the agent knows the relevant particulars; force and certain forms of ignorance can complicate responsibility. Deliberation concerns things that can be otherwise and that are within our power to do. These distinctions connect ethics with practical life: they help explain why character is formed through repeated choices and why an action cannot be evaluated only by its outward result.",
+          "Book VII examines akrasia, often translated as weakness of will, in which someone acts against what they in some sense know to be better. Aristotle resists the simple picture that knowledge always controls behavior. Desire, emotion, and the way a person attends to a general rule or particular situation affect action. His analysis leaves questions about self-control and responsibility open rather than reducing them to ignorance or deliberate wrongdoing."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "aristotle-ethics",
+              "locator": "Book III, chapters 1–5"
+            },
+            {
+              "sourceId": "sep-aristotle-ethics",
+              "locator": "§1; §3"
+            }
+          ],
+          [
+            {
+              "sourceId": "aristotle-ethics",
+              "locator": "Book VII, chapters 1–10"
+            },
+            {
+              "sourceId": "sep-aristotle-ethics",
+              "locator": "§7"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Soul, perception, and living activity",
+        "paragraphs": [
+          "In De Anima, Aristotle investigates the soul as the principle by which a living body is alive. The account is connected to his analysis of form and matter: the soul is not simply a separate occupant inside the body, but the organization and capacities of a living thing. Different living beings have different powers, including nutrition and growth, perception, desire, movement, and thought. The text explores how these capacities relate, and its arguments about intellect have prompted disagreement over whether any form of thinking can exist independently of the body.",
+          "Aristotle's work on animals combines observation with explanatory claims about bodily parts and activities. His biological conclusions are historically situated and many are no longer accepted, but his method treats detailed description as important evidence for understanding living forms. This material also cautions against reading Aristotle only through later metaphysics: his philosophical program includes empirical investigation of varied organisms, their development, and their characteristic activities."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§8; §11"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§11"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Citizenship, constitutions, and political membership",
+        "paragraphs": [
+          "Aristotle's Politics studies how constitutions organize a city and how different arrangements serve or distort a common good. He compares forms of rule and considers how institutions, laws, education, and economic conditions shape civic life. Political association is not merely a device for preventing harm: Aristotle links it with the possibility of living well. This makes his political inquiry continuous with the Ethics, where human flourishing depends on relationships and shared practices rather than isolated choice alone.",
+          "The account is also limited by the exclusions of the ancient polis. Aristotle defends hierarchies involving women and enslaved people and restricts full citizenship in ways that cannot be accepted as neutral observations. Readers should identify those claims directly, set them in their historical context, and assess their consequences for the political theory. His discussions remain important partly because they make visible how a theory of civic participation can present some people as natural rulers and others as instruments, a premise later traditions have challenged."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "aristotle-politics",
+              "locator": "Books I–III"
+            },
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§12"
+            }
+          ],
+          [
+            {
+              "sourceId": "aristotle-politics",
+              "locator": "Book I, chapters 3–13; Book III"
+            },
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§12"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Starting from observations and reputable views",
+        "paragraphs": [
+          "Aristotle's procedure often begins with phainomena: what appears to be the case, including both observations and widely held opinions. He sets out puzzles that arise when these views conflict, then seeks an account that preserves what is persuasive while explaining away error. This method is sometimes called dialectical or endoxic inquiry. It does not mean that popular belief counts as proof; inherited opinions are material for investigation, and their tensions can help identify the questions a theory must answer.",
+          "The method varies with the subject. In ethics, Aristotle warns that general accounts are only true for the most part because action depends on circumstances. In biology, observation of living things guides causal explanation. In logic, demonstration asks what follows from premises and what counts as knowledge of a cause. These differences show why Aristotle cannot be reduced to a single deductive system: his work combines conceptual analysis, argument, collection of evidence, and judgments about what a particular field can establish."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§3"
+            }
+          ],
+          [
+            {
+              "sourceId": "aristotle-ethics",
+              "locator": "Book I, chapter 3, 1094b11–27"
+            },
+            {
+              "sourceId": "sep-aristotle",
+              "locator": "§3–4"
+            }
+          ]
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "384 BCE",
+        "datePrecision": "exact",
+        "description": "Aristotle is born at Stagira, according to the standard chronology.",
+        "citations": [
+          {
+            "sourceId": "sep-aristotle",
+            "locator": "§1"
+          }
+        ]
+      },
+      {
+        "date": "367 BCE",
+        "datePrecision": "approximate",
+        "description": "Aristotle joins Plato's Academy in Athens, where he studies and works for many years.",
+        "citations": [
+          {
+            "sourceId": "sep-aristotle",
+            "locator": "§1"
+          }
+        ]
+      },
+      {
+        "date": "343/342 BCE",
+        "datePrecision": "approximate",
+        "description": "Aristotle becomes associated with the Macedonian court; later sources connect him with the education of Alexander.",
+        "citations": [
+          {
+            "sourceId": "sep-aristotle",
+            "locator": "§1"
+          }
+        ]
+      },
+      {
+        "date": "335 BCE",
+        "datePrecision": "approximate",
+        "description": "Aristotle returns to Athens and establishes the school associated with the Lyceum.",
+        "citations": [
+          {
+            "sourceId": "sep-aristotle",
+            "locator": "§1"
+          }
+        ]
+      },
+      {
+        "date": "322 BCE",
+        "datePrecision": "exact",
+        "description": "Aristotle dies at Chalcis; ancient accounts place his death after he leaves Athens.",
+        "citations": [
+          {
+            "sourceId": "sep-aristotle",
+            "locator": "§1"
+          }
+        ]
+      }
+    ],
+    "readingGuide": [
+      {
+        "audience": "new-to-philosophy",
+        "title": "Nicomachean Ethics",
+        "reason": "Begin with Books I–II for the questions of flourishing, virtue, habituation, and how ethical inquiry differs from exact sciences.",
+        "workSlug": "nicomachean-ethics"
+      },
+      {
+        "audience": "new-to-philosopher",
+        "title": "Nicomachean Ethics",
+        "reason": "Read Book VI's account of practical wisdom alongside the earlier discussion of character to see how judgment and virtue depend on one another.",
+        "workSlug": "nicomachean-ethics"
+      },
+      {
+        "audience": "deeper-study",
+        "title": "Physics, Book II",
+        "reason": "This is a focused entry into Aristotle's account of nature and the different senses in which causes explain change.",
+        "proposed": true
+      },
+      {
+        "audience": "deeper-study",
+        "title": "Poetics",
+        "reason": "Compare Aristotle's analysis of plot and tragedy with the separate questions his text leaves open about catharsis and artistic response.",
+        "proposed": true
+      }
+    ],
+    "relationships": [
+      {
+        "targetKind": "work",
+        "targetSlug": "aristotle-nicomachean-ethics-i-10",
+        "targetTitle": "Nicomachean Ethics, Book I, chapters 1–10",
+        "type": "authored",
+        "note": "This selection introduces the highest human good, flourishing, and the function argument.",
+        "citations": [
+          {
+            "sourceId": "aristotle-ethics",
+            "locator": "Book I, chapters 1–10"
+          }
+        ]
+      },
+      {
+        "targetKind": "work",
+        "targetSlug": "poetics",
+        "targetTitle": "Poetics",
+        "type": "authored",
+        "note": "The treatise analyzes poetic representation, especially the structure of tragedy.",
+        "citations": [
+          {
+            "sourceId": "aristotle-poetics",
+            "locator": "chapters 1–14"
+          }
+        ]
+      },
+      {
+        "targetKind": "idea",
+        "targetSlug": "eudaimonia",
+        "targetTitle": "Eudaimonia",
+        "type": "developed",
+        "note": "Aristotle's ethics treats flourishing as activity in accordance with virtue over a complete life.",
+        "citations": [
+          {
+            "sourceId": "aristotle-ethics",
+            "locator": "Book I, chapters 7–10"
+          },
+          {
+            "sourceId": "sep-aristotle-ethics",
+            "locator": "§1–2"
+          }
+        ]
+      },
+      {
+        "targetKind": "idea",
+        "targetSlug": "virtue-ethics",
+        "targetTitle": "Virtue Ethics",
+        "type": "developed",
+        "note": "His account of character, habituation, practical wisdom, and the virtues is a major source for virtue ethics.",
+        "citations": [
+          {
+            "sourceId": "aristotle-ethics",
+            "locator": "Books II and VI"
+          },
+          {
+            "sourceId": "sep-aristotle-ethics",
+            "locator": "§2; §4"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "sep-aristotle",
+        "label": "Stanford Encyclopedia of Philosophy: Aristotle",
+        "href": "https://plato.stanford.edu/entries/aristotle/",
+        "bibliography": "Christopher Shields, 'Aristotle,' The Stanford Encyclopedia of Philosophy."
+      },
+      {
+        "id": "sep-aristotle-ethics",
+        "label": "Stanford Encyclopedia of Philosophy: Aristotle's Ethics",
+        "href": "https://plato.stanford.edu/entries/aristotle-ethics/",
+        "bibliography": "Richard Kraut, 'Aristotle's Ethics,' The Stanford Encyclopedia of Philosophy."
+      },
+      {
+        "id": "sep-causality",
+        "label": "Stanford Encyclopedia of Philosophy: Aristotle on Causality",
+        "href": "https://plato.stanford.edu/entries/aristotle-causality/",
+        "bibliography": "Andrea Falcon, 'Aristotle on Causality,' The Stanford Encyclopedia of Philosophy, Spring 2023 Edition."
+      },
+      {
+        "id": "aristotle-ethics",
+        "label": "Aristotle: Nicomachean Ethics",
+        "href": "https://classics.mit.edu/Aristotle/nicomachaen.html",
+        "bibliography": "Aristotle, Nicomachean Ethics, translated by W. D. Ross, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "aristotle-poetics",
+        "label": "Aristotle: Poetics",
+        "href": "https://classics.mit.edu/Aristotle/poetics.html",
+        "bibliography": "Aristotle, Poetics, translated by S. H. Butcher, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "aristotle-politics",
+        "label": "Aristotle: Politics",
+        "href": "https://classics.mit.edu/Aristotle/politics.html",
+        "bibliography": "Aristotle, Politics, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "jean-jacques-rousseau",
+  "payload": {
+    "title": "Jean-Jacques Rousseau",
+    "lifespan": "1712–1778",
+    "editorialDepth": "standard",
+    "summary": "Jean-Jacques Rousseau examines how social dependence, inequality, education, and political institutions shape freedom. His writings span political theory, education, autobiography, and criticism of the arts and sciences. The Social Contract’s general will is a demanding and contested idea, not a simple license for majority rule or state coercion.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/%27Portrait_of_Jean-Jacques_Rousseau%27_by_Fran%C3%A7ois_Gu%C3%A9rin.jpg/500px-%27Portrait_of_Jean-Jacques_Rousseau%27_by_Fran%C3%A7ois_Gu%C3%A9rin.jpg",
+      "alt": "Painted portrait of Jean-Jacques Rousseau by François Guérin.",
+      "creator": "François Guérin",
+      "sourceTitle": "'Portrait of Jean-Jacques Rousseau' by François Guérin.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A Genevan writer in European debate",
+        "paragraphs": [
+          "Rousseau was born in Geneva in 1712 and became a prominent writer in the French Enlightenment, while criticizing aspects of its confidence in progress. His works range from essays and novels to political theory and autobiography. His life narratives are philosophically shaped and sometimes conflict with other evidence, so they should not be treated as unfiltered confession."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Inequality and social dependence",
+        "paragraphs": [
+          "In the Discourse on Inequality, Rousseau distinguishes natural differences from inequalities sustained by social arrangements. His account of early human life is a conjectural history, not an empirical record of prehistory. It asks how property, comparison, and dependence alter human desires and relations. The argument is valuable as critique, but its hypothetical stages require careful interpretation."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Inequality"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Freedom and the social contract",
+        "paragraphs": [
+          "The Social Contract asks how people can join a political community while remaining free. Rousseau’s answer involves each person’s relation to the collective body and laws made in common. The general will is oriented toward a shared interest, not merely the sum of private preferences. How that will is identified—and what prevents rulers from claiming it falsely—remains a central difficulty."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "The social contract"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Amour-propre and recognition",
+        "paragraphs": [
+          "Rousseau distinguishes basic self-preservation from amour-propre, a socially mediated concern with esteem and comparison. This desire can motivate cooperation but also dependence, rivalry, and humiliation. The concept helps connect his account of inequality with later work on recognition. It should not be translated as simple vanity, since its social structure is central to the analysis."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Recognition"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Education and the formation of judgment",
+        "paragraphs": [
+          "Émile explores education through the fictional development of a pupil, asking how learning can preserve freedom while preparing a person for social life. The book’s gendered treatment of Sophie has drawn extensive criticism and differs sharply from its account of Émile. Reading the educational project today requires identifying its insights about formation alongside its limits and exclusions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Education"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Rousseau",
+        "paragraphs": [
+          "Read the Social Contract alongside the Discourse on Inequality to see how the political solution responds to the social problem. Treat the state-of-nature story as a method of criticism, not factual anthropology. Scholarship helps clarify general will, freedom, and Rousseau’s contradictions; his work should not be reduced to a single precursor narrative about modern democracy."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Books I–II"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A writer across philosophy and literature",
+        "paragraphs": [
+          "Rousseau was born in Geneva in 1712 and worked in music, education, fiction, autobiography, and political theory. His texts address the conditions under which people can remain free despite growing dependence on others. The autobiographical works are powerful literary constructions and should not be treated as unfiltered life records. Rousseau’s philosophical arguments often appear through imagined histories, fictional pupils, or civic proposals, and the genre shapes the claim. Reading him only as a political theorist misses the role of moral psychology, feeling, and education across his work."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Natural compassion and amour-propre",
+        "paragraphs": [
+          "Rousseau distinguishes basic self-preservation and pity from amour-propre, a socially formed concern with how one is judged in comparison with others. Social life can cultivate cooperation, but it can also create vanity, dependence, and competition for recognition. The contrast is not a simple story in which nature is wholly good and society wholly bad. Rousseau asks how institutions and habits transform human motives and whether social arrangements can preserve freedom without feeding destructive comparison. His account is a conjectural history intended to analyze moral and political development, not a verified chronology of prehistoric humanity."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Conjectural history and moral psychology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Inequality and dependence",
+        "paragraphs": [
+          "In the Discourse on the Origin of Inequality, Rousseau distinguishes natural differences from inequalities created and maintained through social institutions. Property, specialization, and comparison change how people depend on one another and how power is distributed. His narrative is hypothetical: it isolates transformations in order to ask what is contingent in social arrangements. Readers should not cite it as empirical anthropology. Its force lies in the question it poses—whether institutions that appear natural may have developed through historical choices that can be criticized."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Conjectural history and moral psychology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The general will",
+        "paragraphs": [
+          "In The Social Contract, Rousseau seeks a political association in which people obey laws they prescribe to themselves as members of a sovereign people. The general will is oriented toward the common good, unlike the sum of private preferences or a faction’s interest. It is not automatically whatever a majority happens to choose. The difficult question is how a community can identify the common interest while protecting disagreement and individual freedom. This tension has made Rousseau’s political theory influential and controversial, especially in debates about popular sovereignty and coercion.",
+          "Rousseau distinguishes the general will, directed toward common conditions of freedom, from the sum of private preferences. This is not a guarantee that a political majority always speaks for the common good. It raises the question of how citizens can identify shared interests without allowing a ruler to claim authority on their behalf. The Social Contract treats participation and lawmaking as conditions of legitimacy, while its language about coercion has drawn lasting criticism. Read it beside Rousseau’s account of inequality and education to understand what capacities citizenship requires."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.1 The idea of the general will"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.1 The idea of the general will"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Freedom, law, and coercion",
+        "paragraphs": [
+          "Rousseau claims that a legitimate political order can reconcile authority and freedom because citizens participate in making the laws to which they are subject. His formulation that a person may be “forced to be free” is troubling and has been interpreted in sharply different ways. It can mean that law protects the conditions of equal civic freedom, but it also raises the risk that authorities will claim to know a citizen’s true interest better than the citizen does. The text’s account of sovereignty must therefore be read alongside its unresolved institutional problems."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.3 Rousseau’s claim to reconcile freedom and authority"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Education and autonomy in Émile",
+        "paragraphs": [
+          "Émile presents an educational project intended to develop judgment and autonomy without prematurely forming the child through social vanity. The tutor arranges experiences so that learning follows the pupil’s development rather than relying on constant commands. The work is a philosophical fiction, not a practical manual tested for every child. Its treatment of Sophie and gender reveals a major limitation: Rousseau’s defense of freedom is not extended equally to women. Mary Wollstonecraft’s critique makes this tension especially clear and should be read as a substantive reply, not a footnote."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Education"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Representation, religion, and citizenship",
+        "paragraphs": [
+          "Rousseau is skeptical about political representation when citizens surrender their sovereign role to elected deputies. He also considers civil religion as a way of supporting civic bonds, while recognizing limits on belief and toleration. These proposals expose the difficulty of sustaining a political community without either fragmenting its shared commitments or enforcing conformity. His account belongs to the small republic he idealizes and does not map neatly onto large modern states. Readers should distinguish the people’s sovereignty from the day-to-day work of government.",
+          "Rousseau’s account of sovereignty is skeptical of political representation because citizens’ freedom depends on participating in the formation of laws. His discussion of civil religion asks what shared commitments might sustain a political community, but also exposes risks of exclusion and coercion. These proposals belong to an eighteenth-century debate over religion, authority, and the state; they are not a ready-made model for modern pluralism. The tension between unity and dissent is central: ask which forms of difference his framework can accommodate and where its demands become restrictive."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.4 Representation and government; §3.5 Civil religion and toleration"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.4 Representation and government; §3.5 Civil religion and toleration"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A route through Rousseau",
+        "paragraphs": [
+          "Read the Second Discourse for his conjectural account of inequality, then The Social Contract for a political attempt to secure freedom under common laws. Émile develops a parallel educational route to autonomy. Compare these works with the Confessions to see how self-description and philosophical argument intersect. Rousseau’s concepts?nature, freedom, general will, amour-propre?change by context and should not be reduced to one slogan. Pairing the general will with Wollstonecraft’s response helps expose both the promise and exclusions of his model."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Conjectural history; §3 Political philosophy; §5 Education"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Jean-Jacques Rousseau",
+        "href": "https://plato.stanford.edu/entries/rousseau/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Jean-Jacques Rousseau, The Social Contract",
+        "href": "https://www.gutenberg.org/ebooks/46333",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

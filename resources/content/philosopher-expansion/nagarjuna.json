@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "nagarjuna",
+  "payload": {
+    "title": "Nāgārjuna",
+    "lifespan": "c. 150–250 CE; dates approximate",
+    "editorialDepth": "standard",
+    "summary": "Nāgārjuna’s Madhyamaka philosophy uses rigorous argument to examine claims that things possess independent, intrinsic nature. Emptiness names the absence of such self-grounding existence and is closely connected to dependent arising. The surviving corpus and biography involve attribution questions, while the arguments belong to a Buddhist path concerned with understanding and liberation.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tsapa_Namgyal_-_The_Teacher_and_Philosopher_Nagarjuna_-_Walters_543008.jpg/500px-Tsapa_Namgyal_-_The_Teacher_and_Philosopher_Nagarjuna_-_Walters_543008.jpg",
+      "alt": "Traditional Tibetan Buddhist depiction associated with Nagarjuna; the iconography may refer to more than one historical figure.",
+      "creator": "Tsapa Namgyal",
+      "sourceTitle": "Tsapa Namgyal - The Teacher and Philosopher Nagarjuna - Walters 543008.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A life with limited historical detail",
+        "paragraphs": [
+          "Nāgārjuna is generally placed in India around the second or third century CE, but legendary biographies far exceed what can be established historically. Multiple authors may have written under the name, and the attribution of some works remains disputed. The safest starting point is the core argumentative corpus and the intellectual conversations it preserves, rather than colorful stories treated as documented biography."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The middle way and emptiness",
+        "paragraphs": [
+          "Madhyamaka, the “middle way” school associated with Nāgārjuna, argues against views that things exist independently by their own nature. Emptiness (śūnyatā) does not mean that nothing exists at all. It means that things arise in dependence on causes, parts, relations, and conceptual practices. This account avoids both permanent self-subsisting entities and a simple denial of ordinary experience."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Madhyamaka"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Dependent arising and the two truths",
+        "paragraphs": [
+          "Nāgārjuna links emptiness with dependent arising: because things depend on conditions, they lack independent essence. The distinction between conventional and ultimate truth helps explain how everyday language and practices can function without describing self-grounded realities. The two truths are not two separate worlds. Misreading emptiness as a hidden ultimate substance would reproduce the kind of reification the arguments challenge."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "The two truths"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Argument by consequence",
+        "paragraphs": [
+          "The Fundamental Verses of the Middle Way often test an opponent’s claim by showing the consequences it entails. Analyses of causation, motion, self, and time expose difficulties in treating relations as independently existing things. This method is sometimes called prasaṅga. It should not be reduced to nihilism or a blanket rejection of logic; the arguments target particular metaphysical assumptions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Argumentative method"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ethics and the Buddhist path",
+        "paragraphs": [
+          "Nāgārjuna’s work is not detached metaphysical skepticism. The Precious Garland and other writings address ethical conduct, political counsel, and practices associated with Buddhist liberation. Emptiness is meant to loosen attachment and mistaken views, not to make suffering or responsibility unreal. The relation between philosophical analysis and compassionate action is central to understanding the purpose of the arguments."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Ethics and soteriology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Nāgārjuna",
+        "paragraphs": [
+          "Begin with a reliable translation of the Mūlamadhyamakakārikā and read it alongside a scholarly guide to its arguments and textual history. Chapter 24 is especially important for the relation between emptiness and dependent arising, but isolated verses can mislead. Keep the Buddhist context in view and compare interpretations rather than assuming one later school exhausts the text."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary literature"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Mūlamadhyamakakārikā; Ratnāvalī"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A difficult biography and a diverse corpus",
+        "paragraphs": [
+          "Nāgārjuna’s dates and biography are uncertain, and later traditions tell stories that should not be confused with contemporary historical evidence. A number of philosophical and devotional works are attributed to him, but scholars debate which are authentically his. The Mūlamadhyamakakārikā, or Fundamental Verses on the Middle Way, is the central work for understanding his philosophical arguments. Other texts attributed to Nāgārjuna address ethics, logic, and devotion, but their authorship and relation to the core corpus need to be assessed individually. A careful profile distinguishes the historical author from the figure constructed in later Buddhist traditions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What emptiness denies",
+        "paragraphs": [
+          "Nāgārjuna’s emptiness concerns svabhāva: a way of existing independently, through one’s own intrinsic nature, rather than in dependence on causes, parts, and conditions. It is not the claim that nothing exists or that ordinary life is an illusion in every sense. The target is a picture of things as self-grounding and unchanging. If something arises through conditions, it cannot possess an independent essence that explains it entirely on its own. This argument applies broadly, including to the concepts used to explain emptiness itself."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Emptiness and svabhāva"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Dependent arising and conventional existence",
+        "paragraphs": [
+          "Nāgārjuna connects emptiness with dependent arising: phenomena occur through relations and conditions, not as isolated substances. This dependence allows conventional practices and descriptions to function. A person, a cause, or a moral action can be discussed without treating it as an independent metaphysical building block. The distinction between conventional and ultimate truth helps explain this point, though later Buddhist thinkers develop the theory in different ways. The two truths should not be imagined as two separate worlds, one real and one worthless; they describe different ways of understanding what is dependently established."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Dependent arising and the two truths"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The method of argument",
+        "paragraphs": [
+          "The Fundamental Verses often examine a concept by testing the assumptions needed to make it independently real. Arguments about motion, causation, and change ask whether an event can be explained by a thing acting entirely from itself, entirely from another, from both, or from neither. The aim is not simply to replace one metaphysical theory with another. Nāgārjuna’s analysis reveals difficulties in positions that treat their categories as self-sufficient. Readers should follow each argument step by step and notice which opponent or assumption is under discussion before generalizing its conclusion.",
+          "Nāgārjuna’s arguments often use consequences to show that a position generates contradictions when its assumptions are followed through. This method is not an attempt to replace one metaphysical system with another. It tests claims about causation, motion, and identity that rely on things existing independently. Identify the opponent’s premise and the consequence drawn, rather than treating a verse as an isolated paradox. Commentarial traditions differ about what follows from the critique, so distinguish the root text from later Madhyamaka interpretation."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Nāgārjuna’s method"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Nāgārjuna’s method"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Emptiness is not a new foundation",
+        "paragraphs": [
+          "Nāgārjuna warns against reifying emptiness itself. If emptiness were an ultimate substance hidden behind ordinary things, it would reproduce the very idea of independent existence his arguments challenge. Emptiness is a way of describing the dependent character of phenomena, not an additional entity. This reflexive point is often expressed as the emptiness of emptiness. It prevents a nihilist reading, but it also prevents readers from treating Madhyamaka as a new doctrine that gives a final inventory of what really exists. The analysis is meant to loosen attachment to fixed views, including its own formulation.",
+          "If emptiness were treated as an independently existing substance, Nāgārjuna’s critique would apply to it as well. Emptiness names the lack of intrinsic, self-established nature in phenomena; it depends on the relations it helps explain. This is why the teaching is linked to dependent arising and the two truths. It does not mean that nothing exists or ordinary distinctions have no force. The middle way asks readers to avoid both reifying things and collapsing conventional experience into nonexistence. Practical and ethical stakes are part of the argument, not an optional addition."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Emptiness and svabhāva; §5 Emptiness and the two truths"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Emptiness and svabhāva; §5 Emptiness and the two truths"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ethics, compassion, and the bodhisattva path",
+        "paragraphs": [
+          "Nāgārjuna’s thought belongs to Mahayana Buddhism, where wisdom and compassion are closely connected with the bodhisattva ideal. Emptiness is not an excuse for indifference: actions and suffering matter within dependent conventional life. Some works attributed to Nāgārjuna, such as the Precious Garland, address a king and discuss ethical and political conduct, though the status of individual texts requires care. This ethical dimension challenges readings that isolate his philosophy as abstract metaphysics. It also calls for distinguishing what the foundational verses establish from the wider doctrines developed in later Madhyamaka traditions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §6 The Precious Garland"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Later Madhyamaka and interpretive care",
+        "paragraphs": [
+          "Nāgārjuna’s arguments became the basis for diverse later interpretations, including disputes about how to understand conventional truth, the force of his refutations, and whether any positive philosophical position remains. Later commentators systematized distinctions that are not always explicit in the root text. Reading those interpretations can clarify the debates but should not cause a reader to attribute every later formulation directly to Nāgārjuna. The same caution applies to translated technical terms: svabhāva, sunyata, and pratityasamutpada have complex histories and do not map cleanly onto a single English phrase."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Later Madhyamaka interpretations"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A beginning for readers",
+        "paragraphs": [
+          "Start with chapters 1, 13, 18, and 24 of the Fundamental Verses, using an edition with explanatory notes. Chapter 24 is especially important for the relationship between emptiness, dependent arising, and conventional designation; read the argument in context rather than extracting one verse. A secondary guide can introduce the Buddhist debates Nāgārjuna addresses, but compare its account with the text itself. Do not begin by equating emptiness with nothingness or by assuming that every school bearing the Madhyamaka name reads Nāgārjuna identically. The profile’s suggested references are starting points, not a substitute for translation-specific study."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 Emptiness and svabhāva; §5 The two truths"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Nāgārjuna",
+        "href": "https://plato.stanford.edu/entries/nagarjuna/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Stanford Encyclopedia of Philosophy: Nāgārjuna, primary literature guide",
+        "href": "https://plato.stanford.edu/entries/nagarjuna/#PriLit",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

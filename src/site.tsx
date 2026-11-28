@@ -10,6 +10,7 @@ import SearchPage from '../resources/js/pages/search';
 import {
   entryHref,
   libraryEntries,
+  localProfileOverride,
   validateLibraryEntries,
   type EntryKind,
   type LibraryEntry,
@@ -89,11 +90,14 @@ function collectionPage(kind: EntryKind): SitePage {
 }
 
 function entryPage(entry: LibraryEntry): SitePage {
+  const localOnly = entry.kind === 'philosopher' && localProfileOverride?.slug === entry.slug;
   return page(
     entryHref(entry),
     entry.title + ' | Aporia',
     entry.summary,
     <EntryPage entry={entry} />,
+    200,
+    Boolean(localOnly),
   );
 }
 

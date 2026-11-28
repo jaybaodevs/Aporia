@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "baruch-spinoza",
+  "payload": {
+    "title": "Baruch Spinoza",
+    "lifespan": "1632–1677",
+    "editorialDepth": "standard",
+    "summary": "Spinoza’s Ethics presents a strikingly unified account of reality, mind, emotion, and freedom. He identifies God with Nature and understands finite things through a single substance expressed in attributes. His naturalistic account challenges conventional ideas of free will, yet it aims to explain how understanding can increase human activity and reduce bondage to passive affects.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/25_Baruch_de_spinoza%2C_Wijsgeer%2C_1632-1677.jpg/500px-25_Baruch_de_spinoza%2C_Wijsgeer%2C_1632-1677.jpg",
+      "alt": "Later printed portrait of the philosopher Baruch Spinoza.",
+      "creator": "Artist not identified on the Commons file page",
+      "sourceTitle": "25 Baruch de spinoza, Wijsgeer, 1632-1677.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "Life and intellectual setting",
+        "paragraphs": [
+          "Spinoza was born in Amsterdam in 1632 into a Portuguese Jewish community and was excommunicated from that community in 1656. He supported himself through lens grinding and published little under his own name during his life. His philosophical work developed amid Dutch religious and political debates, and later accounts of his biography should be distinguished from the arguments in his texts."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A geometrical philosophical form",
+        "paragraphs": [
+          "The Ethics is arranged through definitions, axioms, propositions, demonstrations, and scholia. This form asks readers to follow dependencies rather than rely on rhetorical authority. The presentation can appear rigid, but Spinoza’s explanatory asides address ordinary emotions and social life. Reading only the formal propositions misses how the work connects metaphysics to ethical transformation."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "The Ethics"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "God or Nature",
+        "paragraphs": [
+          "Spinoza argues that there is one infinite substance, which he calls God or Nature, and that finite things are modes of this reality. This is not the view that a personal deity resembles a very large human being, nor simply the claim that nature is divine in a poetic sense. The account rejects a creator external to the world and remains controversial."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Substance monism"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Mind, body, and parallelism",
+        "paragraphs": [
+          "Spinoza treats thought and extension as attributes through which one reality is understood. A human mind and body are not two independent substances interacting across a gap; they are the same individual expressed in different ways. His account of parallelism raises questions about consciousness, causation, and the relation between physical and mental explanation."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Mind and body"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Affects, necessity, and freedom",
+        "paragraphs": [
+          "Spinoza explains emotions through causal relations and distinguishes passive affects from actions understood through adequate ideas. Because everything follows from nature’s necessity, freedom does not mean an uncaused choice. It involves understanding causes and becoming more active through knowledge. Readers debate whether this account preserves enough room for responsibility, but it clearly challenges ordinary ideas of free will."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Ethics and freedom"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading the Ethics",
+        "paragraphs": [
+          "Read Part I before drawing conclusions about Spinoza’s ethics, then follow how Parts III–V connect affect, reason, and freedom. The geometrical style rewards a glossary and careful note-taking. Compare the Ethics with the Theological-Political Treatise to see the separate political arguments and avoid treating metaphysics as a detached speculation."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Parts I–V"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A life of study outside the academy",
+        "paragraphs": [
+          "Spinoza was born in Amsterdam in 1632 into a Portuguese-Jewish community. In 1656 he was excommunicated; the reasons are not fully known, though his later writings reject important theological doctrines. He made a living as a lens grinder and corresponded with scholars while developing a philosophical system outside university institutions. The Ethics was published after his death in 1677. Biographical claims should be cautious: the surviving record does not justify a simple story of a sudden break between religion and reason."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Biography"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "God or Nature",
+        "paragraphs": [
+          "Spinoza argues that there is one substance, which he calls God or Nature, and that everything else exists as a mode of this single reality. God is not a creator standing outside the world and choosing among possible worlds in a human-like way. This position rejects a transcendent providential deity while retaining the term “God” in a radically different metaphysical sense. It is often called pantheism, though that label can obscure the technical structure of substance, attributes, and modes. Spinoza’s argument proceeds geometrically, with definitions and propositions that readers should track closely."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.1 God or Nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Mind, body, and the order of ideas",
+        "paragraphs": [
+          "Spinoza holds that mind and body are not two independent substances interacting across a gap. They are the same individual understood under different attributes—thought and extension. The order and connection of ideas is the same as the order and connection of things. This view avoids some Cartesian interaction problems but raises difficult questions about how to understand the relation between mental and physical descriptions. It also means that human beings are part of nature, not exceptions to its causal order."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.2 The human being"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Conatus and the emotions",
+        "paragraphs": [
+          "Each thing strives to persevere in its being; Spinoza calls this conatus. In human life, this striving appears through desire, which is shaped by knowledge and external causes. Emotions can make people passive when they are governed by inadequate ideas and causes they do not understand; greater understanding can make them more active. This is not a promise that rational insight eliminates all feeling. Spinoza analyzes joy, sadness, and desire as natural phenomena and asks how understanding their causes can alter how people live.",
+          "Spinoza describes each thing as striving to persevere in its being, a principle he calls conatus. In human life, this striving appears through desire, joy, and sadness, analyzed as changes in a person’s power of acting. Emotions are not interruptions to reason; they are part of nature and can be understood through causes. This shifts ethical inquiry from condemning passion to asking how ideas and relationships increase or diminish agency. It does not promise complete control over feeling, since people remain finite parts of a larger causal order."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.4 Passion and action; §2.5 Virtue and happiness"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.4 Passion and action; §2.5 Virtue and happiness"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Knowledge and freedom",
+        "paragraphs": [
+          "Spinoza distinguishes kinds of knowledge, from imagination and hearsay toward reason and intuitive understanding. Freedom does not mean an uncaused will that could have chosen otherwise under identical conditions. It consists in acting from an adequate understanding of necessity rather than being driven blindly by external causes. This redefinition of freedom challenges common assumptions and has generated debate about whether Spinoza is a determinist, a compatibilist, or offers a different conception altogether. Readers should connect the account of freedom to his theory of emotion and nature rather than treating it as a stand-alone claim."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.3 Knowledge; §2.5 Virtue and happiness"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Scripture and the political state",
+        "paragraphs": [
+          "The Theological-Political Treatise argues that scripture’s central purpose is practical instruction in justice and charity, not the teaching of speculative philosophy. Spinoza examines prophecy, interpretation, and the historical formation of biblical texts, advocating freedom to philosophize. He argues that a stable state benefits from freedom of thought and speech, while distinguishing it from unrestricted actions that threaten public order. The book’s biblical criticism was controversial and helped shape later historical approaches to scripture. Its political argument emerges from seventeenth-century debates about religious authority and republican government.",
+          "The Theological-Political Treatise argues that freedom to philosophize can coexist with civil peace and religious practice. Spinoza examines how scripture was composed and transmitted, treating it as historical text rather than assuming every passage has one transparent meaning. His political argument links interpretive freedom with limits on coercive authority. These claims arose in a specific Dutch setting and are not a modern constitutional blueprint. Reading the treatise beside the Ethics reveals how his accounts of vulnerability and shared power inform his defense of toleration."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.1 On religion and scripture; §3.2 The state"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3.1 On religion and scripture; §3.2 The state"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The geometrical form of the Ethics",
+        "paragraphs": [
+          "The Ethics is arranged as a chain of definitions, axioms, propositions, demonstrations, and scholia. The form signals Spinoza’s ambition to demonstrate claims about God, mind, emotion, and virtue rather than present them as reflections alone. But the reader should not assume that a geometric layout makes every step uncontroversial. Definitions carry philosophical commitments, and the demonstrations invite scrutiny. Reading one proposition with its proof and scholium helps reveal how formal structure and vivid psychological analysis coexist in the work."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Ethics"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Spinoza with the controversies in view",
+        "paragraphs": [
+          "Begin with Parts I and II of the Ethics to understand substance and mind, then read Parts III-V on emotion, virtue, and freedom. Pair these with the Theological-Political Treatise for Spinoza’s account of scripture and political liberty. His language of God, nature, necessity, and freedom differs sharply from ordinary usage, so a scholarly translation and commentary are valuable. Compare modern labels such as pantheist or determinist with Spinoza’s own definitions. His system is demanding, but its parts become clearer when followed in order."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Ethics; §3 Theological-Political Treatise"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Baruch Spinoza",
+        "href": "https://plato.stanford.edu/entries/spinoza/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Baruch Spinoza, Ethics, trans. R. H. M. Elwes",
+        "href": "https://www.gutenberg.org/ebooks/3800",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "kind": "philosopher",
+  "slug": "dogen",
+  "payload": {
+    "title": "Dōgen",
+    "lifespan": "1200–1253 CE",
+    "editorialDepth": "standard",
+    "summary": "Dōgen was a Japanese Buddhist teacher whose writings examine practice, awakening, time, language, and the nature of the self. His Shōbōgenzō is a collection of essays and sermons with a complex composition and transmission history. His thought grows from Chan/Zen Buddhist traditions, but should not be reduced to familiar modern slogans about mindfulness or “living in the moment.”",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Soto-Zen-Master-Dogen-Zenji-Portrait.png/500px-Soto-Zen-Master-Dogen-Zenji-Portrait.png",
+      "alt": "Traditional portrait of the Japanese Zen teacher Dōgen Zenji.",
+      "creator": "Artist not identified on the Commons file page",
+      "sourceTitle": "Soto-Zen-Master-Dogen-Zenji-Portrait.png",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A Japanese Buddhist teacher",
+        "paragraphs": [
+          "Dōgen lived from 1200 to 1253 during a period of major change in Japanese Buddhism. Accounts describe his study in Japan, travel to China, and establishment of communities associated with what later became the Sōtō tradition. Hagiographic sources shape parts of the biography, so historical reconstruction must distinguish documentary evidence from later religious memory."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The Shōbōgenzō as a changing collection",
+        "paragraphs": [
+          "The Shōbōgenzō gathers essays written across Dōgen’s teaching life, and its fascicles circulated and were arranged in different ways. The work is not a single systematic book with a fixed original table of contents. Its language combines Chinese Buddhist sources, Japanese phrasing, wordplay, and close interpretation, making translation choices especially consequential."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Textual history"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Practice and realization",
+        "paragraphs": [
+          "Dōgen’s account of practice and realization challenges the idea that meditation is only a tool used now to obtain enlightenment later. Practice can be understood as expressing realization rather than merely preparing for it. This does not mean effort is unnecessary. His teaching joins disciplined practice with a view of awakening that is enacted through embodied activity."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Practice-realization"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Being-time and impermanence",
+        "paragraphs": [
+          "In the fascicle often called “Being-Time,” Dōgen links being and time rather than treating time as an external container. Beings are understood through their temporal activity; each moment is not a detached instant but a way existence is realized. The argument is poetic and difficult, and readings that turn it into generic advice to “be present” lose its Buddhist and textual depth."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Being-time"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Language, interpretation, and everyday practice",
+        "paragraphs": [
+          "Dōgen’s writing reworks inherited Buddhist phrases, stories, and kōans rather than merely illustrating doctrine. His use of language can be paradoxical, but it remains careful and textually engaged. The writing asks readers to reconsider how concepts and practice shape one another. Historical studies also caution that later editions and commentaries influence what modern readers encounter as “Dōgen.”"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Language and tradition"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A careful way in",
+        "paragraphs": [
+          "Choose a translation that identifies the fascicle and edition, and read one essay with scholarly notes rather than relying on detached quotations. “Genjōkōan” and “Uji” are common entry points, but both are interpretively demanding. Contextual study helps distinguish Dōgen’s medieval Buddhist project from modern Zen presentations and from later Sōtō institutional history."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary-text guidance"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Chapter Eleven, Uji: Existence-time, pp. 143?156"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A Japanese monk and the formation of Sōtō Zen",
+        "paragraphs": [
+          "Dōgen lived from 1200 to 1253 and became a major figure in Japanese Zen Buddhism. Traditional accounts describe his journey to Song China, his study under Rujing, and his return to Japan, but the details are mediated through religious biographies and later institutional histories. Dōgen founded Eiheiji and taught a community of monks; his writings include essays, instructions, and recorded teachings. His thought is inseparable from Buddhist practice and monastic life, so it should not be treated merely as abstract metaphysics detached from the discipline of zazen."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Practice and realization",
+        "paragraphs": [
+          "Dōgen challenges the idea that meditation is only a technique used now to obtain enlightenment later. In his teaching, practice and realization are not simply separate stages: zazen expresses the awakening it seeks, while sustained practice continues to enact the path. This does not mean that effort or learning is unnecessary. It means practice cannot be reduced to a tool for acquiring a future spiritual possession. The claim belongs within Buddhist accounts of awakening, discipline, and the relation between ordinary activity and realization."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Practice and realization"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Being-time (uji)",
+        "paragraphs": [
+          "In the essay “Uji,” often translated “Being-Time” or \"The Time-Being,\" Dōgen treats beings and time as inseparable. Things do not first exist as stable objects and then occupy an external container called time; their being is temporal, and moments are not simply interchangeable points on a line. This view connects metaphysical reflection with practice: each moment is a full expression of the path, not merely a step toward a later result. Interpretations differ, and the essay’s compressed language should be read with careful attention to its translation and Buddhist context.",
+          "Uji, often rendered “being-time,” joins existence and temporality rather than treating time as an empty container through which things pass. Dōgen’s examples ask readers to see mountains, rivers, and human activity as expressions of time, not objects outside it. This is not a rejection of ordinary chronology: monastic schedules and practices remain concrete. The teaching invites a different attention to each moment’s conditions and activity. Because the essays use compressed language, paraphrase cautiously and compare translations before turning a phrase into a general metaphysical formula."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Being-time"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Being-time"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Buddha-nature and the world",
+        "paragraphs": [
+          "Dōgen’s writings revisit Buddha-nature, a Buddhist teaching concerning awakening and the nature of beings. His interpretation challenges the idea that Buddha-nature is a hidden permanent substance inside each person. In texts such as \"Bussho,\" he uses language that can be translated in ways that make the relation between being and Buddha-nature especially provocative. The point is not simply that everyone possesses an inner object called enlightenment. Dōgen asks how the whole of lived existence, including mountains, rivers, and ordinary activity, can be understood in relation to awakening."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Buddha-nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Language, paradox, and interpretation",
+        "paragraphs": [
+          "Dōgen uses classical Chinese, Japanese, Buddhist citations, wordplay, and reinterpretation of inherited phrases. His writing is not designed to provide a straightforward list of propositions; linguistic difficulty can be part of the philosophical work. Yet it is not therefore meaningless or beyond analysis. Readers need reliable translations and notes that identify source texts and alternative readings. A phrase that sounds paradoxical in English may depend on a grammatical or scriptural feature of the original. Treating every statement as either literal doctrine or empty mysticism misses the careful interpretive activity his essays demand.",
+          "Dōgen’s writing reworks familiar Buddhist phrases through wordplay, quotation, and unexpected grammatical turns. The difficulty is part of the method: language can open a question about practice while also tempting readers to seek a final abstract definition. His instructions connect study with embodied conduct in the monastery and daily life. Interpretive traditions disagree about how particular passages relate to earlier Buddhist doctrines. Track the cited source, the immediate practice under discussion, and the way a phrase changes when Dōgen uses it."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Language and textual practice"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Language and textual practice"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Monastic forms and everyday conduct",
+        "paragraphs": [
+          "Dōgen wrote instructions for meditation and monastic life, including attention to posture, communal schedules, work, meals, and conduct. These details show that the philosophical path is enacted through ordinary routines rather than confined to speculative reflection. They also reflect a specific religious community and historical institution; they should not be generalized as universal lifestyle advice. Reading practice instructions beside essays such as \"Fukanzazengi\" or selections from the Eihei Koroku helps show how Dōgen connects discipline, attention, and the realization of the Buddhist path."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Monastic practice"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading route through Shobogenzo",
+        "paragraphs": [
+          "Begin with a translation of \"Genjokan\" for Dōgen’s discussion of self, study, and realization, then read \"Uji\" and \"Bussho\" with scholarly notes. The Shobogenzo is a collection whose essays circulated in different arrangements, and editions vary in which texts they include and how they translate key terms. A short secondary introduction can clarify the religious and institutional setting, but compare interpretations with the essay itself. Dōgen’s vocabulary is dense; slower reading across multiple translations is more useful than extracting a striking line without its argument."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §3 Being-time"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "St Andrews Encyclopaedia of Theology: Dōgen",
+        "href": "https://www.saet.ac.uk/Buddhism/Dogen",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "BDK English Tripiṭaka: Shōbōgenzō, translated by Gudo Wafu Nishijima and Chodo Cross",
+        "href": "https://www.bdk.or.jp/document/dgtl-dl/dBET_T2582_Shobogenzo1_2009.pdf",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

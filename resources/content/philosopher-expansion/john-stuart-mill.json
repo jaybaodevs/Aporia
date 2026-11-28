@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "john-stuart-mill",
+  "payload": {
+    "title": "John Stuart Mill",
+    "lifespan": "1806–1873",
+    "editorialDepth": "standard",
+    "summary": "John Stuart Mill develops arguments about liberty, individuality, utility, political representation, and women’s equality. His defense of free discussion rests on human fallibility and the social value of contesting beliefs, while his utilitarianism is more complex than maximizing immediate pleasure. His work reflects both reformist commitments and assumptions of Victorian Britain that merit scrutiny.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/George_Frederic_Watts_%281817-1904%29_%28attributed_to%29_-_John_Stuart_Mill_%281806%E2%80%931873%29_%28%5E%29_-_HC207_-_Wardlaw_Museum.jpg/500px-George_Frederic_Watts_%281817-1904%29_%28attributed_to%29_-_John_Stuart_Mill_%281806%E2%80%931873%29_%28%5E%29_-_HC207_-_Wardlaw_Museum.jpg",
+      "alt": "Portrait of John Stuart Mill attributed to George Frederic Watts.",
+      "creator": "George Frederic Watts (attributed)",
+      "sourceTitle": "George Frederic Watts (1817-1904) (attributed to) - John Stuart Mill (1806–1873) (^) - HC207 - Wardlaw Museum.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A life shaped by intellectual training",
+        "paragraphs": [
+          "Mill was born in London in 1806 and received an unusually intensive education directed by his father, James Mill. He later described a mental crisis and intellectual renewal, which included engagement with poetry and feeling. His autobiography is an important but retrospective account; it should not be treated as a neutral record of development."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Liberty and the harm principle",
+        "paragraphs": [
+          "On Liberty argues that coercion over a competent adult is justified to prevent harm to others, not merely because authorities believe an action unwise. The principle aims to protect individuality and experiments in living. Its application is not self-evident: readers must ask what counts as harm, who is affected, and how power shapes supposedly voluntary choices."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Liberty"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Free discussion and fallibility",
+        "paragraphs": [
+          "Mill defends open discussion because suppressed opinions may be true, partly true, or useful in keeping a true belief alive as understood conviction rather than dead dogma. The argument depends on human fallibility and the need for contestation. Mill does not claim every opinion deserves equal evidence; his case is that inquiry and disagreement are necessary safeguards against confident error."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Free speech"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Utilitarianism and quality of pleasure",
+        "paragraphs": [
+          "Mill’s utilitarianism evaluates actions through their consequences for happiness, but he distinguishes qualities of pleasure rather than treating all satisfactions as interchangeable quantities. The famous “higher pleasures” argument has generated debate about expertise, impartiality, and whether the distinction remains hedonistic. Read the argument in context instead of relying on a single phrase about being a dissatisfied human."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Utilitarianism"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Women, representation, and empire",
+        "paragraphs": [
+          "The Subjection of Women argues that legal and social inequality prevents women’s capacities from being fairly tested. Mill also wrote on representative government and empire, where his liberal commitments coexist with imperial assumptions and exclusions. Those tensions matter for assessing the reach and limits of his politics, rather than treating his advocacy as universally consistent."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Equality and empire"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Mill",
+        "paragraphs": [
+          "Read On Liberty with The Subjection of Women to see how liberty and equality interact, then consult Utilitarianism for the ethical framework. Mill’s prose is often accessible but the arguments depend on careful qualifications. Historical scholarship is especially useful for his views on colonial rule and representation, which complicate familiar celebrations of liberal progress."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "chapters 1–3"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "An education shaped by reform",
+        "paragraphs": [
+          "John Stuart Mill’s education was unusually intense, directed by his father James Mill and the utilitarian circle around Jeremy Bentham. His Autobiography later recounts a crisis in which political reform alone seemed insufficient for happiness. Poetry and Romantic writers helped him value feeling and individuality alongside analytical reason. This episode complicates the image of Mill as a narrow calculator of utility. His mature philosophy tries to combine empirical inquiry, social reform, emotional development, and protection for individual character."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Utilitarianism and the quality of pleasure",
+        "paragraphs": [
+          "Mill defends the principle that actions should promote happiness, understood in relation to pleasure and the absence of suffering. He distinguishes higher and lower pleasures by appealing to the informed preferences of people who have experienced both kinds. This claim addresses the objection that utilitarianism reduces value to quantity, but it raises a question about who gets to judge which pleasures are higher. Mill’s account remains consequentialist while incorporating qualitative distinctions and the development of human capacities."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.1 Foundations of practical reason; §4.2 Mill’s conception of happiness"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Liberty and the harm principle",
+        "paragraphs": [
+          "In On Liberty, Mill argues that coercion over a competent adult is justified to prevent harm to others, not merely because authorities believe it would benefit that person. The principle protects experimentation in living and freedom of thought, but applying it requires deciding what counts as harm and who is affected. Mill does not defend every action as harmless simply because it is chosen. His argument is a defense of individuality and social learning, supported by concern that custom and majority opinion can suppress dissent as effectively as law."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.5 On Liberty and freedom of speech; §4.6 Freedom of character and action"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Speech, dissent, and fallibility",
+        "paragraphs": [
+          "Mill’s defense of free discussion rests on human fallibility. A suppressed opinion may be true; even a false view can force a true belief’s supporters to understand their reasons rather than repeat it as a dead formula. This is an epistemic argument as well as a political one. Mill does not assume that every controversy has equal merit or that speech has no consequences. He asks why authority should silence a view when no person or institution is infallible, and how open debate helps knowledge remain active."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.5 On Liberty and freedom of speech"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Women, equality, and social convention",
+        "paragraphs": [
+          "In The Subjection of Women, Mill argues that women’s apparent nature cannot be known while law and custom constrain their education, work, and choices. He compares gender hierarchy with other inherited forms of domination and defends equal rights as a matter of justice and social improvement. His collaboration with Harriet Taylor Mill is important to the history of the work, though the precise authorship contributions are debated. Mill’s own framework has limits, but his argument directly challenges claims that women’s social position reflects a natural order.",
+          "The Subjection of Women argues that legal and social inequality cannot be defended by appealing to “nature,” because existing conditions prevent an honest test of what people could become under equal freedom. Mill connects marriage and education to broader questions of liberty and social progress. Harriet Taylor Mill’s intellectual collaboration is central to the work’s history, though scholars debate the precise authorship of particular arguments. Read it as a political intervention shaped by reform movements, and assess both its contribution and the limits of its nineteenth-century framework."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.4 Equality, the sexes, and the nineteenth century"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.4 Equality, the sexes, and the nineteenth century"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Democracy and representative government",
+        "paragraphs": [
+          "Mill supports representative government while worrying that majority rule can become tyrannical and that citizens may lack opportunities to develop judgment. His writings on representative government consider participation, expertise, and institutional design. These proposals reflect nineteenth-century assumptions about class, education, and empire that deserve critical review. The core problem remains significant: how can democratic institutions enable public participation while protecting minorities and improving collective decision-making—Mill’s political thought cannot be reduced to an unconditional celebration of majority choice.",
+          "Mill values representative government for the opportunity it gives citizens to participate in public life, but worries about majority pressure and unequal political influence. Institutional design, education, and open discussion matter alongside voting. His defense of pluralism does not assume every opinion is equally sound; it argues that contestation helps expose error and keep knowledge alive. These claims connect On Liberty with Considerations on Representative Government. Ask how Mill’s safeguards address majority power and where his account of political competence remains hierarchical."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.7 Authority and democracy"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.7 Authority and democracy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Logic, science, and social explanation",
+        "paragraphs": [
+          "Mill’s System of Logic extends his empiricism to scientific method, induction, and the study of society. He develops methods for identifying causal patterns and argues that human action can be studied systematically without denying the complexity of social life. His associationist psychology and account of freedom have been criticized, but they show that the author of On Liberty also sought a science of reasoning and institutions. Reading the theoretical and practical works together reveals the ambition to connect knowledge of human nature with reform."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Mill’s theoretical philosophy; §3.3 Sharpening reason: philosophy of science"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A route through Mill",
+        "paragraphs": [
+          "Read On Liberty for free speech and individuality, then Utilitarianism for the moral theory that informs his defense of social welfare. The Subjection of Women tests the scope of his commitments to equality, while the System of Logic shows his view of evidence and social explanation. These books were published across different decades and address distinct audiences. A critical reading should consider how Mill’s arguments about liberty apply to colonial contexts and to groups excluded from his nineteenth-century model of citizenship."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life; §4 Mill’s practical philosophy"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: John Stuart Mill",
+        "href": "https://plato.stanford.edu/entries/mill/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "John Stuart Mill, On Liberty",
+        "href": "https://www.gutenberg.org/ebooks/34901",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

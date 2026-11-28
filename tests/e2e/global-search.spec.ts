@@ -52,7 +52,7 @@ test('uses Ctrl+K and Cmd+K while ignoring unrelated editable controls', async (
   await page.keyboard.press('Control+k');
   await expect(dialog(page)).toHaveCount(0);
 
-  await page.getByRole('link', { name: 'Aporia home' }).focus();
+  await page.locator('.site-header .wordmark').focus();
   await page.keyboard.press('Control+k');
   await expect(dialog(page)).toBeVisible();
 });

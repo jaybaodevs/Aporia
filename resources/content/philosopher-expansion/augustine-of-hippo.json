@@ -1,0 +1,263 @@
+{
+  "kind": "philosopher",
+  "slug": "augustine-of-hippo",
+  "payload": {
+    "title": "Augustine of Hippo",
+    "lifespan": "354–430 CE",
+    "editorialDepth": "standard",
+    "summary": "Augustine of Hippo joined philosophical questions about truth, memory, time, evil, and the will to a Christian account of creation and grace. His works range from autobiographical prayer to polemic and political theology. The Confessions is a crafted inquiry addressed to God, not a neutral autobiography, and should be read within its late antique religious and intellectual setting.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Antonio_Rodr%C3%ADguez_-_Saint_Augustine_-_Google_Art_Project.jpg/500px-Antonio_Rodr%C3%ADguez_-_Saint_Augustine_-_Google_Art_Project.jpg",
+      "alt": "Painted portrait of Augustine by Antonio Rodríguez.",
+      "creator": "Antonio Rodríguez",
+      "sourceTitle": "Antonio Rodríguez - Saint Augustine - Google Art Project.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "North African life and intellectual change",
+        "paragraphs": [
+          "Augustine was born in 354 in Thagaste, in Roman North Africa, and became bishop of Hippo. His education and career brought him into contact with classical rhetoric, Manichaean teaching, skeptical arguments, and Neoplatonic philosophy before his conversion to Christianity. His own accounts are philosophically rich but retrospective and theological; they should be read as shaped narratives rather than transparent records."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The Confessions as inquiry",
+        "paragraphs": [
+          "The Confessions combines remembered episodes with prayer, scriptural interpretation, and analysis. Augustine asks not only what happened but how desire, memory, and attention shape a life. Its first-person voice makes the act of remembering part of the subject. The work’s account of conversion is therefore also an investigation into agency, dependence, and the limits of self-understanding."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Confessions"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Memory, time, and the mind",
+        "paragraphs": [
+          "Augustine’s reflections on memory treat it as a vast field in which images, skills, emotions, and knowledge are present in different ways. His discussion of time asks how past and future are experienced when only the present is directly given. These analyses arise within a theological project, but they also develop enduring questions about consciousness, recollection, and temporal experience."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Memory and time"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Evil, will, and responsibility",
+        "paragraphs": [
+          "Augustine rejects the idea that evil is an independent substance equal to the good; he describes it as a privation or corruption of what is good. His work on the will examines how people knowingly pursue disordered ends and why moral change is difficult. This account develops across different controversies and must be distinguished from simplified claims that humans are merely powerless or wholly self-sufficient."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Evil and the will"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Political community and historical limits",
+        "paragraphs": [
+          "The City of God responds to claims that Christianity caused Rome’s decline and develops a distinction between communities ordered by different loves. Augustine does not offer a simple blueprint for a modern state. His theological account of earthly politics also contains views shaped by late Roman social structures; readers should examine both its critique of imperial pretensions and its historical limitations."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Political thought"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading path",
+        "paragraphs": [
+          "Read selections from Confessions Books VII–XI for conversion, memory, and time, then compare them with City of God for political history. Different translations handle Augustine’s Latin and biblical language differently. Pair primary reading with scholarship that distinguishes philosophical argument from theological commitments, and avoid presenting one work as a complete summary of a diverse corpus."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Books VII–XI"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A life across Roman Africa and Italy",
+        "paragraphs": [
+          "Augustine was born in Thagaste in Roman North Africa in 354 and became a teacher of rhetoric before his conversion to Christianity. His Confessions recounts this movement in a literary and theological form, not as a neutral chronology. He later became bishop of Hippo and wrote in the controversies of a changing late Roman world. His works range from autobiography and biblical interpretation to political theology and accounts of memory, will, and time. The profile treats conversion narratives as Augustine’s considered presentation of a life rather than transparent access to every private motive."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The Confessions as philosophical writing",
+        "paragraphs": [
+          "The Confessions moves between personal narrative, prayer, philosophical reflection, and close interpretation of Genesis. Its first-person voice is directed toward God and readers, so its episodes are shaped by the question of how a life becomes intelligible. The book does not simply report youthful errors and a final conversion; it examines memory, desire, habit, and the difficulty of willing well. Book XI’s meditation on time belongs to this larger inquiry into a creature who remembers, attends, anticipates, and seeks a stable good."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Confessions"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Evil as privation rather than substance",
+        "paragraphs": [
+          "Augustine’s rejection of Manichaean dualism leads him to argue that evil is not an independent substance rivaling God. Created things are good insofar as they exist; evil is a corruption, loss, or disorder of a good that should be present. This account protects the goodness of creation but raises a difficult question about responsibility: if all being is good, how should destructive acts and suffering be explained? Augustine connects moral evil with a disordered will while treating natural evil and human vulnerability within a broader theology of creation and fall."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Evil and privation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Will, habit, and divided agency",
+        "paragraphs": [
+          "Augustine describes the will as capable of turning toward goods, yet also shaped by habits that can make a person feel unable to choose otherwise. His account of the divided will refuses to explain wrongdoing as the work of a foreign evil substance: both conflicting desires belong to the person. This gives moral psychology a first-person depth, but Augustine’s later views on grace and inherited sin develop over time and should not be collapsed into one static doctrine. The tension between responsibility and dependence on divine aid remains central to his thought.",
+          "Augustine asks why recognizing a good does not guarantee doing it. Habit can become a kind of bondage: repeated choices shape desire until a person experiences the familiar action as difficult to resist. This is not a denial of responsibility, but it complicates a picture of choice as an isolated moment untouched by the past. In the Confessions, the pear episode and conversion scene serve different argumentative purposes. Compare them as reflections on desire, companionship, and grace rather than treating either as a complete psychological case study."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Will and evil"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§7 Will and evil"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Memory and the search for self-knowledge",
+        "paragraphs": [
+          "In Book X of the Confessions, Augustine explores memory as more than a storehouse of images. It contains knowledge, skills, emotions, and the traces of experience, yet the self that searches memory cannot fully grasp itself through introspection. This inquiry links philosophical psychology with the theological search for God. Memory makes the past present to reflection, but it does not grant complete mastery of identity. The discussion has influenced later philosophy because it treats self-knowledge as both intimate and incomplete, shaped by attention, desire, and the limits of finite understanding."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Knowledge and memory"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Time, attention, and eternity",
+        "paragraphs": [
+          "Augustine asks what time is and why people experience past, present, and future even though only the present seems to exist. He develops the idea of a distension of the mind: memory attends to what has passed, expectation to what is coming, and attention to what is present. The argument appears in an interpretation of creation, not as an isolated modern theory of clock time. Augustine contrasts temporal experience with divine eternity and asks what it means for a self to live stretched across moments while longing for unity."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§8 Time and eternity"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Faith, understanding, and interpretation",
+        "paragraphs": [
+          "Augustine’s philosophy is inseparable from Christian commitments, but it also engages Platonist arguments and classical philosophical problems. His formula of seeking understanding through faith does not mean that reasoning is irrelevant; it places inquiry within a relationship to revelation, community, and scriptural interpretation. In his biblical works he attends to literal and figurative senses while warning against readings that conflict with charity or sound knowledge. Readers should distinguish philosophical arguments, theological premises, and polemical contexts rather than treating them as interchangeable."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Faith and understanding"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The City of God and political history",
+        "paragraphs": [
+          "The City of God responds to the crisis surrounding Rome’s sack in 410 and challenges the claim that Christianity caused imperial decline. Augustine distinguishes two communities by their ultimate loves, not by a simple map of church versus state. The work examines providence, empire, justice, and the limits of political peace. It does not offer a modern secular political theory, and its account of earthly institutions remains shaped by Christian theology. Reading it historically helps separate Augustine’s argument about the meaning of history from later uses of “two cities” as a political slogan.",
+          "The City of God responds to the charge that Christianity caused Rome’s troubles, but its scope is larger than a defense of one religion against another. Augustine distinguishes communities by the loves that orient them and resists identifying any earthly empire with the final good. Political institutions can preserve relative peace and order, yet remain vulnerable to pride, violence, and historical change. This challenges both despair about politics and the hope that a state can realize perfect justice. Its argument emerges through scriptural interpretation and Roman history, which should be read together."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§9 Political philosophy and the City of God"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§9 Political philosophy and the City of God"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "How to approach Augustine",
+        "paragraphs": [
+          "Start with selected books of the Confessions: Books VII–VIII for intellectual and moral change, X for memory, and XI for time. Read those passages with attention to the book’s prayerful literary form and its interpretation of scripture. For a different genre, compare On Free Choice of the Will or selections from The City of God. Augustine’s views developed across a long career, especially in debates about grace and freedom; do not use a passage from one period as if it settled every later position. Choose a translation with notes on Latin terms and historical context."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2 Confessions"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Augustine of Hippo",
+        "href": "https://plato.stanford.edu/entries/augustine/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Augustine, Confessions, trans. E. B. Pusey",
+        "href": "https://www.gutenberg.org/cache/epub/3296/pg3296-images.html",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

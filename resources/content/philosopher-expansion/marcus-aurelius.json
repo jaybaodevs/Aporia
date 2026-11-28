@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "marcus-aurelius",
+  "payload": {
+    "title": "Marcus Aurelius",
+    "lifespan": "121–180 CE",
+    "editorialDepth": "standard",
+    "summary": "Marcus Aurelius’s Meditations is a collection of Greek reflections written by a Roman emperor, not a systematic treatise or a public handbook. Its Stoic prompts return to judgment, mortality, duty, and the interdependence of human beings. The work is best read as a record of self-address whose arguments emerge through repetition and practice.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Marcus_Aurelius%2C_ca._160-80%2C_National_Gallery%2C_Oslo_%2836298034372%29_%28cropped%29.jpg/500px-Marcus_Aurelius%2C_ca._160-80%2C_National_Gallery%2C_Oslo_%2836298034372%29_%28cropped%29.jpg",
+      "alt": "Portrait of Marcus Aurelius, photographed at the National Gallery in Oslo.",
+      "creator": "Richard Mortel",
+      "sourceTitle": "Marcus Aurelius, ca. 160-80, National Gallery, Oslo (36298034372) (cropped).jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "An emperor’s private writing",
+        "paragraphs": [
+          "Marcus Aurelius ruled from 161 to 180 CE, during wars, political pressures, and a devastating epidemic. The Meditations gives no continuous account of those events and rarely identifies the occasion of an entry. Its Greek language and inward address distinguish it from an official political statement. Biographical context can orient a reader, but it cannot establish precisely when or why each note was written."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A notebook rather than a system",
+        "paragraphs": [
+          "The Meditations is organized into twelve books of short reflections, admonitions, and arguments. Repeated themes are not always developed in a single sequence; the text returns to them as a practice of attention. It is therefore misleading to extract a sentence as if it were a complete doctrine. Reading passages beside one another reveals a writer rehearsing principles against distraction, anger, vanity, and fear."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "The Meditations"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Judgment and the impression of events",
+        "paragraphs": [
+          "Marcus repeatedly distinguishes an event from the judgment added to it. This Stoic exercise does not deny pain or claim that every event is harmless; it asks which evaluation is warranted and what response remains within one’s agency. The distinction can interrupt reflexive resentment, but the text also invites scrutiny of whether inward discipline alone can answer unjust or preventable conditions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Stoic ethics"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Nature, change, and mortality",
+        "paragraphs": [
+          "Images of bodily change, fame, and the shortness of life recur throughout the work. Marcus uses mortality to reduce the apparent scale of status and to focus attention on present conduct. His reflections rely on a Stoic view of nature as an interconnected order. Readers need not accept that ancient cosmology to follow the practical question: what deserves care when time and reputation are limited?"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Nature and mortality"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Shared human life and public duty",
+        "paragraphs": [
+          "The Meditations describes people as parts of a larger human community and treats cooperation as natural to rational beings. This language is significant in a work written by an emperor whose decisions affected many lives. The text is not a transparent guide to Roman governance, and its inward exercises should be read beside the political realities of imperial power rather than as a substitute for them."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Social and political philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A careful reading path",
+        "paragraphs": [
+          "Read a short passage, note the problem it addresses, then compare its language with Stoic sources such as Epictetus. Translation choices matter because the work’s compressed Greek can support different emphases. Keep the speaker’s role as emperor in view without assuming that every line is a diary entry about a known event. The book rewards slow return more than linear plot reading."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Books II–IV"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The self as a rational and social being",
+        "paragraphs": [
+          "Marcus’s Stoic exercises ask him to understand himself as part of a rational human community, not as an isolated will. This picture links ethical self-command to duties toward other people: cooperation is natural to human beings, while anger and contempt frustrate that shared life. The argument is especially striking in the private voice of an emperor. His reflections can illuminate the discipline he sought for himself, but they do not establish how consistently imperial policy embodied the ideal. Reading the philosophical claim beside the realities of rule keeps the distinction between aspiration and historical conduct visible."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.2 Social nature and our obligations to others"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Virtue and choices among external things",
+        "paragraphs": [
+          "Stoic ethics says virtue is the only unconditional good, but this does not mean every practical choice is arbitrary. Health, safety, and adequate resources may be preferred because they generally accord with human nature, even though they do not determine whether a person is virtuous. Marcus works within this distinction when deciding how to act amid circumstances he cannot command. It helps explain why the Meditations can value concrete action while refusing to make fortune the measure of a life. The position remains open to criticism: readers may ask whether calling suffering “indifferent” understates the urgent importance of preventing it.",
+          "The distinction between “indifferent” and “unimportant” is crucial here. Health, food, and safety can be naturally preferred without becoming the final measure of a good life. A Stoic can therefore work to protect a community or relieve suffering while denying that success alone makes an action virtuous. Marcus’s repeated reminders about judgment aim to keep action principled amid uncertain results, not to argue that material conditions have no ethical significance."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.1 The deliberative content problem: the good, the bad, and the indifferent"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.1 The deliberative content problem: the good, the bad, and the indifferent"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Attention, assent, and the present moment",
+        "paragraphs": [
+          "Many entries return to the interval between an impression and a judgment. Marcus reminds himself to describe an event plainly before adding that it is insulting, unbearable, or permanent. This resembles Epictetus’s exercise of withholding assent, although the Meditations does not present a systematic manual. Such attention can loosen the grip of a habitual response and make deliberate action possible. It cannot by itself settle what justice demands or remove the consequences of an event. The practical question is not only how to judge a circumstance but also what one should do within it.",
+          "The exercise also depends on attention to language. Marcus often strips a prestigious object or event of its impressive description and names its material components or temporary duration. This rhetorical reduction is meant to interrupt admiration and fear. It is a practice of perspective, but it can become evasive if used to minimize another person’s pain. Read the exercise alongside his insistence on justice and service, which gives the effort to govern judgment a social purpose."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.3 The discipline of judgment"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.3 The discipline of judgment"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Change, mortality, and the scale of fame",
+        "paragraphs": [
+          "Reflections on change and death are not just expressions of pessimism. Marcus uses them to challenge the assumption that reputation, possession, or political success can secure lasting value. If bodies and empires change, he reasons, ethical attention belongs to what can be done now. This argument depends partly on Stoic physics, including a view of the cosmos as ordered and interconnected. Readers can distinguish that ancient cosmology from the practical reasoning built upon it: awareness of impermanence may alter priorities even for someone who rejects the Stoic account of nature."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2.3 The discipline of judgment"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Writing as a repeated exercise",
+        "paragraphs": [
+          "The twelve books of the Meditations do not form a continuous autobiography. Their compressed entries revisit admonitions, arguments, and reminders, often without naming the immediate event that prompted them. The recurring language is part of the method: a reader sees a principle rehearsed rather than merely announced. Since the text gives little secure information about the date of each note, it is safer to discuss its recurring themes than to assign particular passages to a specific battle, illness, or political crisis. \"Private notebook\" describes its address and form, not a guarantee that every line is an unedited diary entry."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §3 Textual questions"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The emperor and the philosophical ideal",
+        "paragraphs": [
+          "Marcus’s position makes his reflections unusually difficult to separate from power. He writes about humility and service while holding authority over an empire, and he urges himself to act for the common good. This contrast does not invalidate the philosophical arguments, but it changes the questions a reader should ask: what did public duty require, who counted within the political community, and how did imperial power shape other people’s lives. The Meditations offers evidence of a ruler’s self-scrutiny, not a full record of policy or a defense of every act carried out during his reign.",
+          "The contrast between the office and the notebook also warns against using private intention as proof of public virtue. Marcus’s writing tells us how he wanted to train his judgment; by itself it cannot establish how subjects experienced his rule. The historical emperor and the philosophical author are connected, but neither can stand in for the other. A thoughtful reading can ask what the ideal of service would require from a ruler and then consult historical work about the policies and institutions of the empire."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2.2 Social nature and our obligations to others"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2.2 Social nature and our obligations to others"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A comparative reading path",
+        "paragraphs": [
+          "A useful reading sequence begins with a few short entries in Book II, then moves to longer reflections across Books IV, VI, and VII. Compare Marcus’s language about impressions and social duty with Epictetus’s Discourses, which makes the training and its teaching context more explicit. Readers new to Stoicism can keep a simple distinction in view: what is the event, what judgment has been added, and what response serves justice? Translators differ in how they render technical terms and compressed Greek. Consult the edition’s notes rather than assuming a familiar English phrase has one settled meaning.",
+          "When comparing translations, note where an English rendering expands a compact Greek thought into a polished aphorism. Some modern editions reorganize or punctuate the text for readability, while the underlying work remains a collection of entries. Reading a few entries aloud and identifying repeated terms?nature, reason, community, impression, and present action?helps keep the book’s philosophical vocabulary visible. The aim is not to extract a daily quote but to see how a repeated exercise changes emphasis across the twelve books."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2.3 The discipline of judgment"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works; §2.3 The discipline of judgment"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Marcus Aurelius",
+        "href": "https://plato.stanford.edu/entries/marcus-aurelius/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Marcus Aurelius, Meditations, trans. George Long",
+        "href": "https://www.gutenberg.org/files/15877/15877-h/15877-h.htm",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

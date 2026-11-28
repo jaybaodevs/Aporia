@@ -1,0 +1,564 @@
+{
+  "kind": "philosopher",
+  "slug": "plato",
+  "payload": {
+    "title": "Plato",
+    "lifespan": "c. 428/427–348/347 BCE",
+    "editorialDepth": "comprehensive",
+    "summary": "Plato made philosophy a literary encounter as well as an inquiry into knowledge, justice, education, love, and political life. His dialogues stage arguments through characters and settings, often leaving readers with unresolved questions rather than a single system. The familiar theory of Forms is central to many interpretations, but Plato's works also test its limits and invite disagreement about what he himself believed.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Herma_of_Plato_-_0049MC.jpg/500px-Herma_of_Plato_-_0049MC.jpg",
+      "alt": "A Roman-era herm bust traditionally identified as Plato, in the Capitoline Museums.",
+      "creator": "Ricardo André Frantz / Tetraktys",
+      "sourceTitle": "Herma of Plato - 0049MC.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "sections": [
+      {
+        "heading": "Athenian writer and founder of the Academy",
+        "paragraphs": [
+          "Plato was an Athenian citizen whose life spanned the Peloponnesian War, the defeat of Athens, and periods of political upheaval. He was connected to Socrates, who was tried and executed in 399 BCE, and later founded a philosophical school in Athens known as the Academy. Biographical details beyond the broad outline are less secure than the dialogue corpus: ancient reports mix historical information with later traditions, and claims about his political travels should be handled cautiously.",
+          "Plato's surviving works are overwhelmingly dialogues. Their speakers include Socrates, visiting experts, citizens, and unnamed figures, and their arguments unfold in houses, gymnasia, courtrooms, and other social settings. The form matters: a claim spoken by Socrates is not automatically a transparent statement of Plato's private doctrine. Yet it would also be too simple to say that Plato communicates nothing through his characters. He is the author arranging the conversation, its tensions, and the reader's path through it."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§1"
+            },
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§1"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§3; §6"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Why dialogue is a philosophical form",
+        "paragraphs": [
+          "A Platonic dialogue asks readers to follow not only what is said but who says it, in what circumstances, and in response to which challenge. Socrates may question an interlocutor's definition, expose a contradiction, or shift from criticism into a more constructive argument. Other dialogues give leading roles to an Eleatic visitor, Timaeus, or an Athenian stranger. The changes in voice make the corpus difficult to reduce to a textbook of conclusions, and the dramatic frame can shape what an argument means.",
+          "The Apology is an exception to the usual dialogue format: it presents a defense speech attributed to Socrates at his trial. Plato's letters were transmitted with the works, but their authenticity is disputed and most are not accepted as securely his. This matters for biography and interpretation. The dialogues are the primary evidence for Plato's thought, yet they are carefully crafted literary works; readers should distinguish the propositions a character advances from the broader effects of the composition."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§3; §6"
+            },
+            {
+              "sourceId": "iep-plato",
+              "locator": "Dialogue form"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§3; §6"
+            },
+            {
+              "sourceId": "plato-apology",
+              "locator": "17a–42a"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Forms and the question of what is real",
+        "paragraphs": [
+          "In several dialogues Plato distinguishes many changing things that are called beautiful, equal, or just from what beauty, equality, or justice is. The stable objects often called Forms are proposed as what makes knowledge and definition possible: individual examples vary, while inquiry seeks what they share. The Republic connects the Form of the Good with intelligibility and understanding, using images of the sun and the divided line. These arguments ask whether the objects of knowledge must be more stable than the things we perceive through the senses.",
+          "The dialogues do not deliver one uncontested theory. The Parmenides subjects the Forms to difficult objections, while the Republic presents the Good as hard to know and not simply another object alongside the others. The term 'theory of Forms' is a useful scholarly shorthand, but it can conceal variation across works and the open questions Plato leaves. Readers debate whether Forms are separate entities, explanatory standards, or something more complex, and how far Plato's arguments commit him to any one account."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§1"
+            },
+            {
+              "sourceId": "plato-republic",
+              "locator": "Books V–VII, 476a–534e"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§2"
+            },
+            {
+              "sourceId": "iep-plato",
+              "locator": "Forms"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Knowledge, learning, and the cave",
+        "paragraphs": [
+          "Plato repeatedly asks what separates knowledge from opinion and whether education changes how a person sees. In the Republic's cave image, prisoners take shadows for the whole of reality; education turns the soul toward what can be understood and eventually toward the Good. The image is not simply a claim that everyday perception is worthless. It dramatizes the effort and disorientation involved in learning, and raises the political question of what a person who has come to understand should owe the community.",
+          "The Meno explores learning through Socrates' questioning of a young enslaved boy and introduces recollection as one response to the puzzle of inquiry: how can we search for what we do not know? The dialogue stages this as an argument, not as an empirical account of memory. Read beside the Republic and Theaetetus, it shows that Plato's epistemology is exploratory. The dialogues test hypotheses about knowledge, perception, and education instead of presenting a settled modern theory of cognition."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-republic",
+              "locator": "Book VII, 514a–521b"
+            },
+            {
+              "sourceId": "sep-plato",
+              "locator": "§1"
+            }
+          ],
+          [
+            {
+              "sourceId": "plato-meno",
+              "locator": "80d–86c"
+            },
+            {
+              "sourceId": "iep-plato",
+              "locator": "Knowledge and recollection"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The soul, virtue, and the good life",
+        "paragraphs": [
+          "Plato connects ethical life with the order of the soul. In the Republic, Socrates argues that justice in a person resembles justice in the city: reason, spirit, and appetite must be ordered rather than each pursuing control. The analogy helps explain why injustice can damage its agent even when it brings power or wealth. It also exposes a political and psychological model that readers can question: the dialogue's division of the soul is an argument under examination, not a clinical description accepted by all philosophers.",
+          "In the Phaedo, the characters offer arguments for the soul's survival after death; in the Republic, the account of the soul supports a broader argument about education and political rule. These positions are influential but contested, including among Plato's own interpreters. The Phaedo's afterlife arguments do not establish that every Platonic dialogue depends on the same picture of the soul. Plato repeatedly links moral formation to knowledge of the good, while leaving difficult questions about how a person acquires such knowledge and whether it reliably governs action."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-republic",
+              "locator": "Books II–IV, 368c–445e"
+            },
+            {
+              "sourceId": "sep-plato",
+              "locator": "§1"
+            }
+          ],
+          [
+            {
+              "sourceId": "plato-phaedo",
+              "locator": "63e–107b"
+            },
+            {
+              "sourceId": "sep-plato",
+              "locator": "§2"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Love, beauty, and the Symposium",
+        "paragraphs": [
+          "The Symposium is a sequence of speeches delivered at a drinking party, each offering a different account of Eros. Socrates recounts what he says he learned from Diotima: desire can begin with attraction to one body and be educated toward beauty in souls, practices, laws, kinds of knowledge, and finally Beauty itself. The ascent gives the dialogue a powerful account of philosophical desire, but it arrives through a chain of speakers and reports. Its literary framing should remain part of the interpretation.",
+          "The dialogue does not treat love as a single, uncomplicated force. Aristophanes offers a comic myth of divided human beings seeking reunion; Agathon praises Eros in polished rhetoric; Socrates examines the assumptions in that praise. The differences help readers consider whether love is possession, lack, creation, education, or a movement toward value. Later readers have also debated the gendered and social assumptions of the banquet. Reading the speeches together is more revealing than extracting one famous line as Plato's complete view."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-symposium",
+              "locator": "201d–212c"
+            },
+            {
+              "sourceId": "sep-plato",
+              "locator": "§3"
+            }
+          ],
+          [
+            {
+              "sourceId": "plato-symposium",
+              "locator": "178a–212c"
+            },
+            {
+              "sourceId": "iep-plato",
+              "locator": "Symposium"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Justice and political education",
+        "paragraphs": [
+          "The Republic asks whether justice is good for its own sake by building a city in speech and then comparing its organization with the soul. Its account of philosopher-rulers rests on an educational argument: those who understand the Good are presented as best able to govern, even if they would rather contemplate than rule. The proposal is deliberately demanding and has generated enduring criticism concerning hierarchy, coercion, censorship, and the authority granted to an educated elite.",
+          "Plato's political thought is not exhausted by the Republic. The Laws offers a more detailed legislative framework for a city whose rulers are not depicted as philosophers in the same way. Scholars debate whether this difference marks a change in Plato's views, a difference in genre and purpose, or both. The contrast warns against presenting Plato as either a simple defender of authoritarian rule or a modern democrat. His dialogues investigate political arrangements and their costs, and their tensions are part of the philosophical material."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-republic",
+              "locator": "Books V–VII, 473c–540c"
+            },
+            {
+              "sourceId": "sep-plato",
+              "locator": "§10"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§10"
+            },
+            {
+              "sourceId": "iep-plato",
+              "locator": "Politics"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Major works and how to approach them",
+        "paragraphs": [
+          "The Apology, Crito, and Phaedo are often read together because they frame Socrates' trial, prison, and death, though their dramatic and philosophical aims differ. The Republic offers a broad inquiry into justice, education, knowledge, and political order. The Symposium explores love through competing speeches, while the Meno moves from a question about virtue to a puzzle about learning. These works provide useful starting points because they show the range of Plato's form and subject matter.",
+          "There is no need to begin by memorizing a list of doctrines. Track the question each dialogue asks, the commitments each speaker makes, the objections that follow, and the point at which the conversation ends. Translation matters too: the Library's Jowett versions are historically influential nineteenth-century English renderings, not neutral replacements for the Greek or modern translations. Where the dialogue leaves a puzzle open, that incompleteness can be an invitation to continue the inquiry rather than a defect to conceal."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§3; §2"
+            },
+            {
+              "sourceId": "plato-republic",
+              "locator": "Books I–X"
+            }
+          ],
+          [
+            {
+              "sourceId": "iep-plato",
+              "locator": "Overview"
+            },
+            {
+              "sourceId": "sep-plato",
+              "locator": "§2; §6"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Criticism, scholarly debates, and legacy",
+        "paragraphs": [
+          "Plato's writing has supported sharply different interpretations. Some readers reconstruct a systematic metaphysics from recurring claims about Forms and the soul; others emphasize the dialogues' dramatic independence, unresolved puzzles, and resistance to authorial certainty. Debates also concern chronology: scholars use stylistic evidence, cross-reference, and other clues to group works, but the exact sequence and its relation to Plato's intellectual development are not settled in every case.",
+          "Plato shaped later philosophy across Greek, Islamic, Jewish, Christian, and modern intellectual histories, but his reception has often involved selective adaptation. The Republic's political hierarchy, the Forms, and the soul have each been embraced and criticized in very different frameworks. Calling Plato the inventor of philosophy risks making one tradition stand for the whole subject; it is more accurate to describe his exceptional influence within the Athenian and Mediterranean history represented by these texts."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§2; §6; §10"
+            },
+            {
+              "sourceId": "iep-plato",
+              "locator": "Overview"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§1; §10"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Recollection and the possibility of learning",
+        "paragraphs": [
+          "The Meno turns a practical question—whether virtue can be taught—into a puzzle about inquiry. If a learner already knows what they are looking for, asking seems unnecessary; if they do not know it at all, how will they recognize an answer? Socrates responds with the account of recollection and guides a boy through a geometrical problem. The scene is an argument about how questioning can awaken understanding, but it is also a dramatic construction whose claims about prenatal knowledge should not be detached from the dialogue's larger exploratory form.",
+          "The episode does not settle what learning is in every Platonic dialogue. In the Theaetetus, Socrates and his interlocutors examine definitions of knowledge and end without a final account. That contrast matters: Plato uses different conversations to test the relation between perception, true belief, explanation, and knowledge. A reader should not treat the Meno's recollection argument as an uncontested doctrine that makes education unnecessary; the dialogue itself presents inquiry as demanding work, and the teacher's questions shape what becomes visible to the learner."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-meno",
+              "locator": "80d–86c"
+            },
+            {
+              "sourceId": "sep-plato",
+              "locator": "§1–2"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§2"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The soul and justice in the Republic",
+        "paragraphs": [
+          "In Republic IV, Socrates and his interlocutors distinguish parts of the soul to explain conflict within a person. Appetite seeks bodily satisfaction and material goods; spirit is associated with anger, honor, and resistance; reason deliberates about the whole. The picture is not simply a claim that people contain three independent agents. It provides a model for asking how internal conflict arises and how a well-ordered person can act when immediate desire pulls against considered judgment.",
+          "The analogy between city and soul lets the dialogue explore justice at two scales. In the city, different groups perform different functions under a proposed order; in the person, justice is associated with the parts of the soul doing their proper work in a rationally governed whole. The analogy is powerful but contested: readers may question whether the political arrangement genuinely explains individual virtue, or imports a hierarchical social model into psychology. Plato's argument invites both philosophical use and scrutiny of its political implications."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-republic",
+              "locator": "Book IV, 436a–441c"
+            },
+            {
+              "sourceId": "sep-plato",
+              "locator": "§1"
+            }
+          ],
+          [
+            {
+              "sourceId": "plato-republic",
+              "locator": "Book IV, 427d–445e"
+            },
+            {
+              "sourceId": "sep-plato",
+              "locator": "§1; §10"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Education, the Good, and political rule",
+        "paragraphs": [
+          "The Republic's image of the cave dramatizes education as a difficult reorientation rather than the filling of an empty mind. Prisoners mistake shadows for the whole of reality; a freed prisoner must turn toward what is more intelligible and eventually toward the Good, represented by the sun. The return to the cave is not a triumphant escape from politics: those who understand more are expected to return to shared civic life, even when doing so is uncomfortable. The image connects epistemology, moral education, and political responsibility.",
+          "The proposal that philosophers should rule is developed within this argument about knowledge and the Good. Plato asks whether those who understand justice can govern better than people motivated only by wealth or honor. The proposal is not a simple endorsement of any historical ruler claiming philosophical wisdom. The dialogue defines demanding educational and ethical conditions, and it raises enduring questions about expertise, accountability, coercion, and who decides what counts as knowledge of the good. Reading the proposal critically requires attending to both its argument and the political hierarchy it imagines."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-republic",
+              "locator": "Books VI–VII, 505a–521b"
+            },
+            {
+              "sourceId": "sep-plato",
+              "locator": "§1"
+            }
+          ],
+          [
+            {
+              "sourceId": "plato-republic",
+              "locator": "473c–e; Books VI–VII"
+            },
+            {
+              "sourceId": "sep-plato",
+              "locator": "§10"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Plato's chronology and changing arguments",
+        "paragraphs": [
+          "Readers often group dialogues as early, middle, and late, and use these groups to describe changes in Plato's treatment of Socrates, Forms, knowledge, and politics. The labels can be useful orientation, but the chronology is reconstructed from evidence such as style and thematic relationships; it is not a complete record of when each dialogue was composed. Some works are difficult to place, and a neat progression from one settled phase to another can oversimplify how questions recur across the corpus.",
+          "The Parmenides makes this caution especially important. A character identified as Parmenides raises objections to the account of Forms, including how particulars participate in them and whether Forms generate further puzzles. Readers disagree about whether this is a self-critique, a training exercise in argument, or both. Plato's willingness to put difficulties onstage is part of the philosophical value of the dialogues: a doctrine should be understood together with the objections that threaten it, not presented as a finished formula stripped of its challenges."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§8; §11"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-plato",
+              "locator": "§2; §9"
+            }
+          ]
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "c. 428/427 BCE",
+        "datePrecision": "approximate",
+        "description": "Approximate birth date commonly assigned to Plato; ancient biographical details are not equally secure.",
+        "citations": [
+          {
+            "sourceId": "sep-plato",
+            "locator": "§1"
+          }
+        ]
+      },
+      {
+        "date": "399 BCE",
+        "datePrecision": "exact",
+        "description": "Socrates is tried and executed in Athens; Plato's writings repeatedly return to this event and its philosophical significance.",
+        "citations": [
+          {
+            "sourceId": "sep-socrates",
+            "locator": "§1"
+          },
+          {
+            "sourceId": "plato-apology",
+            "locator": "17a–42a"
+          }
+        ]
+      },
+      {
+        "date": "c. 387 BCE",
+        "datePrecision": "approximate",
+        "description": "Traditional date associated with Plato's founding of the Academy; the school became an important center of philosophical study.",
+        "citations": [
+          {
+            "sourceId": "sep-plato",
+            "locator": "§1"
+          }
+        ]
+      },
+      {
+        "date": "348/347 BCE",
+        "datePrecision": "range",
+        "description": "Approximate date of Plato's death in Athens.",
+        "citations": [
+          {
+            "sourceId": "sep-plato",
+            "locator": "§1"
+          }
+        ]
+      }
+    ],
+    "readingGuide": [
+      {
+        "audience": "new-to-philosophy",
+        "title": "Apology",
+        "reason": "A concise dialogue about public duty, wisdom, and why Socrates continues to question the Athenians.",
+        "workSlug": "apology"
+      },
+      {
+        "audience": "new-to-philosopher",
+        "title": "The Republic",
+        "reason": "Follow one sustained inquiry from justice in a person to education, knowledge, and political rule.",
+        "workSlug": "republic"
+      },
+      {
+        "audience": "deeper-study",
+        "title": "Phaedo",
+        "reason": "Read it as a dramatic argument about the soul and death, then compare its claims with the questions and objections raised elsewhere in the dialogues.",
+        "proposed": true
+      }
+    ],
+    "relationships": [
+      {
+        "targetKind": "work",
+        "targetSlug": "apology",
+        "targetTitle": "Apology",
+        "type": "authored",
+        "note": "The dialogue is Plato's literary presentation of Socrates' defense; authorship of the text and the historical speaker are distinct questions.",
+        "citations": [
+          {
+            "sourceId": "sep-plato",
+            "locator": "§3"
+          },
+          {
+            "sourceId": "plato-apology",
+            "locator": "17a–42a"
+          }
+        ]
+      },
+      {
+        "targetKind": "work",
+        "targetSlug": "republic",
+        "targetTitle": "The Republic",
+        "type": "authored",
+        "note": "The dialogue stages arguments about justice, education, knowledge, and the city through Socrates and his interlocutors.",
+        "citations": [
+          {
+            "sourceId": "sep-plato",
+            "locator": "§1; §10"
+          }
+        ]
+      },
+      {
+        "targetKind": "work",
+        "targetSlug": "symposium",
+        "targetTitle": "Symposium",
+        "type": "authored",
+        "note": "The dialogue examines Eros through a series of speeches and a narrated account of Diotima's teaching.",
+        "citations": [
+          {
+            "sourceId": "sep-plato",
+            "locator": "§3"
+          },
+          {
+            "sourceId": "plato-symposium",
+            "locator": "172a–223d"
+          }
+        ]
+      },
+      {
+        "targetKind": "idea",
+        "targetSlug": "platonic-forms",
+        "targetTitle": "Platonic Forms",
+        "type": "developed",
+        "note": "Several dialogues develop and question accounts of stable objects of knowledge; the collection does not present one uncontested formula.",
+        "citations": [
+          {
+            "sourceId": "sep-plato",
+            "locator": "§1–2"
+          },
+          {
+            "sourceId": "iep-plato",
+            "locator": "Forms"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "sep-plato",
+        "label": "Stanford Encyclopedia of Philosophy: Plato",
+        "href": "https://plato.stanford.edu/entries/plato/",
+        "bibliography": "Richard Kraut, 'Plato,' The Stanford Encyclopedia of Philosophy, Winter 2026 Edition forthcoming."
+      },
+      {
+        "id": "iep-plato",
+        "label": "Internet Encyclopedia of Philosophy: Plato",
+        "href": "https://iep.utm.edu/plato/",
+        "bibliography": "‘Plato,’ Internet Encyclopedia of Philosophy."
+      },
+      {
+        "id": "plato-apology",
+        "label": "Plato: Apology",
+        "href": "https://classics.mit.edu/Plato/apology.html",
+        "bibliography": "Plato, Apology, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "plato-republic",
+        "label": "Plato: Republic",
+        "href": "https://classics.mit.edu/Plato/republic.html",
+        "bibliography": "Plato, Republic, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "plato-symposium",
+        "label": "Plato: Symposium",
+        "href": "https://classics.mit.edu/Plato/symposium.html",
+        "bibliography": "Plato, Symposium, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "plato-meno",
+        "label": "Plato: Meno",
+        "href": "https://classics.mit.edu/Plato/meno.html",
+        "bibliography": "Plato, Meno, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "plato-phaedo",
+        "label": "Plato: Phaedo",
+        "href": "https://classics.mit.edu/Plato/phaedo.html",
+        "bibliography": "Plato, Phaedo, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "sep-socrates",
+        "label": "Stanford Encyclopedia of Philosophy: Socrates",
+        "href": "https://plato.stanford.edu/entries/socrates/",
+        "bibliography": "Debra Nails, ‘Socrates,’ The Stanford Encyclopedia of Philosophy, substantive revision 2022."
+      }
+    ]
+  }
+}

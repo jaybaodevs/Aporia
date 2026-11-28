@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "xunzi",
+  "payload": {
+    "title": "Xunzi",
+    "lifespan": "c. 310–c. 235 BCE",
+    "editorialDepth": "standard",
+    "summary": "Xunzi argues that ethical life depends on deliberate learning, ritual, and institutions because untrained desires can lead to conflict. His claim that human nature is bad is not a declaration that people are irredeemable; it contrasts spontaneous impulses with the cultivated order of virtue. The Xunzi is a composite text preserving a wide-ranging philosophical project.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Portrait_of_Xun_Zi.jpg",
+      "alt": "Traditional portrait of the Chinese philosopher Xunzi.",
+      "creator": "Artist not identified on the Commons file page",
+      "sourceTitle": "Portrait of Xun Zi.jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "A Warring States thinker",
+        "paragraphs": [
+          "Xunzi lived during the third century BCE and is associated with the late Warring States intellectual world. Details of his life are drawn from later historical accounts and should be treated with appropriate caution. The text named for him includes essays on education, ritual, language, politics, and human nature, and likely reflects a textual history beyond one moment of composition."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "“Human nature is bad”",
+        "paragraphs": [
+          "Xunzi’s provocative thesis contrasts untrained desires with the conduct of an ethical person. Left to immediate impulses, people compete for goods and can fall into disorder; moral norms do not simply emerge fully formed from nature. This does not mean human beings cannot become good. It means goodness is achieved through learning, effort, and practices developed by earlier sages."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Human nature"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ritual and deliberate transformation",
+        "paragraphs": [
+          "Ritual (li) organizes conduct, desire, mourning, and social relationships. For Xunzi, ritual does not merely suppress nature: it channels needs into forms that can be shared and sustained. Musical and ceremonial practices can educate feeling as well as behavior. His account asks how traditions make ethical action possible, while inviting scrutiny of who defines the norms and whose interests they serve."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Ritual and transformation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Teachers, texts, and accumulated learning",
+        "paragraphs": [
+          "Xunzi treats study and teachers as indispensable because an individual cannot invent ethical understanding alone. Learning involves repeated practice and comparison with models, not passive memorization. The image of a rough material transformed through craft expresses how deliberate work changes capacities. This view provides a sharp contrast with Mencius’s account of moral sprouts, though both stress cultivation."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Learning"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Language and correct distinctions",
+        "paragraphs": [
+          "Several essays examine names, categories, and the social need to distinguish things accurately. Xunzi argues that names are established conventions, but conventions can be correct or mistaken in their use. Public order depends partly on stable communication. His interest in language connects philosophical analysis with political authority: leaders and communities need shared terms to coordinate judgment and action."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Language and politics"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Xunzi alongside Mencius",
+        "paragraphs": [
+          "Read “Human Nature Is Bad” with the Mencius’s discussion of moral sprouts to see the disagreement rather than reducing either thinker to a slogan. The surviving Xunzi includes different themes and textual layers; not every argument should be folded into one thesis. A careful reading tracks how ritual, learning, and political institutions answer the problem Xunzi identifies."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "chapters 1, 9, 19, 23"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A philosopher in the Warring States debates",
+        "paragraphs": [
+          "Xunzi, or Xun Kuang, lived in the late Warring States period, when competing schools offered rulers accounts of order and reform. The surviving Xunzi is a collection associated with his teaching, edited and transmitted after his lifetime. Its chapters cover ethical cultivation, ritual, language, government, and argument with other thinkers. The text is more systematic in some places than the Analects, yet it should not be treated as a single modern textbook. Its arguments arise from a contested intellectual setting and engage positions that it sometimes presents polemically."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What Xunzi means by bad human nature",
+        "paragraphs": [
+          "Xunzi’s claim that human nature is bad is often misunderstood as saying that people are inherently wicked and incapable of improvement. He uses “nature” for spontaneous desires and dispositions present without deliberate learning. If people follow these impulses without reflection, competition and disorder can result. The claim is therefore paired with a strong account of human capacity for conscious effort, learning, and transformation. Xunzi and Mencius also use the term “nature” differently. Understanding that difference makes their disagreement sharper and more illuminating than a simple opposition between cynical and optimistic views."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Human nature and deliberate effort"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Deliberate effort and the possibility of change",
+        "paragraphs": [
+          "Wei, often translated as deliberate effort or conscious activity, names the practices through which people can change their conduct. Learning does not merely uncover a virtue already complete within; it forms capacities through teachers, texts, reflection, and repeated action. Xunzi’s analogy of crooked wood needing shaping captures the work involved, but it should not be read as denying that people can act and learn. The transformation depends on both method and agency: a person must undertake the work, and the tradition must provide standards worth following."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Human nature and deliberate effort"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Ritual as a structure for desire",
+        "paragraphs": [
+          "Ritual, li, gives forms to relationships, distributions, mourning, and public conduct. Xunzi argues that sages developed ritual because desires without boundaries can produce conflict over limited goods. Yet ritual is more than a convenient social convention: it trains emotion, teaches distinctions, and allows people to express grief or respect without being overwhelmed by them. This account sees culture as a human achievement that answers recurring needs. It also raises a political question about who defines the legitimate rituals and how inherited standards should be judged.",
+          "Xunzi treats ritual as a human creation that channels desires and distributes goods through shared forms. The point is not to erase emotion but to give it an order that allows people to live together. Ceremonies of mourning, for example, shape grief into conduct that recognizes relationships and loss. Ritual is both ethical education and social institution. Readers can ask how a practice becomes legitimate: is its value inherited, reasoned, or demonstrated through consequences—Xunzi connects the work of sages with the continuing effort of learners and communities."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Modes of moral self-cultivation: ritual and music"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Modes of moral self-cultivation: ritual and music"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Music, emotion, and shared life",
+        "paragraphs": [
+          "Xunzi treats music as a companion to ritual because it organizes expression and shapes collective feeling. He argues against the idea that music is merely wasteful display: properly formed music can foster harmony and give emotions a social language. The point is not that all music is morally beneficial, but that cultural practices can channel impulses rather than simply suppress them. This view makes aesthetic education part of moral and political life. It also reveals a contrast with accounts that treat reason as separate from emotion: for Xunzi, institutions and arts help educate both.",
+          "Xunzi’s discussion of music presents shared sound as capable of organizing emotion and expressing social relations. Music can support harmony when shaped by thoughtful standards, but it can also inflame disorder when detached from judgment. The argument extends his interest in how practices form people rather than merely reflect an inner nature already complete. It gives a more complex account of cultivation than rules alone. Read the music chapter beside his treatment of ritual to see how movement, sound, and repeated participation can educate affect as well as behavior."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Modes of moral self-cultivation: ritual and music"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 Modes of moral self-cultivation: ritual and music"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Names, language, and order",
+        "paragraphs": [
+          "Xunzi’s discussions of names and disputation address how communities stabilize distinctions through language. Correct naming matters because shared terms support coordinated judgment and government. His interest is not only technical semantics; it concerns how confusion and manipulation can damage public order. This makes language part of political philosophy. At the same time, the standards of correct naming are tied to social institutions and inherited practice, which invites questions about authority: who sets the standards, and how can they be revised when a ruler or tradition uses language unjustly?"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Language and disputation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Government, learning, and the ruler",
+        "paragraphs": [
+          "Xunzi places substantial responsibility on rulers and advisers. A well-governed state requires more than resources or force; it needs capable leadership shaped by learning and ritual standards. He argues that government can organize desire, distribute roles, and encourage conduct that supports common life. This perspective is not a defense of any hierarchy simply because it exists. Xunzi evaluates rulers by whether their conduct follows the standards he considers morally sound. His political writing also reflects the limits of its historical world, including its assumptions about rank and social distinction."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Political philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading path and its debates",
+        "paragraphs": [
+          "Read “Human Nature Is Bad” (chapter 23) alongside chapters on ritual and music, rather than treating the famous thesis as the whole philosophy. Then compare his account with Mencius’s sprout metaphor and ask what each thinker counts as \"nature,\" what cultivation does, and what institutions are needed. Translation matters for xing, wei, li, and the different senses of \"bad.\" The text’s arguments deserve study on their own terms while also inviting criticism of its hierarchy and its confidence in inherited sage standards. Its legacy includes later debates in Confucian philosophy, not a single uncontested orthodoxy."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Human nature and deliberate effort; §3 Modes of moral self-cultivation"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Xunzi",
+        "href": "https://plato.stanford.edu/archives/sum2024/entries/xunzi/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Chinese Text Project: Xunzi",
+        "href": "https://ctext.org/xunzi",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

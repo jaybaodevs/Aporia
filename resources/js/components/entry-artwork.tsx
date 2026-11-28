@@ -3,7 +3,7 @@ import type { EntryArtwork } from '../content/artwork';
 
 type EntryArtworkProps = {
   artwork: EntryArtwork;
-  placement?: 'list' | 'reading';
+  placement?: 'list' | 'reading' | 'profile';
 };
 
 function commonsFileHref(sourceTitle: string) {
@@ -33,7 +33,8 @@ export default function EntryArtwork({ artwork, placement = 'list' }: EntryArtwo
           alt={artwork.alt}
           width="640"
           height="800"
-          loading="lazy"
+          loading={placement === 'profile' ? 'eager' : 'lazy'}
+          fetchPriority={placement === 'profile' ? 'high' : undefined}
           decoding="async"
           referrerPolicy="no-referrer"
           onError={() => setFailed(true)}
@@ -43,6 +44,7 @@ export default function EntryArtwork({ artwork, placement = 'list' }: EntryArtwo
         {artwork.kind === 'portrait' ? (
           <>
             <span>{artwork.creator}</span>
+            {placement === 'profile' && <span>{artwork.sourceTitle}</span>}
             <span aria-hidden="true">·</span>
             <a
               href={commonsFileHref(artwork.sourceTitle)}

@@ -7,22 +7,38 @@ import replace from '@rollup/plugin-replace';
 import { rollup } from 'rollup';
 import { loadPublishedContent } from './published-content.mjs';
 import { resolveBuildContentSource } from './build-content-source.mjs';
+import { createLocalProfileOverride } from './local-profile-override.mjs';
 
 const projectRoot = resolve();
-const outputDirectory = resolve(projectRoot, 'dist');
+const localPreviewEnabled = process.env.APORIA_LOCAL_PROFILE_OVERRIDE === '1';
+const outputDirectory = resolve(projectRoot, process.env.APORIA_BUILD_OUTPUT_DIR ?? 'dist');
 if (outputDirectory === projectRoot || !outputDirectory.startsWith(projectRoot + sep)) {
   throw new Error('Refusing to clean outside the project directory.');
 }
 const contentSource = resolveBuildContentSource(process.env);
+if (localPreviewEnabled && (contentSource !== 'static' || outputDirectory !== resolve(projectRoot, '.local-preview/dist'))) {
+  throw new Error('Local profile override requires static content and the isolated .local-preview/dist output directory.');
+}
 const publishedContent = contentSource === 'supabase'
   ? await loadPublishedContent({
     url: process.env.APORIA_SUPABASE_URL,
     publishableKey: process.env.APORIA_SUPABASE_PUBLISHABLE_KEY,
   })
   : null;
+let localProfileOverride = null;
+if (localPreviewEnabled) {
+  const profilePath = resolve(projectRoot, process.env.APORIA_LOCAL_PROFILE_PATH ?? '');
+  if (!profilePath.startsWith(projectRoot + sep)) throw new Error('Local profile source must be inside the project directory.');
+  const record = JSON.parse(await readFile(profilePath, 'utf8'));
+  localProfileOverride = createLocalProfileOverride(record);
+  const { validateContentPayload } = await import('../.build/resources/js/content/admin-content.js');
+  const issues = validateContentPayload('philosopher', localProfileOverride.slug, record.payload);
+  if (issues.length) throw new Error('Local preview draft validation failed: ' + issues.map(({ code }) => code).join(', '));
+}
 await rm(outputDirectory, { recursive: true, force: true });
 const assetDirectory = resolve(outputDirectory, 'assets');
 await mkdir(assetDirectory, { recursive: true });
+await copyFile('resources/js/content/citation-presentation.mjs', '.build/resources/js/content/citation-presentation.mjs');
 
 const browserBundle = await rollup({
   input: resolve('.build/src/main.js'),
@@ -32,6 +48,7 @@ const browserBundle = await rollup({
       __APORIA_SUPABASE_URL__: JSON.stringify(process.env.APORIA_SUPABASE_URL ?? ''),
       __APORIA_SUPABASE_PUBLISHABLE_KEY__: JSON.stringify(process.env.APORIA_SUPABASE_PUBLISHABLE_KEY ?? ''),
       __APORIA_PUBLISHED_CONTENT__: JSON.stringify(publishedContent),
+      __APORIA_LOCAL_PROFILE_OVERRIDE__: JSON.stringify(localProfileOverride),
       preventAssignment: true,
     }),
     nodeResolve({ browser: true }),
@@ -53,7 +70,11 @@ const rendererBundle = await rollup({
   input: resolve('.build/src/render-pages.js'),
   external: ['react', 'react-dom/server', 'react/jsx-runtime', '@supabase/supabase-js'],
   plugins: [
-    replace({ __APORIA_PUBLISHED_CONTENT__: JSON.stringify(publishedContent), preventAssignment: true }),
+    replace({
+      __APORIA_PUBLISHED_CONTENT__: JSON.stringify(publishedContent),
+      __APORIA_LOCAL_PROFILE_OVERRIDE__: JSON.stringify(localProfileOverride),
+      preventAssignment: true,
+    }),
     nodeResolve({ browser: false }),
     commonjs(),
   ],

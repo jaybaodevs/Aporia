@@ -48,7 +48,10 @@ export function philosopherSearchText(entry: PhilosopherEntry): string {
     entry.title,
     entry.lifespan,
     entry.summary,
-    ...entry.sections.flatMap((section) => [section.heading, ...section.paragraphs]),
+    ...entry.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...(section.subsections ?? []).flatMap((subsection) => [subsection.heading, ...subsection.paragraphs])]),
+    ...(entry.timeline ?? []).flatMap((event) => [event.date, event.description]),
+    ...(entry.readingGuide ?? []).flatMap((recommendation) => [recommendation.title, recommendation.reason]),
+    ...(entry.relationships ?? []).flatMap((relationship) => [relationship.targetTitle, relationship.type, relationship.note]),
     ...entry.sources.map((source) => source.label),
   ].join(' ').toLocaleLowerCase();
 }

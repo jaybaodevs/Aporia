@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "w-e-b-du-bois",
+  "payload": {
+    "title": "W. E. B. Du Bois",
+    "lifespan": "1868–1963",
+    "editorialDepth": "standard",
+    "summary": "W. E. B. Du Bois was a sociologist, historian, activist, and theorist whose work analyzes race, democratic life, labor, and the conditions of freedom. Concepts such as double consciousness connect personal experience with social structure. His scholarship and political thought developed over a long life and should be read alongside the Black intellectual traditions and movements with which he engaged.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Du_Bois%2C_W._E._B.%2C_Boston_1907_summer..jpg/500px-Du_Bois%2C_W._E._B.%2C_Boston_1907_summer..jpg",
+      "alt": "Photograph of W. E. B. Du Bois in Boston in 1907.",
+      "creator": "Photographer not identified on the Commons file page",
+      "sourceTitle": "Du Bois, W. E. B., Boston 1907 summer..jpg",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "Scholarship and political life",
+        "paragraphs": [
+          "Du Bois was born in Great Barrington, Massachusetts, in 1868 and became the first Black American to earn a Harvard doctorate. He taught, researched, organized, edited, and wrote across genres. His career moved through changing political positions and institutions; it should not be reduced to one early book or treated as a simple progression toward a single final doctrine."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The color line and the problem of the twentieth century",
+        "paragraphs": [
+          "The Souls of Black Folk frames the color line as a defining problem of modern society. Du Bois connects racial hierarchy to law, labor, education, and political power rather than treating prejudice as only a private attitude. The phrase became influential, but its argument is grounded in the specific conditions of post-Reconstruction America."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Race and history"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Double consciousness and the veil",
+        "paragraphs": [
+          "Double consciousness describes the tension of seeing oneself through one’s own perspective and through a society that devalues Black life. The veil names both separation and distorted recognition. These concepts are not psychological defects located in Black individuals; they diagnose a social relation produced by racism. Later scholars have developed and debated their meaning across contexts."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Double consciousness"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Empirical research and social explanation",
+        "paragraphs": [
+          "Du Bois’s Philadelphia Negro combined statistical research, interviews, maps, and historical analysis to study a Black urban community. His method challenged claims that attributed poverty to racial character while ignoring structures and conditions. The work’s categories and methods reflect its era, but its insistence on empirical evidence against racial stereotypes remains central to understanding his sociology."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Sociology"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Democracy, education, and political strategy",
+        "paragraphs": [
+          "Du Bois debated education, voting rights, labor, and political organization, including with Booker T. Washington and other contemporaries. His own positions changed over time and were shaped by global anticolonial struggles. Reading these debates in context avoids turning them into a timeless binary and recognizes the different strategies Black communities pursued under oppression."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Political thought"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Reading Du Bois",
+        "paragraphs": [
+          "Read The Souls of Black Folk alongside The Philadelphia Negro and later political writing to see how literary form, data, and organizing interact. The Souls is not a detached memoir; its chapters combine history, critique, and music. Scholarship in Black philosophy and sociology helps place Du Bois within traditions often omitted from standard accounts of modern philosophy."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "chapters 1, 3, 6, 14"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Scholarship and the study of race",
+        "paragraphs": [
+          "Du Bois trained in philosophy and history, studied at Harvard and Berlin, and developed a research program that combined empirical investigation with philosophical questions about race and social life. The Philadelphia Negro uses detailed sociological study to challenge assumptions that poverty and inequality arise from racial character rather than historical and institutional conditions. Du Bois’s work spans scholarship, journalism, activism, fiction, and political organizing. Treating him only as an activist or only as a theorist misses how these forms support one another."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Du Bois’s life and major publications"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The veil and double consciousness",
+        "paragraphs": [
+          "In The Souls of Black Folk, Du Bois describes the veil and double consciousness as conditions of Black life under racial domination. Double consciousness names the experience of seeing oneself through one’s own perspective and through the devaluing gaze of a racist society. It is not simply an individual identity crisis; it emerges from a social order that denies recognition and equality. Du Bois also emphasizes the creativity and insight formed through this experience, though readers should not romanticize the harms he analyzes."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Social philosophy, the Negro problem, and race"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Race as a historical and social problem",
+        "paragraphs": [
+          "Du Bois challenges biological accounts that treat race as a fixed essence capable of explaining social character. His writings examine how racial categories are made meaningful through history, political power, and collective experience. He also recognizes that racial identities have social reality because institutions and communities organize life around them. This position avoids two errors: treating race as a natural hierarchy and pretending that socially constructed categories have no material consequences. His accounts developed across decades and should be read in their historical contexts."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2.2 What is a Negro? What is a race? What is whiteness?"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Knowledge, history, and social science",
+        "paragraphs": [
+          "Du Bois argues that the study of social life requires rigorous evidence and attention to historical conditions. His research combines data, interviews, archives, and interpretation to show how structures shape individual opportunities. At the same time, he rejects the idea that statistical regularity removes moral responsibility or that social science can be neutral about injustice. His work asks what kinds of knowledge are needed to understand a racial order and how scholarship can contribute to reform without simplifying the people it describes."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§3 The science of human action and social reform"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Democracy, citizenship, and political strategy",
+        "paragraphs": [
+          "Du Bois’s political thought changes over time as he confronts segregation, disenfranchisement, labor conflict, colonialism, and global racial hierarchy. His arguments about education, leadership, protest, and political organization should be read across different periods rather than compressed into one stable program. He criticizes both the demand that Black Americans wait patiently for justice and strategies that underestimate economic and institutional power. The central question is how democratic equality can be secured when formal citizenship coexists with systematic exclusion."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4 Political philosophy"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The role of art and beauty",
+        "paragraphs": [
+          "Du Bois gives art a role in the struggle over racial representation and public understanding. In “Criteria of Negro Art,” he rejects the idea that art must be separated from political life, arguing that representation can challenge distorted images and affirm human dignity. His position is not that every work should function as propaganda. It raises a difficult question about artistic freedom under conditions where audiences and institutions routinely deny the humanity of the people represented. Du Bois’s aesthetics belongs within a wider account of culture, power, and social reform.",
+          "Du Bois treats beauty as connected to truth, moral life, and political struggle. He rejects the demand that Black art serve only as propaganda, while challenging the idea that artistic value can be separated from a society structured by racism. “Criteria of Negro Art” argues for cultural expression against a public that often denies Black people full humanity. The position holds aesthetic freedom together with social responsibility. Read it beside The Souls of Black Folk and his later cultural work to trace how the argument changes across audiences and political conditions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Philosophy of art"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Philosophy of art"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Pan-Africanism and global history",
+        "paragraphs": [
+          "Du Bois increasingly connected the condition of Black people in the United States with colonialism and racial hierarchy across the world. His Pan-African organizing and later work on Africa broadened his analysis beyond national politics. This global perspective challenges histories that present racism as a local anomaly rather than a system tied to empire, labor, and international power. His political commitments changed over his long life, and his later affiliations should be described carefully without erasing earlier disagreements or shifts.",
+          "Du Bois increasingly framed racial injustice through colonialism and international political economy, connecting Black life in the United States with struggles across Africa and the diaspora. His Pan-African congress work made this global perspective organizational as well as theoretical. It challenges an account of race that stops at national boundaries and reflects changing circumstances across the twentieth century. Follow these arguments through essays, speeches, and political activity rather than treating “double consciousness” as the whole of his philosophy."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.2 Du Bois’s political thought after The Souls of Black Folk; §6 Intellectual history"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§4.2 Du Bois’s political thought after The Souls of Black Folk; §6 Intellectual history"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A reading route through Du Bois",
+        "paragraphs": [
+          "Read The Souls of Black Folk for the veil, double consciousness, and the color line; pair it with The Philadelphia Negro to see his empirical method. \"Of Our Spiritual Strivings\" and \"Criteria of Negro Art\" illuminate the relation between social theory and cultural life. Du Bois wrote across several political periods, so chronological reading matters. His terms emerged in a racial order that remains consequential; avoid detaching them from the histories and institutions he analyzed."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Du Bois’s life and major publications; §2 Social philosophy; §5 Philosophy of art"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: W. E. B. Du Bois",
+        "href": "https://plato.stanford.edu/entries/dubois/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "W. E. B. Du Bois, The Souls of Black Folk",
+        "href": "https://www.gutenberg.org/ebooks/408",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

@@ -57,7 +57,19 @@ export async function loadPublishedContent({ url, publishableKey, fetchImpl = fe
     throw new Error('Could not reach Supabase while building published content.');
   }
   if (!response.ok) {
-    throw new Error('Supabase returned HTTP ' + response.status + ' while loading published content.');
+    let serverError;
+    try {
+      const body = await response.json();
+      if (isRecord(body)) {
+        const code = typeof body.code === 'string' ? body.code.replace(/[^A-Za-z0-9_-]/g, '').slice(0, 32) : '';
+        const message = typeof body.message === 'string' ? body.message.replace(/[\r\n\t]/g, ' ').slice(0, 240) : '';
+        serverError = [code, message].filter(Boolean).join(': ');
+      }
+    } catch {
+      // Keep the generic HTTP error when Supabase does not return JSON.
+    }
+    throw new Error('Supabase returned HTTP ' + response.status + ' while loading published content.' +
+      (serverError ? ' ' + serverError : ''));
   }
 
   let rows;

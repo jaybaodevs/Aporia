@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { validateArtworkUpload, validateContentPayload } from '../../resources/js/content/admin-content.ts';
 
@@ -131,4 +132,125 @@ test('requires quote speaker, source, translation, and context', () => {
   for (const code of ['speaker.required', 'sourceHref.https', 'translator.required', 'context.required']) {
     assert.ok(issues.some((issue) => issue.code === code), 'missing issue ' + code);
   }
+});
+
+test('accepts source-mapped profile sections and optional research structures', () => {
+  const payload = {
+    ...philosopherPayload,
+    sources: [
+      { id: 'sep-nietzsche', label: 'Stanford Encyclopedia of Philosophy: Nietzsche', href: 'https://plato.stanford.edu/entries/nietzsche/' },
+    ],
+    sections: [{
+      heading: 'Intellectual development',
+      paragraphs: ['Nietzsche studied classical philology.'],
+      paragraphCitations: [[{ sourceId: 'sep-nietzsche', locator: 'Life and works' }]],
+      subsections: [{
+        heading: 'Basel years',
+        paragraphs: ['He taught at Basel before resigning.'],
+        paragraphCitations: [[{ sourceId: 'sep-nietzsche', locator: 'Life and works' }]],
+      }],
+    }],
+    timeline: [{
+      date: '1869', datePrecision: 'exact', description: 'Appointed to teach classical philology at Basel.',
+      citations: [{ sourceId: 'sep-nietzsche' }],
+    }],
+    readingGuide: [{ audience: 'new-to-nietzsche', title: 'Beyond Good and Evil', workSlug: 'beyond-good-and-evil', reason: 'A mature entry into his critique of philosophy and morality.' }],
+    relationships: [{
+      targetKind: 'philosopher', targetSlug: 'arthur-schopenhauer', targetTitle: 'Arthur Schopenhauer',
+      type: 'influenced-by', note: 'Nietzsche engaged deeply with Schopenhauer before later revising his position.',
+      citations: [{ sourceId: 'sep-nietzsche', locator: 'Early works' }],
+    }],
+  };
+  assert.deepEqual(validateContentPayload('philosopher', 'friedrich-nietzsche', payload), []);
+});
+
+test('accepts a philosopher-specific reading guide for any profile', () => {
+  const payload = {
+    ...philosopherPayload,
+    readingGuide: [{ audience: 'new-to-philosopher', title: 'Apology', reason: 'A concise starting point.', proposed: true }],
+  };
+  assert.deepEqual(validateContentPayload('philosopher', 'plato', payload), []);
+});
+
+test('rejects profile citations that do not resolve to the bibliography', () => {
+  const payload = {
+    ...philosopherPayload,
+    sections: [{ heading: 'Life', paragraphs: ['A claim.'], paragraphCitations: [[{ sourceId: 'missing-source' }]] }],
+  };
+  assert.ok(validateContentPayload('philosopher', 'friedrich-nietzsche', payload).some(({ code }) => code === 'citations.source_missing'));
+});
+
+test('rejects malformed profile timeline precision and relationship types', () => {
+  const payload = {
+    ...philosopherPayload,
+    timeline: [{ date: '1879', datePrecision: 'guess', description: 'Left Basel.', citations: [] }],
+    relationships: [{ targetKind: 'philosopher', targetSlug: 'x', targetTitle: 'X', type: 'agreed-with', note: 'Claim.', citations: [] }],
+  };
+  const codes = validateContentPayload('philosopher', 'friedrich-nietzsche', payload).map(({ code }) => code);
+  assert.ok(codes.includes('timeline.invalid'));
+  assert.ok(codes.includes('relationships.invalid'));
+});
+
+test('validates the Nietzsche profile source for the isolated local override', async () => {
+  const profile = JSON.parse(await readFile(new URL('../../resources/content/friedrich-nietzsche-profile.json', import.meta.url), 'utf8'));
+  assert.equal(profile.kind, 'philosopher');
+  assert.equal(profile.slug, 'friedrich-nietzsche');
+  assert.deepEqual(validateContentPayload(profile.kind, profile.slug, profile.payload), []);
+  assert.ok(profile.payload.sections.length >= 8);
+  assert.ok(profile.payload.sections.some((section) => section.subsections?.some((subsection) => subsection.heading === 'Will to power')));
+  assert.ok(profile.payload.timeline.every((event) => event.citations.length > 0));
+  assert.ok(profile.payload.readingGuide.filter((item) => item.proposed).length >= 2);
+  assert.equal(profile.payload.relationships.some((relation) => relation.targetSlug === 'beyond-good-and-evil'), true);
+});
+
+test('validates each authored Ancient batch-one philosopher payload', async () => {
+  for (const slug of ['socrates', 'plato', 'aristotle', 'epicurus']) {
+    const record = JSON.parse(await readFile(new URL(`../../resources/content/philosopher-expansion/${slug}.json`, import.meta.url), 'utf8'));
+    assert.equal(record.kind, 'philosopher');
+    assert.equal(record.slug, slug);
+    assert.ok(['standard', 'comprehensive'].includes(record.payload.editorialDepth));
+    assert.deepEqual(validateContentPayload(record.kind, record.slug, record.payload), []);
+  }
+});
+
+test('requires a Library slug or an explicit proposed-record marker for recommendations', () => {
+  const payload = {
+    ...philosopherPayload,
+    readingGuide: [{ audience: 'deeper-study', title: 'An unpublished work', reason: 'Not catalogued yet.' }],
+  };
+  assert.ok(validateContentPayload('philosopher', 'friedrich-nietzsche', payload).some(({ code }) => code === 'readingGuide.invalid'));
+});
+
+test('loads the approved Nietzsche profile and every authored expansion for local publication', async () => {
+  const { readExpandedPhilosopherRecords } = await import('../../scripts/profile-expansion-source.mjs');
+  const records = await readExpandedPhilosopherRecords();
+  const remainingSlugs = [
+    'al-ghazali', 'augustine-of-hippo', 'averroes', 'avicenna', 'baruch-spinoza', 'confucius',
+    'david-hume', 'dogen', 'epictetus', 'henry-david-thoreau', 'ibn-khaldun', 'immanuel-kant',
+    'jean-jacques-rousseau', 'john-locke', 'john-stuart-mill', 'karl-marx', 'laozi', 'maimonides',
+    'marcus-aurelius', 'mary-wollstonecraft', 'mencius', 'nagarjuna', 'rene-descartes',
+    'simone-de-beauvoir', 'shankara', 'soren-kierkegaard', 'thomas-hobbes', 'w-e-b-du-bois',
+    'xunzi', 'zhuangzi',
+  ].sort();
+  const alreadyExpandedSlugs = ['aristotle', 'epicurus', 'plato', 'socrates'];
+  assert.deepEqual(records.map((record) => record.slug), [
+    'friedrich-nietzsche', ...[...remainingSlugs, ...alreadyExpandedSlugs].sort(),
+  ]);
+  assert.equal(remainingSlugs.length, 30);
+  assert.ok(records.every((record) => record.kind === 'philosopher' && record.payload.sections.length >= 6));
+  for (const record of records) {
+    assert.deepEqual(validateContentPayload(record.kind, record.slug, record.payload), [], record.slug);
+    for (const section of record.payload.sections) {
+      assert.equal(section.paragraphCitations?.length, section.paragraphs.length, record.slug + ': ' + section.heading);
+    }
+  }
+});
+
+test('links Dogen primary-text citations to the translated Shobogenzo', async () => {
+  const record = JSON.parse(await readFile(new URL('../../resources/content/philosopher-expansion/dogen.json', import.meta.url), 'utf8'));
+  const primary = record.payload.sources.find(({ id }) => id === 'primary');
+  assert.equal(primary.href, 'https://www.bdk.or.jp/document/dgtl-dl/dBET_T2582_Shobogenzo1_2009.pdf');
+  assert.ok(record.payload.sections.some((section) =>
+    section.paragraphCitations?.flat().some((citation) => citation.sourceId === 'primary' && citation.locator.includes('Uji'))
+  ));
 });

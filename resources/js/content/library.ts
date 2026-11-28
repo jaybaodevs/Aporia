@@ -8,11 +8,26 @@ export type EntryKind = 'philosopher' | 'idea' | 'work';
 export type EntrySection = {
   heading: string;
   paragraphs: string[];
+  paragraphCitations?: CitationRef[][];
+  subsections?: EntrySubsection[];
+};
+
+export type CitationRef = {
+  sourceId: string;
+  locator?: string;
+};
+
+export type EntrySubsection = {
+  heading: string;
+  paragraphs: string[];
+  paragraphCitations?: CitationRef[][];
 };
 
 export type EntrySource = {
   label: string;
   href: string;
+  id?: string;
+  bibliography?: string;
 };
 
 type EntryBase = {
@@ -27,6 +42,34 @@ export type PhilosopherEntry = EntryBase & {
   kind: 'philosopher';
   artwork: PortraitArtwork;
   lifespan: string;
+  editorialDepth?: 'introductory' | 'standard' | 'comprehensive';
+  timeline?: PhilosopherTimelineEvent[];
+  readingGuide?: PhilosopherReadingRecommendation[];
+  relationships?: PhilosopherRelationship[];
+};
+
+export type PhilosopherTimelineEvent = {
+  date: string;
+  datePrecision: 'exact' | 'approximate' | 'range';
+  description: string;
+  citations: CitationRef[];
+};
+
+export type PhilosopherReadingRecommendation = {
+  audience: 'new-to-philosophy' | 'new-to-philosopher' | 'new-to-nietzsche' | 'deeper-study';
+  title: string;
+  reason: string;
+  workSlug?: string;
+  proposed?: boolean;
+};
+
+export type PhilosopherRelationship = {
+  targetKind: EntryKind;
+  targetSlug: string;
+  targetTitle: string;
+  type: 'authored' | 'discusses' | 'developed' | 'criticized' | 'influenced' | 'influenced-by' | 'associated-with' | 'scholarly-debate';
+  note: string;
+  citations: CitationRef[];
 };
 
 export type IdeaEntry = EntryBase & {
@@ -70,6 +113,10 @@ export type PublishedContentInjection = {
 const injectedPublishedContent = typeof __APORIA_PUBLISHED_CONTENT__ === 'undefined'
   ? null
   : __APORIA_PUBLISHED_CONTENT__;
+
+export const localProfileOverride = typeof __APORIA_LOCAL_PROFILE_OVERRIDE__ === 'undefined'
+  ? null
+  : __APORIA_LOCAL_PROFILE_OVERRIDE__;
 
 const staticLibraryEntries: LibraryEntry[] = [
   {
@@ -286,7 +333,13 @@ const staticLibraryEntries: LibraryEntry[] = [
   ...workEntries,
 ];
 
-export const libraryEntries: LibraryEntry[] = injectedPublishedContent?.entries ?? staticLibraryEntries;
+const baseLibraryEntries: LibraryEntry[] = injectedPublishedContent?.entries ?? staticLibraryEntries;
+if (localProfileOverride && !baseLibraryEntries.some((entry) => entry.kind === 'philosopher' && entry.slug === localProfileOverride.slug)) {
+  throw new Error('The local profile override must match an existing philosopher.');
+}
+export const libraryEntries: LibraryEntry[] = localProfileOverride
+  ? baseLibraryEntries.map((entry) => entry.kind === 'philosopher' && entry.slug === localProfileOverride.slug ? localProfileOverride : entry)
+  : baseLibraryEntries;
 
 const staticFeaturedQuotes: FeaturedQuoteContent[] = [{
   slug: 'socrates-apology',
@@ -446,8 +499,17 @@ export function entrySearchText(entry: LibraryEntry): string {
     entry.title,
     entry.summary,
     kindDetails,
-    ...entry.sections.flatMap((section) => [section.heading, ...section.paragraphs]),
-    ...entry.sources.map((source) => source.label),
+    ...entry.sections.flatMap((section) => [
+      section.heading,
+      ...section.paragraphs,
+      ...(section.subsections ?? []).flatMap((subsection) => [subsection.heading, ...subsection.paragraphs]),
+    ]),
+    ...(entry.kind === 'philosopher' ? [
+      ...(entry.timeline ?? []).flatMap((event) => [event.date, event.description]),
+      ...(entry.readingGuide ?? []).flatMap((recommendation) => [recommendation.title, recommendation.reason]),
+      ...(entry.relationships ?? []).flatMap((relationship) => [relationship.targetTitle, relationship.type, relationship.note]),
+    ] : []),
+    ...entry.sources.flatMap((source) => [source.label, source.bibliography ?? '']),
   ]
     .join(' ')
     .toLowerCase();

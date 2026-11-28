@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef } from 'react';
 import EntryArtwork from './entry-artwork';
-import { DirectoryHeader, DirectoryPagination } from './directory-controls';
+import { DirectoryHeader, DirectoryPagination, DirectorySelect } from './directory-controls';
 import {
   directoryPageSizes,
   useDirectoryState,
@@ -20,7 +20,7 @@ const ideaDirectoryConfig: DirectoryStateConfig = {
   defaultSort: 'curated',
 };
 
-function IdeaCard({ entry }: { entry: IdeaEntry }) {
+export function IdeaCard({ entry }: { entry: IdeaEntry }) {
   return (
     <li className="idea-directory__item">
       <article className="idea-directory__card">
@@ -73,16 +73,18 @@ export default function IdeaDirectory({ entries }: { entries: IdeaEntry[] }) {
             <input type="search" placeholder="Search concepts and questions…" value={state.query}
               onChange={(event) => update({ ...state, query: event.currentTarget.value, page: 1 }, 'replaceState')} />
           </label>
-          <label><span>Sort ideas</span>
-            <select value={state.sort} onChange={(event) => update({ ...state, sort: event.currentTarget.value, page: 1 })}>
-              {ideaSortOptions.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
-            </select>
-          </label>
-          <label><span>Ideas per page</span>
-            <select value={state.pageSize} onChange={(event) => update({ ...state, pageSize: Number(event.currentTarget.value), page: 1 })}>
-              {directoryPageSizes.map((size) => <option key={size} value={size}>{size} per page</option>)}
-            </select>
-          </label>
+          <DirectorySelect
+            label="Sort ideas"
+            value={state.sort}
+            options={ideaSortOptions}
+            onChange={(sort) => update({ ...state, sort: sort as typeof state.sort, page: 1 })}
+          />
+          <DirectorySelect
+            label="Ideas per page"
+            value={String(state.pageSize)}
+            options={directoryPageSizes.map((size) => ({ value: String(size), label: `${size} per page` }))}
+            onChange={(pageSize) => update({ ...state, pageSize: Number(pageSize), page: 1 })}
+          />
           {hasCriteria && <button className="directory-clear" type="button" onClick={clearFilters}>Clear filters</button>}
         </div>
 

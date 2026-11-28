@@ -1,0 +1,249 @@
+{
+  "kind": "philosopher",
+  "slug": "laozi",
+  "payload": {
+    "title": "Laozi",
+    "lifespan": "Traditional dates uncertain; the Laozi is a layered text",
+    "editorialDepth": "standard",
+    "summary": "“Laozi” may mean “Old Master,” and the biography traditionally attached to the Daodejing is historically uncertain. The text itself is compact, poetic, and layered, with an extensive history of redaction and commentary. Its reflections on dao, naturalness, nonaction, and political life resist a single settled interpretation.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Lao_Tzu.png",
+      "alt": "Traditional painted portrait of Laozi.",
+      "creator": "Artist not identified on the Commons file page",
+      "sourceTitle": "Lao Tzu.png",
+      "license": "Public domain",
+      "licenseHref": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    },
+    "sections": [
+      {
+        "heading": "The person and the text",
+        "paragraphs": [
+          "Traditional accounts identify Laozi as an ancient sage and author of the Daodejing, but scholars dispute whether this figure can be securely reconstructed as one historical person. The text appears to have taken shape through a complex process rather than a fully documented act of individual authorship. A responsible profile therefore distinguishes the received name, the book, and the later religious traditions associated with Laozi."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Life and works"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Dao and the limits of naming",
+        "paragraphs": [
+          "The Daodejing opens by questioning whether the constant dao can be fully expressed in names. Dao can mean a way, course, or ordering, yet the text uses it in ways that exceed a simple definition. Its language is aphoristic and sometimes deliberately paradoxical. Readers should not assume that every chapter states one consistent metaphysical system without tension or historical layers."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Dao and language"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Wuwei and responsive action",
+        "paragraphs": [
+          "Wuwei is commonly translated as nonaction, but it need not mean inactivity. The text associates it with action that does not impose strained or self-serving control, especially in the conduct of rulers and the cultivation of a person. Interpretations differ: some emphasize political restraint, others spiritual practice or natural responsiveness. The chapters’ images invite careful reading rather than a slogan about doing nothing."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Wuwei"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Simplicity, desire, and power",
+        "paragraphs": [
+          "The Daodejing repeatedly questions ambition, status, and the accumulation of desires. Its advice to rulers often recommends modesty and avoiding policies that provoke competition. This critique can be read as practical political counsel, an ethical ideal, or both. It also raises a modern question: whether simplicity is a meaningful restraint on power or can become an excuse to leave injustice unchallenged."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Ethics and politics"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "A text of many commentaries",
+        "paragraphs": [
+          "The Daodejing became foundational to philosophical and religious Daoist traditions, but those traditions are not one uniform school. Commentators from different periods read it as cosmology, ethics, statecraft, spiritual cultivation, or a critique of conventional language. The diversity is part of the text’s reception history and should not be flattened into a single “Taoist philosophy.”"
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Reception and interpretation"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "How to read it responsibly",
+        "paragraphs": [
+          "Read short chapters in a translation that identifies its textual basis, and compare key passages across translators. Keep textual formation and commentary history in view. James Legge’s translation is a historically important public-domain rendering, not a neutral equivalent of the Chinese. Scholarly analysis helps separate what the text says from later claims about a definite author or unified doctrine."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "Primary text"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "chapters 1, 8, 17, 37, 48"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The Daodejing and the figure of Laozi",
+        "paragraphs": [
+          "“Laozi” can name the reputed teacher, the text attributed to him, or a figure made authoritative by later traditions. The traditional story places Lao Dan in the sixth century BCE, but modern scholarship questions whether the received text can be the work of one identifiable author. Sayings circulated in overlapping collections before a relatively stable version emerged. A profile should therefore speak of the Daodejing’s textual history and attributed voice rather than presenting its authorship as settled fact. The question of who speaks is part of how readers interpret its political and philosophical claims."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Date and authorship of the Laozi"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Manuscripts and the growth of a classic",
+        "paragraphs": [
+          "Archaeological discoveries have changed how scholars discuss the text. The Guodian bamboo slips preserve portions of material associated with the Laozi, while the Mawangdui silk manuscripts, buried before 168 BCE, contain versions with a different order and textual variants. These witnesses show that the text was transmitted in more than one form before the received arrangement became dominant. They do not give a simple original manuscript or resolve every question of dating. Comparing versions helps readers see that textual order, selection, and commentary can shape a work’s apparent emphasis.",
+          "The manuscript evidence makes it possible to ask how a chapter’s meaning shifts when its order or wording changes. Mawangdui places the part later called the Dejing before the Daojing, and Guodian preserves selected passages rather than the complete received text. These differences do not establish one “original” that can settle interpretation. They show that the Daodejing grew through transmission and editorial decisions, making textual history part of philosophical reading rather than a preliminary detail."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Date and authorship of the Laozi; §3 Manuscript versions"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§2 Date and authorship of the Laozi; §3 Manuscript versions"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Dao and the limits of naming",
+        "paragraphs": [
+          "The Daodejing opens by questioning whether the Dao that can be named is the constant Dao. This does not make language useless; the text itself uses images, contrasts, and compact sayings to orient readers toward what ordinary naming may miss. Dao can refer to a way or course, and in the text it also carries cosmological significance as that from which patterns of life emerge. Different translations emphasize different aspects. Readers should resist turning one English gloss into a complete definition, especially when the work uses paradox to unsettle confident distinctions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Interpretive approaches; §6 Dao, de, ziran, and wuwei"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Wuwei and effective action",
+        "paragraphs": [
+          "Wuwei is often rendered “nonaction,” but it need not mean inactivity or refusing every decision. In many readings it describes action that avoids forcing outcomes through excessive interference and instead responds to circumstances with economy. The political dimension matters: the text imagines a ruler whose restraint allows people and practices to develop without constant manipulation. This is an ideal of governance, not a ready-made administrative system. A careful reading asks what kind of effort the passage criticizes and what it presents as skillful responsiveness, rather than equating wuwei with doing nothing.",
+          "The ruler’s non-interference is often associated with the text’s criticism of overregulation and conspicuous striving. Yet the text also offers counsel about military action and the conduct of a sage, so wuwei should not be interpreted as a blanket prohibition on acting. The tension between restraint and intervention is part of the work. Ask whether a passage criticizes action itself, or the forcing, display, and competition that make action counterproductive."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Dao, de, ziran, and wuwei"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Dao, de, ziran, and wuwei"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "De, naturalness, and desire",
+        "paragraphs": [
+          "De is translated in several ways, including virtue, power, or efficacy, and its relation to Dao is central to the text’s account of how a way becomes present in particular beings and conduct. Ziran, commonly rendered naturalness or \"so of itself,\" points toward what is not imposed from outside. The text’s criticism of excessive desire and artificial distinctions is not a simple rejection of all culture or social life; it asks how striving and status competition distort perception and rule. Since terms shift across translations and commentaries, readers should follow recurring contrasts rather than rely on a single dictionary equivalent.",
+          "The Daodejing often praises what is low, soft, yielding, or unadorned, reversing values associated with status and power. These images do not simply establish that weakness is always good; they illustrate how the apparently vulnerable can endure or redirect force. The language makes moral and political claims through poetic analogy. Translators may render the same term differently, so comparison across translations can reveal what is gained or lost when a layered Chinese concept becomes a single English noun."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Dao, de, ziran, and wuwei"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§6 Dao, de, ziran, and wuwei"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Political counsel and its tensions",
+        "paragraphs": [
+          "Many chapters address rulers, warfare, taxation, and the costs of governing through force. The text values restraint, warns against ambitious intervention, and links political order with the conduct of those in authority. These passages are sometimes read as anarchic, sometimes as advice for a ruler seeking stability, and sometimes as a critique of the very ambitions that produce political disorder. The Daodejing does not offer a modern program of rights or institutions. It gives a distinctive argument about how power can become counterproductive when it tries to control every aspect of life.",
+          "The text’s political voice has been used by rulers and critics of rule alike. Its advice can be read as a strategy for maintaining order through restraint, but its suspicion of ambition and coercive intervention can also unsettle conventional statecraft. These possibilities are not mutually exclusive: an ideal of modest rule may function both as counsel and as criticism. Keeping the Warring States context in view helps explain why governance, warfare, and self-cultivation appear together."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Interpretive approaches; §6 Dao, de, ziran, and wuwei"
+            }
+          ],
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§5 Interpretive approaches; §6 Dao, de, ziran, and wuwei"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Interpretive traditions and reading practice",
+        "paragraphs": [
+          "The Daodejing has been read as philosophy, political counsel, spiritual writing, and scripture, and its place in religious Daoism differs from its role in early Chinese thought. Those contexts overlap historically but should not be collapsed into one timeless interpretation. Begin with a translation that explains its textual basis, compare a few chapters across versions, and consult notes on key terms. Chapters 1, 2, 25, 37, and 40 are useful starting points for naming, contrast, Dao, wuwei, and being/nonbeing. Read the aphorisms in sequence as well as individually: their repetitions and tensions form part of the work’s method."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "scholarship",
+              "locator": "§1 Introduction; §5 Interpretive approaches; §6 Dao, de, ziran, and wuwei"
+            }
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Laozi",
+        "href": "https://plato.stanford.edu/entries/laozi/",
+        "bibliography": "Scholarly overview; section locator identified in each profile section."
+      },
+      {
+        "id": "primary",
+        "label": "Laozi, Tao Teh King, trans. James Legge",
+        "href": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+        "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      }
+    ]
+  }
+}

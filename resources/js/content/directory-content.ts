@@ -52,7 +52,7 @@ export function workSearchText(entry: WorkEntry): string {
     entry.readingHref,
     entry.rightsNote,
     entry.summary,
-    ...entry.sections.flatMap((section) => [section.heading, ...section.paragraphs]),
+    ...entry.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...(section.subsections ?? []).flatMap((subsection) => [subsection.heading, ...subsection.paragraphs])]),
     ...entry.sources.map((source) => source.label),
   ].join(' ').toLocaleLowerCase();
 }
@@ -75,7 +75,7 @@ export function ideaSearchText(entry: IdeaEntry): string {
   return [
     entry.title,
     entry.summary,
-    ...entry.sections.flatMap((section) => [section.heading, ...section.paragraphs]),
+    ...entry.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...(section.subsections ?? []).flatMap((subsection) => [subsection.heading, ...subsection.paragraphs])]),
     ...entry.sources.map((source) => source.label),
   ].join(' ').toLocaleLowerCase();
 }

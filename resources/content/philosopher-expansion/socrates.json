@@ -1,0 +1,406 @@
+{
+  "kind": "philosopher",
+  "slug": "socrates",
+  "payload": {
+    "title": "Socrates",
+    "lifespan": "469–399 BCE; dates approximate",
+    "editorialDepth": "standard",
+    "summary": "Socrates left no writings, yet his practice of asking people to explain what they mean became a lasting model of philosophical inquiry. The person must be approached through other writers, especially Plato and Xenophon, whose accounts differ in purpose and emphasis. This profile distinguishes what those texts present from claims we can make confidently about the historical Athenian.",
+    "artwork": {
+      "kind": "portrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Bust_of_Socrates.jpg/500px-Bust_of_Socrates.jpg",
+      "alt": "Marble bust of Socrates, a later sculptural portrait in the Vatican Museums.",
+      "creator": "Joseolgon",
+      "sourceTitle": "Bust of Socrates.jpg",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "sections": [
+      {
+        "heading": "A life known through other voices",
+        "paragraphs": [
+          "Socrates lived in Athens during the fifth century BCE and was tried and executed in 399 BCE. Those basic points are unusually firm because the trial and death sit at the center of several surviving accounts. Much else is harder to reconstruct. Socrates wrote nothing that survives, and no neutral biography from his lifetime gives us a direct record of his teaching. Plato, Xenophon, Aristophanes, and later authors each present a Socrates shaped by their genre, aims, and distance from events.",
+          "The name for this historical difficulty is the Socratic problem: how far can readers separate the historical person from the Socrates represented by each author? Plato's dialogues are indispensable but literary works, not transcripts. Xenophon's recollections defend Socrates against accusations of impiety and corrupting the young, while Aristophanes' comedy Clouds caricatures him as a natural philosopher and sophist. Agreement among these accounts can be suggestive, but disagreement cannot simply be resolved by choosing the most attractive portrait."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§1; §2.1"
+            },
+            {
+              "sourceId": "plato-apology",
+              "locator": "17a–18a; 38b"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§2.1–2.2"
+            },
+            {
+              "sourceId": "xenophon-memorabilia",
+              "locator": "Books I–IV"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The examined life and the care of the soul",
+        "paragraphs": [
+          "In Plato's Apology, Socrates explains his public questioning as a service to the city and a response to a religious oracle. He says that he tests people who claim wisdom because he finds that apparent expertise often lacks a clear account of what is good. The dialogue presents him urging Athenians to care less for wealth or reputation than for wisdom, truth, and the condition of the soul. Since this is Plato's crafted defense speech, it is evidence for a philosophical portrait, not a verbatim courtroom record.",
+          "The phrase 'care of the soul' names an ethical priority rather than a call to withdraw from ordinary life. In the Apology, Socrates connects it with asking whether one's actions are just and whether one's reasons withstand examination. His practice is demanding because it turns scrutiny toward the examiner as well as the person questioned. A reader may admire the ideal while still asking whether relentless challenge is always helpful, or whether the dialogue's setting makes the practice appear more exemplary than it was in everyday Athens."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-apology",
+              "locator": "20c–23b; 29d–30b"
+            },
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§1"
+            }
+          ],
+          [
+            {
+              "sourceId": "plato-apology",
+              "locator": "29d–30b; 38a"
+            },
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§2.2"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Questioning, definition, and refutation",
+        "paragraphs": [
+          "Many Platonic dialogues begin when someone claims to know what courage, piety, justice, or another virtue is. Socrates asks for an account that applies across cases, then tests it against examples and implications. A proposed definition may conflict with something the speaker also accepts. The exchange can end in aporia—perplexity or an impasse—rather than a finished theory. This is not merely a debating trick: the mismatch between confidence and reasons is meant to create a reason to examine one's beliefs.",
+          "Later writers call this family of practices the Socratic method, but the label can suggest a single fixed procedure that the dialogues do not provide. Socrates sometimes exposes a contradiction; elsewhere he develops an argument or invites a new line of thought. Plato's works vary in speaker, dramatic setting, and result, and scholars disagree about which features can safely be attributed to the historical Socrates. The method is best learned from close reading of particular conversations, not from a formula detached from their questions."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-euthyphro",
+              "locator": "5d–11b"
+            },
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§2.2"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§2.2–2.3"
+            },
+            {
+              "sourceId": "xenophon-memorabilia",
+              "locator": "Book IV, 6"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Knowledge, ignorance, and intellectual humility",
+        "paragraphs": [
+          "Socrates is often summarized as knowing that he knows nothing. Plato's Apology gives a more qualified account: Socrates says he does not possess the wisdom people attribute to him, and interprets his advantage as not supposing that he knows what he does not know. This is a claim about the limits of his human wisdom in that dialogue, not a general doctrine that knowledge is impossible. The distinction matters because his questioning depends on reasons and claims that can be better or worse supported.",
+          "In Plato's Meno, Socrates tests whether virtue can be taught and turns the conversation toward what virtue is before attempting a full answer to how it is acquired. The dialogue's story of recollection belongs to Plato's literary and philosophical development; it should not be transferred without qualification to Socrates as a settled historical doctrine. Read together, the texts show how a Socratic exchange can expose the order of inquiry: clarify the question, examine assumptions, and resist treating a plausible answer as knowledge before it has been tested."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-apology",
+              "locator": "20d–23b"
+            },
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§2.2"
+            }
+          ],
+          [
+            {
+              "sourceId": "plato-meno",
+              "locator": "70a–80d; 81a–86c"
+            },
+            {
+              "sourceId": "iep-meno",
+              "locator": "§§1–3"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Virtue, reason, and the good life",
+        "paragraphs": [
+          "Several Platonic dialogues associate Socrates with the thought that virtue is closely connected to knowledge. In the Protagoras, the discussion tests whether the virtues are one and whether a person can knowingly choose what is worse. In other dialogues, Socrates insists that doing injustice damages the agent and that apparent goods such as wealth or reputation are not enough to make a life good. These arguments raise difficult questions about weakness of will and the relation between knowing the good and acting well.",
+          "It is unsafe to compress this material into a slogan that Socrates believed every wrongdoing is simply a lack of information. The dialogues differ, and their dramatic arguments sometimes leave tensions unresolved. They do, however, make ethical inquiry intellectual and practical at once: a definition of justice matters because it can guide a choice, and a choice reveals what someone takes to be worth pursuing. The resulting picture asks readers to test their priorities rather than adopt a list of rules from an authority."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-protagoras",
+              "locator": "352b–358d"
+            },
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§2.2"
+            }
+          ],
+          [
+            {
+              "sourceId": "plato-crito",
+              "locator": "47a–49e"
+            },
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§2.2"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Justice, law, and the choice not to escape",
+        "paragraphs": [
+          "Plato's Crito stages a debate in prison after Socrates has been sentenced. His friend Crito urges escape; Socrates asks whether leaving would repay injustice with injustice or break a just agreement. The dialogue's personified Laws argue that a citizen who has remained in Athens has accepted a relationship to its legal order, while Socrates also makes clear that obeying a city cannot justify doing wrong. The scene is a philosophical argument written by Plato, not an independent record of Socrates' final private reasoning.",
+          "The tension between conscience and civic obligation remains live. The Crito does not straightforwardly teach that every law must be obeyed: the Apology depicts Socrates refusing an order he considers unjust, and the Crito frames its own argument around whether an action is just. Readers therefore debate how consent, residence, persuasion, and the possibility of injustice fit together. The work is most useful when read as a sequence of reasons that must be assessed, rather than as a quotation-sized command to submit to authority."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-crito",
+              "locator": "43a–54d"
+            },
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§2.2"
+            }
+          ],
+          [
+            {
+              "sourceId": "plato-apology",
+              "locator": "29c–30b"
+            },
+            {
+              "sourceId": "plato-crito",
+              "locator": "49a–54d"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Trial, death, and the shape of the philosophical life",
+        "paragraphs": [
+          "Socrates was condemned by an Athenian jury on charges commonly described as impiety and corrupting the young. Plato's Apology, Crito, and Phaedo form a literary sequence around the trial, prison, and death, but each has a different philosophical design. The Apology portrays public defense and the examined life; the Crito asks whether escape is just; the Phaedo places arguments about the soul in the final hours. Plato himself indicates he was not present at the execution in the Phaedo's narrative frame, another reminder that these are mediated texts.",
+          "Socrates' death became a powerful image of a philosopher who would rather face danger than abandon inquiry or commit what he takes to be injustice. That image has inspired accounts of intellectual courage, civil disobedience, and fidelity to principle. It can also obscure the political context of democratic Athens and the fact that the surviving narrative is composed by admirers and critics, not an impartial court archive. Historical care and philosophical engagement belong together: readers can examine the arguments without claiming certainty about every event or motive."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "plato-apology",
+              "locator": "24b–28a; 38b"
+            },
+            {
+              "sourceId": "plato-crito",
+              "locator": "43a–54d"
+            },
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§1"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§1; §2.1"
+            },
+            {
+              "sourceId": "plato-phaedo",
+              "locator": "59b"
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Legacy and interpretive limits",
+        "paragraphs": [
+          "Plato made Socrates the central speaker in many dialogues, and Xenophon preserved a different body of conversations and recollections. Aristophanes' Clouds supplies a comic portrait that predates the trial and blends Socrates with the intellectual types of its stage. Aristotle, a student of Plato, also reports claims about Socrates' method and the search for definitions. These sources do not combine into a single, uncontested biography; they document how Socrates became a subject of argument almost immediately.",
+          "The legacy is therefore not just a set of doctrines. Socrates stands for a way of treating conversation as an occasion to ask what a person means, what reasons support a belief, and how a life answers to its own standards. Later traditions often place him at the origin of Western philosophy, but that framing is not a neutral map of global intellectual history. His profile should be read as one influential Athenian case within a wider collection, with the source problem kept visible rather than quietly solved."
+        ],
+        "paragraphCitations": [
+          [
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§2.1–2.2"
+            },
+            {
+              "sourceId": "aristotle-metaphysics",
+              "locator": "Book XIII, 1078b17–32"
+            }
+          ],
+          [
+            {
+              "sourceId": "sep-socrates",
+              "locator": "§1; §2.2"
+            }
+          ]
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "469 BCE",
+        "datePrecision": "approximate",
+        "description": "Traditional birth date for Socrates; the ancient biographical record does not fix every detail securely.",
+        "citations": [
+          {
+            "sourceId": "sep-socrates",
+            "locator": "§1"
+          }
+        ]
+      },
+      {
+        "date": "399 BCE",
+        "datePrecision": "exact",
+        "description": "Tried and executed in Athens, as represented in Plato's dialogues and other ancient testimony.",
+        "citations": [
+          {
+            "sourceId": "plato-apology",
+            "locator": "24b–28a"
+          },
+          {
+            "sourceId": "sep-socrates",
+            "locator": "§1"
+          }
+        ]
+      },
+      {
+        "date": "4th century BCE",
+        "datePrecision": "range",
+        "description": "Plato and Xenophon compose works that preserve influential but distinct portraits of Socrates.",
+        "citations": [
+          {
+            "sourceId": "sep-socrates",
+            "locator": "§2.1"
+          }
+        ]
+      }
+    ],
+    "readingGuide": [
+      {
+        "audience": "new-to-philosophy",
+        "title": "Apology",
+        "reason": "A short entry into the questions of public duty, wisdom, and the care of one's life. The work is Plato's literary defense of Socrates, not a verified transcript.",
+        "workSlug": "apology"
+      },
+      {
+        "audience": "new-to-philosopher",
+        "title": "Crito",
+        "reason": "Read the prison dialogue slowly and track the difference between obeying a law and deciding whether a particular act is just.",
+        "proposed": true
+      },
+      {
+        "audience": "deeper-study",
+        "title": "Xenophon's Memorabilia",
+        "reason": "Compare this defense and collection of conversations with Plato; differences between the authors are part of the evidence, not noise to be erased.",
+        "proposed": true
+      }
+    ],
+    "relationships": [
+      {
+        "targetKind": "work",
+        "targetSlug": "apology",
+        "targetTitle": "Apology",
+        "type": "discusses",
+        "note": "Plato's dialogue presents a crafted defense speech by Socrates; it is not a work written by the historical Socrates.",
+        "citations": [
+          {
+            "sourceId": "sep-socrates",
+            "locator": "§2.1"
+          },
+          {
+            "sourceId": "plato-apology",
+            "locator": "17a–42a"
+          }
+        ]
+      },
+      {
+        "targetKind": "idea",
+        "targetSlug": "socratic-questioning",
+        "targetTitle": "Socratic Questioning",
+        "type": "associated-with",
+        "note": "The profile and idea page examine questioning as represented in Socratic dialogues; the later label does not identify one fixed method used in every text.",
+        "citations": [
+          {
+            "sourceId": "sep-socrates",
+            "locator": "§2.2"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "sep-socrates",
+        "label": "Stanford Encyclopedia of Philosophy: Socrates",
+        "href": "https://plato.stanford.edu/entries/socrates/",
+        "bibliography": "Debra Nails, ‘Socrates,’ The Stanford Encyclopedia of Philosophy, substantive revision 2022."
+      },
+      {
+        "id": "plato-apology",
+        "label": "Plato: Apology",
+        "href": "https://classics.mit.edu/Plato/apology.html",
+        "bibliography": "Plato, Apology, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "plato-crito",
+        "label": "Plato: Crito",
+        "href": "https://classics.mit.edu/Plato/crito.html",
+        "bibliography": "Plato, Crito, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "plato-euthyphro",
+        "label": "Plato: Euthyphro",
+        "href": "https://classics.mit.edu/Plato/euthyfro.html",
+        "bibliography": "Plato, Euthyphro, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "plato-meno",
+        "label": "Plato: Meno",
+        "href": "https://classics.mit.edu/Plato/meno.html",
+        "bibliography": "Plato, Meno, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "plato-protagoras",
+        "label": "Plato: Protagoras",
+        "href": "https://classics.mit.edu/Plato/protagoras.html",
+        "bibliography": "Plato, Protagoras, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "plato-phaedo",
+        "label": "Plato: Phaedo",
+        "href": "https://classics.mit.edu/Plato/phaedo.html",
+        "bibliography": "Plato, Phaedo, translated by Benjamin Jowett, Internet Classics Archive, Perseus Project."
+      },
+      {
+        "id": "xenophon-memorabilia",
+        "label": "Xenophon: Memorabilia",
+        "href": "https://classics.mit.edu/Xenophon/xen.mem.html",
+        "bibliography": "Xenophon, Memorabilia, English and Greek text hosted through the Internet Classics Archive and Perseus Project."
+      },
+      {
+        "id": "iep-meno",
+        "label": "Internet Encyclopedia of Philosophy: Plato's Meno",
+        "href": "https://iep.utm.edu/meno-2/",
+        "bibliography": "‘Plato: Meno,’ Internet Encyclopedia of Philosophy."
+      },
+      {
+        "id": "aristotle-metaphysics",
+        "label": "Aristotle: Metaphysics",
+        "href": "https://classics.mit.edu/Aristotle/metaphysics.html",
+        "bibliography": "Aristotle, Metaphysics, translated by W. D. Ross, Internet Classics Archive, Perseus Project."
+      }
+    ]
+  }
+}
