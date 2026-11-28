@@ -126,7 +126,7 @@ async function main() {
   );
   ensureCompiledContent();
   const source = await readStaticContent();
-  const records = normalizeMigrationRecords(source.entries, source.featuredQuote);
+  const records = normalizeMigrationRecords(source.entries, source.featuredQuotes);
   const counts = countKinds(records);
   stdout.write('Target: hosted Aporia project (jyiewaqbmlcflpblunph)\n');
   stdout.write('Validated import: ' + JSON.stringify(counts) + ' — ' + records.length + ' records.\n');

@@ -14,17 +14,17 @@ function canonical(value) {
 
 const { url, publishableKey } = loadLocalSupabaseEnv();
 const authored = await readStaticContent();
-const expected = normalizeMigrationRecords(authored.entries, authored.featuredQuote);
+const expected = normalizeMigrationRecords(authored.entries, authored.featuredQuotes);
 const published = await loadPublishedContent({ url, publishableKey });
 const expectedEntries = expected.filter((record) => record.kind !== 'featured_quote');
-const expectedQuote = expected.find((record) => record.kind === 'featured_quote')?.payload ?? null;
+const expectedQuotes = expected.filter((record) => record.kind === 'featured_quote');
 const expectedKeys = expectedEntries.map((record) => record.kind + ':' + record.slug).sort();
 const actualKeys = published.entries.map((entry) => entry.kind + ':' + entry.slug).sort();
 
 assert.deepEqual(actualKeys, expectedKeys, 'Published library identities should match the authored static catalog.');
 assert.deepEqual(publishedRoutePaths(published.entries).sort(), publishedRoutePaths(authored.entries).sort());
-const { kind: _quoteKind, slug: _quoteSlug, ...publishedQuotePayload } = published.featuredQuote;
-assert.deepEqual(canonical(publishedQuotePayload), canonical(expectedQuote));
+assert.deepEqual(canonical(published.featuredQuotes.map(({ kind, slug, ...payload }) => ({ slug, payload }))),
+  canonical(expectedQuotes.map(({ slug, payload }) => ({ slug, payload }))));
 for (const record of expectedEntries) {
   const actual = published.entries.find((entry) => entry.kind === record.kind && entry.slug === record.slug);
   const { kind: _kind, slug: _slug, ...payload } = actual;
@@ -37,5 +37,5 @@ console.log(JSON.stringify({
     kind,
     published.entries.filter((entry) => entry.kind === kind).length,
   ])),
-  featuredQuote: Boolean(published.featuredQuote),
+  featuredQuotes: published.featuredQuotes.length,
 }));

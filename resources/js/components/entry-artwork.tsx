@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import type { EntryArtwork } from '../content/artwork';
 
 type EntryArtworkProps = {
@@ -13,6 +14,7 @@ function commonsFileHref(sourceTitle: string) {
 }
 
 export default function EntryArtwork({ artwork, placement = 'list' }: EntryArtworkProps) {
+  const [failed, setFailed] = useState(false);
   const classes = [
     'entry-artwork',
     'entry-artwork--' + artwork.kind,
@@ -21,15 +23,22 @@ export default function EntryArtwork({ artwork, placement = 'list' }: EntryArtwo
 
   return (
     <figure className={classes.join(' ')}>
-      <img
-        src={artwork.src}
-        alt={artwork.alt}
-        width="640"
-        height="800"
-        loading="lazy"
-        decoding="async"
-        referrerPolicy="no-referrer"
-      />
+      {failed ? (
+        <div className="entry-artwork__placeholder" role="img" aria-label={'Artwork unavailable: ' + artwork.alt}>
+          <span>Artwork unavailable</span>
+        </div>
+      ) : (
+        <img
+          src={artwork.src}
+          alt={artwork.alt}
+          width="640"
+          height="800"
+          loading="lazy"
+          decoding="async"
+          referrerPolicy="no-referrer"
+          onError={() => setFailed(true)}
+        />
+      )}
       <figcaption className="entry-artwork__credit">
         {artwork.kind === 'portrait' ? (
           <>

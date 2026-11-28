@@ -136,7 +136,7 @@ const settings = localSettings();
 localServiceKey = settings.serviceKey;
 ensureCompiledContent();
 const staticContent = await readStaticContent();
-const records = normalizeMigrationRecords(staticContent.entries, staticContent.featuredQuote);
+const records = normalizeMigrationRecords(staticContent.entries, staticContent.featuredQuotes);
 const counts = Object.fromEntries(['philosopher', 'idea', 'work', 'featured_quote'].map((kind) => [
   kind,
   records.filter((record) => record.kind === kind).length,

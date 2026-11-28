@@ -14,7 +14,7 @@ function isSamePayload(left, right) {
   return JSON.stringify(canonical(left)) === JSON.stringify(canonical(right));
 }
 
-export function normalizeMigrationRecords(entries, featuredQuote) {
+export function normalizeMigrationRecords(entries, featuredQuotes) {
   if (!Array.isArray(entries)) throw new Error('Static content export must contain an entry array.');
   const records = entries.map((entry) => {
     if (!entry || !entryKinds.has(entry.kind) || typeof entry.slug !== 'string') {
@@ -26,13 +26,18 @@ export function normalizeMigrationRecords(entries, featuredQuote) {
     return { kind, slug, payload };
   });
 
-  if (!featuredQuote || typeof featuredQuote !== 'object') {
+  if (!Array.isArray(featuredQuotes) || featuredQuotes.length === 0) {
     throw new Error('Static content export is missing the featured quote.');
   }
-  const quotePayload = structuredClone(featuredQuote);
-  const quoteIssues = validateDraftPayload('featured_quote', 'featured-quote', quotePayload);
-  if (quoteIssues.length) throw new Error('Invalid static featured quote content.');
-  records.push({ kind: 'featured_quote', slug: 'featured-quote', payload: quotePayload });
+  for (const quote of featuredQuotes) {
+    if (!quote || typeof quote.slug !== 'string') throw new Error('Static featured quote is missing a slug.');
+    const quotePayload = structuredClone(quote);
+    delete quotePayload.slug;
+    const quoteSlug = quote.slug;
+    const quoteIssues = validateDraftPayload('featured_quote', quoteSlug, quotePayload);
+    if (quoteIssues.length) throw new Error('Invalid static featured quote content for ' + quoteSlug + '.');
+    records.push({ kind: 'featured_quote', slug: quoteSlug, payload: quotePayload });
+  }
 
   const identities = new Set();
   for (const record of records) {

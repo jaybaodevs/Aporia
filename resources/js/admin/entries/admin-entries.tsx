@@ -38,7 +38,7 @@ function emptyPayload(kind: ContentKind): Record<string, unknown> {
 
   if (kind === 'featured_quote') {
     return {
-      text: '', speaker: '', work: '', passage: '', translator: '', context: '', sourceHref: '',
+      text: '', speaker: '', work: '', passage: '', translator: '', context: '', sourceHref: '', philosopherHref: '',
       artwork: { kind: 'concept', src: '', alt: '', credit: 'Original conceptual artwork by Aporia.' },
     };
   }
@@ -560,6 +560,7 @@ export default function AdminEntries({ client }: { client: SupabaseClient }) {
                 <label>Translator<input value={text(editor.payload.translator)} onChange={(event) => updatePayload('translator', event.currentTarget.value)} /></label>
                 <label>Context<textarea value={text(editor.payload.context)} onChange={(event) => updatePayload('context', event.currentTarget.value)} /></label>
                 <label>Source URL<input type="url" value={text(editor.payload.sourceHref)} onChange={(event) => updatePayload('sourceHref', event.currentTarget.value)} /></label>
+                <label>Philosopher profile path<input value={text(editor.payload.philosopherHref)} onChange={(event) => updatePayload('philosopherHref', event.currentTarget.value)} placeholder="/philosophers/example/" /></label>
               </>
             ) : (
               <>

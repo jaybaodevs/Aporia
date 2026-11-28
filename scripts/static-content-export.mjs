@@ -32,6 +32,6 @@ export async function readStaticContent() {
   const exported = require(output);
   return {
     entries: exported.libraryEntries,
-    featuredQuote: exported.featuredQuote,
+    featuredQuotes: exported.featuredQuotes,
   };
 }

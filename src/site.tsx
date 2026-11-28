@@ -45,7 +45,7 @@ function page(
     description,
     statusCode,
     noIndex,
-    element: standalone ? <><a className="skip-link" href="#main-content">Skip to content</a><main id="main-content">{content}</main></> : <SiteLayout>{content}</SiteLayout>,
+    element: standalone ? <><a className="skip-link" href="#main-content">Skip to content</a><main id="main-content">{content}</main></> : <SiteLayout path={path} directory={['/', '/philosophers/', '/ideas/', '/library/'].includes(path)} entryKind={libraryEntries.find((entry) => entryHref(entry) === path)?.kind}>{content}</SiteLayout>,
   };
 }
 

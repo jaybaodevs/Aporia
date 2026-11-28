@@ -9,14 +9,16 @@ const idea = {
   sources: [{ label: 'Stanford Encyclopedia of Philosophy', href: 'https://plato.stanford.edu/entries/confucius/' }],
 };
 const quote = {
+  slug: 'socrates-apology',
   text: 'The unexamined life is not worth living.', speaker: 'Socrates, as represented by Plato',
   work: 'Plato’s Apology', passage: '38a', translator: 'Benjamin Jowett', context: 'A contextual account.',
   sourceHref: 'https://www.gutenberg.org/ebooks/1656',
+  philosopherHref: '/philosophers/socrates/',
   artwork: { kind: 'portrait', src: '/images/socrates-bust.jpg', alt: 'A marble bust.', creator: 'Photographer', sourceTitle: 'Bust', license: 'CC BY 4.0', licenseHref: 'https://creativecommons.org/licenses/by/4.0/' },
 };
 
 test('preserves stable kind and slug identities while moving entry fields into payloads', () => {
-  const [record] = normalizeMigrationRecords([idea], quote);
+  const [record] = normalizeMigrationRecords([idea], [quote]);
   assert.equal(record.kind, 'idea');
   assert.equal(record.slug, 'ren');
   assert.equal(record.payload.title, 'Ren');
@@ -25,7 +27,7 @@ test('preserves stable kind and slug identities while moving entry fields into p
 });
 
 test('imports the featured quote context and source as a separate typed record', () => {
-  const records = normalizeMigrationRecords([idea], quote);
+  const records = normalizeMigrationRecords([idea], [quote]);
   const quoteRecord = records.find((record) => record.kind === 'featured_quote');
   assert.equal(quoteRecord.payload.context, 'A contextual account.');
   assert.equal(quoteRecord.payload.sourceHref, 'https://www.gutenberg.org/ebooks/1656');

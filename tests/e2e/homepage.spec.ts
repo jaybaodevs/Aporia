@@ -14,11 +14,12 @@ test('introduces Aporia and links into the static library', async ({ page }) => 
     ['Philosophers', '/philosophers/'],
     ['Ideas', '/ideas/'],
     ['Library', '/library/'],
-    ['Search', '/search/'],
     ['About', '/about/'],
   ]) {
     await expect(navigation.getByRole('link', { name: label })).toHaveAttribute('href', path);
   }
+  await expect(navigation.getByRole('link', { name: 'Search' })).toHaveCount(0);
+  await expect(page.locator('.main-navigation').getByRole('button', { name: /open search/i })).toBeVisible();
 });
 
 test('loads its local artwork with descriptive alternative text', async ({ page }) => {
@@ -166,29 +167,29 @@ test('provides a loadable browser icon for the Aporia wordmark', async ({ page }
 
 
 
-test('shows the attributed full-screen Socrates quote and locally served credited portrait', async ({ page }) => {
+test('shows a sourced featured quote with credited artwork and philosopher link', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto('/');
 
   const section = page.locator('.quote-spotlight');
   await expect(section).toBeVisible();
-  await expect(section.getByRole('blockquote')).toContainText('The unexamined life is not worth living.');
-  await expect(section.getByText('Socrates, as represented by Plato', { exact: true })).toBeVisible();
-  await expect(section.getByText(/Apology.*38a.*Benjamin Jowett/i)).toBeVisible();
-  await expect(section.getByText('Context', { exact: true })).toBeVisible();
-  await expect(section.getByRole('link', { name: 'Read the cited source' })).toHaveAttribute('href', 'https://www.gutenberg.org/ebooks/1656');
-  await expect(section.getByText(/Photo by Joseolgon/)).toBeVisible();
-  await expect(section.getByRole('link', { name: 'CC BY 4.0', exact: true })).toHaveAttribute(
-    'href',
-    'https://creativecommons.org/licenses/by/4.0/',
-  );
+  await expect(section.getByRole('blockquote')).toBeVisible();
+  await expect(section.locator('.quote-spotlight__author')).toBeVisible();
+  await expect(section.locator('.quote-spotlight__source')).toBeVisible();
+  await expect(section.getByText('The context', { exact: true })).toBeVisible();
+  await expect(section.getByRole('link', { name: 'Source' })).toHaveAttribute('href', /^https:\/\//);
+  await expect(section.getByRole('link', { name: /Explore the philosophy/ })).toHaveAttribute('href', /^\/philosophers\//);
+  await expect(section.locator('figcaption')).toBeVisible();
 
-  const portrait = section.getByRole('img', { name: /Socrates.*Vatican/i });
-  await expect(portrait).toHaveAttribute('src', '/images/socrates-bust.jpg');
-  await portrait.scrollIntoViewIfNeeded();
-  await expect.poll(() => portrait.evaluate((image: HTMLImageElement) => image.naturalWidth)).toBeGreaterThan(0);
+  const portrait = section.locator('img');
+  await expect(portrait).toHaveAttribute('alt', /.+/);
+  await expect(portrait).toHaveCSS('object-fit', 'cover');
+  const frame = await section.locator('.quote-spotlight__portrait-frame').boundingBox();
+  expect(frame?.width).toBeLessThanOrEqual(280);
+  expect(frame?.height).toBeGreaterThanOrEqual(300);
+  expect(frame?.height).toBeLessThanOrEqual(360);
   const bounds = await section.boundingBox();
-  expect(bounds?.height).toBeGreaterThanOrEqual(900);
+  expect(bounds?.height).toBeGreaterThan(380);
 
   await expect(page.locator('.featured-section .entry-card')).toHaveCount(6);
 });
@@ -199,7 +200,8 @@ test('keeps the quote spotlight readable and unclipped on a phone', async ({ pag
   const section = page.locator('.quote-spotlight');
   await expect(section).toBeVisible();
   await expect(section.getByRole('blockquote')).toBeVisible();
-  await expect(section.getByRole('link', { name: 'Read the cited source' })).toBeVisible();
+  await expect(section.getByRole('link', { name: 'Source' })).toBeVisible();
+  await expect(section.getByRole('link', { name: /Explore the philosophy/ })).toBeVisible();
 
   const layout = await section.evaluate((element) => {
     const image = element.querySelector('img')?.getBoundingClientRect();
@@ -215,4 +217,72 @@ test('keeps the quote spotlight readable and unclipped on a phone', async ({ pag
   expect(layout.quoteTop).toBeGreaterThan(layout.imageBottom);
   expect(layout.documentWidth).toBeLessThanOrEqual(layout.viewportWidth);
   expect(layout.sectionBottom).toBeGreaterThan(844);
+});
+
+test('uses the editorial quote layout and links question prompts to existing ideas', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/');
+  const section = page.locator('.quote-spotlight');
+  const shell = await section.evaluate((element) => {
+    const style = getComputedStyle(element);
+    const surfaceProbe = document.createElement('div');
+    surfaceProbe.style.backgroundColor = 'var(--surface)';
+    document.body.append(surfaceProbe);
+    const surface = getComputedStyle(surfaceProbe).backgroundColor;
+    surfaceProbe.remove();
+    return {
+      width: element.getBoundingClientRect().width,
+      height: element.getBoundingClientRect().height,
+      contentWidth: element.querySelector('.quote-spotlight__inner')?.getBoundingClientRect().width ?? 0,
+      usesSurfaceBackground: style.backgroundColor === surface,
+      topBorder: parseFloat(style.borderTopWidth),
+      bottomBorder: parseFloat(style.borderBottomWidth),
+    };
+  });
+  expect(shell.width).toBeGreaterThanOrEqual(1430);
+  expect(shell.contentWidth).toBeLessThan(shell.width * 0.8);
+  expect(shell.contentWidth).toBeGreaterThan(shell.width * 0.7);
+  expect(shell.height).toBeGreaterThanOrEqual(600);
+  expect(shell.usesSurfaceBackground).toBe(true);
+  expect(shell.topBorder).toBe(0);
+  expect(shell.bottomBorder).toBeGreaterThan(0);
+
+  const grid = await section.evaluate((section) => {
+    const rect = (selector: string) => {
+      const bounds = section.querySelector(selector)?.getBoundingClientRect();
+      return { left: bounds?.left ?? 0, top: bounds?.top ?? 0 };
+    };
+    return {
+      portrait: rect('.quote-spotlight__portrait'), content: rect('.quote-spotlight__content'),
+      source: rect('.quote-spotlight__source'), context: rect('.quote-spotlight__context'),
+    };
+  });
+  expect(grid.portrait.left).toBeLessThan(grid.content.left);
+  expect(grid.source.top).toBeLessThan(grid.context.top);
+
+  const questions = page.locator('.question-list a');
+  await expect(questions).toHaveCount(3);
+  for (const link of await questions.all()) {
+    const href = await link.getAttribute('href');
+    const response = await page.request.get(href!);
+    expect(response.status()).toBe(200);
+  }
+});
+
+test('keeps quote metadata in place as the quotation length changes', async ({ page }) => {
+  for (const viewport of [{ width: 1440, height: 900 }, { width: 768, height: 900 }, { width: 390, height: 844 }]) {
+    await page.setViewportSize(viewport);
+    await page.goto('/');
+    const quote = page.locator('.quote-spotlight blockquote p');
+    const author = page.locator('.quote-spotlight__author');
+    await quote.evaluate((element) => { element.textContent = 'Short quote.'; });
+    const initialTop = await author.evaluate((element) => element.getBoundingClientRect().top);
+    await quote.evaluate((element) => {
+      element.textContent = 'Is it not pleasant to learn with a constant perseverance and application?';
+    });
+    const longQuoteTop = await author.evaluate((element) => element.getBoundingClientRect().top);
+    const longQuoteBottom = await quote.evaluate((element) => element.getBoundingClientRect().bottom);
+    expect(Math.abs(longQuoteTop - initialTop)).toBeLessThan(2);
+    expect(longQuoteBottom).toBeLessThanOrEqual(longQuoteTop);
+  }
 });

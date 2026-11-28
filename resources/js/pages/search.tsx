@@ -1,19 +1,20 @@
 ﻿import { useState, type ChangeEvent } from 'react';
 import EntryList from '../components/entry-list';
-import {
-  entrySearchText,
-  libraryEntries,
-  type EntryKind,
-} from '../content/library';
+import { useEffect } from 'react';
+import { libraryEntries, type EntryKind } from '../content/library';
+import { searchLibrary } from '../content/global-search';
 
 export default function SearchPage() {
   const [query, setQuery] = useState('');
   const [kind, setKind] = useState<EntryKind | 'all'>('all');
-  const term = query.trim().toLowerCase();
-  const results = libraryEntries.filter((entry) => {
-    const matchesKind = kind === 'all' || entry.kind === kind;
-    return matchesKind && (!term || entrySearchText(entry).includes(term));
-  });
+  const results = query.trim() ? searchLibrary(query, kind).map(({ entry }) => entry) : libraryEntries;
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    setQuery(params.get('q') ?? params.get('query') ?? '');
+    const type = params.get('type') ?? params.get('kind');
+    if (type === 'philosopher' || type === 'idea' || type === 'work') setKind(type);
+  }, []);
 
   function handleQueryChange(event: ChangeEvent<HTMLInputElement>) {
     setQuery(event.currentTarget.value);

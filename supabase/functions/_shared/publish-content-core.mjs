@@ -31,6 +31,7 @@ export function validateDraftPayload(kind, slug, payload) {
   if (kind === 'featured_quote') {
     for (const field of ['text', 'speaker', 'work', 'passage', 'translator', 'context']) require(payload[field], field);
     if (!isHttpsUrl(payload.sourceHref)) issues.push('sourceHref');
+    if (typeof payload.philosopherHref !== 'string' || !/^\/philosophers\/[a-z0-9]+(?:-[a-z0-9]+)*\/$/.test(payload.philosopherHref)) issues.push('philosopherHref');
   } else {
     for (const field of ['title', 'summary']) require(payload[field], field);
     if (!Array.isArray(payload.sections) || payload.sections.length === 0 || payload.sections.some((section) =>

@@ -42,6 +42,7 @@ export type FeaturedQuoteContentPayload = {
   translator: string;
   context: string;
   sourceHref: string;
+  philosopherHref: string;
   artwork: ContentArtwork;
 };
 
@@ -177,6 +178,9 @@ export function validateContentPayload(
     }
     if (!isHttpsUrl(value.sourceHref)) {
       issues.push({ field: 'sourceHref', code: 'sourceHref.https' });
+    }
+    if (typeof value.philosopherHref !== 'string' || !/^\/philosophers\/[a-z0-9]+(?:-[a-z0-9]+)*\/$/.test(value.philosopherHref)) {
+      issues.push({ field: 'philosopherHref', code: 'philosopherHref.invalid' });
     }
     validateArtwork(value.artwork, issues, options.allowPrivateMedia === true);
     return issues;

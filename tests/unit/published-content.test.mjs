@@ -12,6 +12,13 @@ const entryPayload = {
   sections: [{ heading: 'Context', paragraphs: ['Published prose.'] }],
   sources: [{ label: 'Stanford Encyclopedia of Philosophy', href: 'https://plato.stanford.edu/entries/' }],
 };
+const quotePayload = {
+  text: 'A careful saying.', speaker: 'A Philosopher', work: 'A Work', passage: 'I.1',
+  translator: 'Translator', context: 'Context.', sourceHref: 'https://example.org/source',
+  philosopherHref: '/philosophers/example-philosopher/',
+  artwork: { kind: 'portrait', src: 'https://example.org/portrait.jpg', alt: 'Portrait.', creator: 'Artist', sourceTitle: 'Portrait', license: 'CC BY 4.0', licenseHref: 'https://creativecommons.org/licenses/by/4.0/' },
+};
+
 
 test('build_generates_routes_from_published_supabase_rows', async () => {
   const result = await loadPublishedContent({
@@ -83,3 +90,12 @@ test('fails clearly when no published rows are available', async () => {
     fetchImpl: async () => new Response('[]', { status: 200 }),
   }), /no published content rows/i);
 });
+
+test('returns multiple published quotes in stable slug order', async () => {
+  const result = await loadPublishedContent({ url: 'http://127.0.0.1:55521', publishableKey: 'public-test-key',
+    fetchImpl: async () => new Response(JSON.stringify(['zeta', 'alpha'].map((slug) => ({
+      version_number: 1, status: 'published', payload: quotePayload, content_items: { kind: 'featured_quote', slug },
+    }))), { status: 200 }) });
+  assert.deepEqual(result.featuredQuotes.map((quote) => quote.slug), ['alpha', 'zeta']);
+});
+

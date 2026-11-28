@@ -1,4 +1,7 @@
 ﻿import EntryList from '../components/entry-list';
+import IdeaDirectory from '../components/idea-directory';
+import PhilosopherDirectory from '../components/philosopher-directory';
+import WorkDirectory from '../components/work-directory';
 import {
   entriesOfKind,
   type EntryKind,
@@ -16,6 +19,16 @@ export default function CollectionPage({
   introduction,
 }: CollectionPageProps) {
   const entries = entriesOfKind(kind);
+
+  if (kind === 'philosopher') {
+    return <PhilosopherDirectory entries={entries.filter((entry) => entry.kind === 'philosopher')} />;
+  }
+  if (kind === 'idea') {
+    return <IdeaDirectory entries={entries.filter((entry) => entry.kind === 'idea')} />;
+  }
+  if (kind === 'work') {
+    return <WorkDirectory entries={entries.filter((entry) => entry.kind === 'work')} />;
+  }
 
   return (
     <div className="collection-page page-frame">

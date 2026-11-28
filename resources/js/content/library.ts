@@ -50,6 +50,7 @@ export type WorkEntry = EntryBase & {
 export type LibraryEntry = PhilosopherEntry | IdeaEntry | WorkEntry;
 
 export type FeaturedQuoteContent = {
+  slug: string;
   text: string;
   speaker: string;
   work: string;
@@ -57,12 +58,13 @@ export type FeaturedQuoteContent = {
   translator: string;
   context: string;
   sourceHref: string;
+  philosopherHref: string;
   artwork: EntryArtwork;
 };
 
 export type PublishedContentInjection = {
   entries: LibraryEntry[];
-  featuredQuote: FeaturedQuoteContent | null;
+  featuredQuotes: FeaturedQuoteContent[];
 };
 
 const injectedPublishedContent = typeof __APORIA_PUBLISHED_CONTENT__ === 'undefined'
@@ -286,7 +288,8 @@ const staticLibraryEntries: LibraryEntry[] = [
 
 export const libraryEntries: LibraryEntry[] = injectedPublishedContent?.entries ?? staticLibraryEntries;
 
-const staticFeaturedQuote: FeaturedQuoteContent = {
+const staticFeaturedQuotes: FeaturedQuoteContent[] = [{
+  slug: 'socrates-apology',
   text: 'The unexamined life is not worth living.',
   speaker: 'Socrates, as represented by Plato',
   work: 'Plato’s Apology',
@@ -294,6 +297,7 @@ const staticFeaturedQuote: FeaturedQuoteContent = {
   translator: 'Benjamin Jowett',
   context: 'In the dialogue’s courtroom setting, Socrates defends a life spent questioning himself and others. This is Plato’s literary account, not a verified transcript of the historical trial.',
   sourceHref: 'https://www.gutenberg.org/ebooks/1656',
+  philosopherHref: '/philosophers/socrates/',
   artwork: {
     kind: 'portrait',
     src: '/images/socrates-bust.jpg',
@@ -303,11 +307,110 @@ const staticFeaturedQuote: FeaturedQuoteContent = {
     license: 'CC BY 4.0',
     licenseHref: 'https://creativecommons.org/licenses/by/4.0/',
   },
-};
+}, {
+  slug: 'epictetus-enchiridion-i',
+  text: 'Of things some are in our power, and others are not.',
+  speaker: 'Epictetus',
+  work: 'Enchiridion',
+  passage: 'Chapter I',
+  translator: 'George Long',
+  context: 'Epictetus opens by separating judgment and action from things such as the body, reputation, and office. The distinction frames a practical exercise in attention; it does not imply that social or bodily conditions are unimportant.',
+  sourceHref: 'https://www.gutenberg.org/files/10661/10661-h/10661-h.htm',
+  philosopherHref: '/philosophers/epictetus/',
+  artwork: philosopherArtwork({ slug: 'epictetus' }),
+}, {
+  slug: 'laozi-daodejing-viii',
+  text: 'The highest excellence is like (that of) water.',
+  speaker: 'Laozi, traditionally associated with the text',
+  work: 'The Tao Teh King (Daodejing)',
+  passage: 'Chapter VIII, section 1',
+  translator: 'James Legge',
+  context: 'Legge’s translation continues by describing water as benefiting all things and dwelling in low places. The text’s authorship and formation are layered, so this saying is attributed to Laozi through the tradition rather than a securely documented individual author.',
+  sourceHref: 'https://www.gutenberg.org/cache/epub/216/pg216-images.html',
+  philosopherHref: '/philosophers/laozi/',
+  artwork: philosopherArtwork({ slug: 'laozi' }),
+}, {
+  slug: 'marcus-aurelius-meditations-ii-10',
+  text: 'Short then is the time which every man lives.',
+  speaker: 'Marcus Aurelius',
+  work: 'The Meditations',
+  passage: 'Book II, §10',
+  translator: 'George Long',
+  context: 'Marcus places the brevity of an individual life beside the smallness of the place one inhabits and the fragility of posthumous fame. The passage asks what deserves attention within those limits.',
+  sourceHref: 'https://www.gutenberg.org/files/15877/15877-h/15877-h.htm',
+  philosopherHref: '/philosophers/marcus-aurelius/',
+  artwork: philosopherArtwork({ slug: 'marcus-aurelius' }),
+}, {
+  slug: 'augustine-confessions-i-1',
+  text: 'Our heart is restless, until it repose in Thee.',
+  speaker: 'Augustine of Hippo',
+  work: 'Confessions',
+  passage: 'Book I, chapter 1',
+  translator: 'E. B. Pusey',
+  context: 'Augustine opens by addressing God and reflecting on the human desire to praise and seek the divine. The line belongs to a theological prayer, not a general claim detached from the work’s religious setting.',
+  sourceHref: 'https://www.gutenberg.org/cache/epub/3296/pg3296-images.html',
+  philosopherHref: '/philosophers/augustine-of-hippo/',
+  artwork: philosopherArtwork({ slug: 'augustine-of-hippo' }),
+}, {
+  slug: 'nietzsche-zarathustra-prologue-5',
+  text: 'One must still have chaos in one, to give birth to a dancing star.',
+  speaker: 'Friedrich Nietzsche, through Zarathustra',
+  work: 'Thus Spake Zarathustra',
+  passage: 'Prologue, §5',
+  translator: 'Thomas Common',
+  context: 'Zarathustra speaks this line while urging his listeners toward creation and transformation. It is dramatic speech by the book’s character, not a standalone maxim voiced outside the work.',
+  sourceHref: 'https://www.gutenberg.org/files/1998/1998-h/1998-h.htm',
+  philosopherHref: '/philosophers/friedrich-nietzsche/',
+  artwork: philosopherArtwork({ slug: 'friedrich-nietzsche' }),
+}, {
+  slug: 'hume-enquiry-section-v',
+  text: 'Custom, then, is the great guide of human life.',
+  speaker: 'David Hume',
+  work: 'An Enquiry Concerning Human Understanding',
+  passage: 'Section V, Part I',
+  translator: 'Original English text',
+  context: 'Hume argues that habit or custom underlies many inferences from past experience to future events. The sentence concerns how people form expectations, rather than a blanket endorsement of every social custom.',
+  sourceHref: 'https://www.gutenberg.org/cache/epub/9662/pg9662-images.html',
+  philosopherHref: '/philosophers/david-hume/',
+  artwork: philosopherArtwork({ slug: 'david-hume' }),
+}, {
+  slug: 'confucius-analects-i-1',
+  text: 'Is it not pleasant to learn with a constant perseverance and application?',
+  speaker: 'Confucius, as recorded in the Analects',
+  work: 'The Analects',
+  passage: 'Book I, chapter 1',
+  translator: 'James Legge',
+  context: 'The opening passage continues with the pleasure of friends arriving from afar and composure when others do not recognize one. The Analects preserves sayings in a compiled textual tradition, not a verbatim modern transcript.',
+  sourceHref: 'https://www.gutenberg.org/cache/epub/3330/pg3330.html',
+  philosopherHref: '/philosophers/confucius/',
+  artwork: philosopherArtwork({ slug: 'confucius' }),
+}, {
+  slug: 'descartes-discourse-part-iv',
+  text: 'I was a substance whose whole essence or nature consists only in thinking.',
+  speaker: 'René Descartes',
+  work: 'Discourse on the Method',
+  passage: 'Part IV',
+  translator: 'John Veitch',
+  context: 'After using methodic doubt, Descartes describes the certainty he finds in the act of thinking and the nature he attributes to the thinking self. This is part of a particular argument, not simply a slogan about mind and body.',
+  sourceHref: 'https://www.gutenberg.org/files/59/59-h/59-h.htm',
+  philosopherHref: '/philosophers/rene-descartes/',
+  artwork: philosopherArtwork({ slug: 'rene-descartes' }),
+}, {
+  slug: 'aristotle-nicomachean-ethics-i-10',
+  text: 'Happiness is a kind of Working.',
+  speaker: 'Aristotle',
+  work: 'The Nicomachean Ethics',
+  passage: 'Book I, chapter 10',
+  translator: 'D. P. Chase',
+  context: 'Aristotle treats flourishing as an activity of the soul in accordance with excellence, not merely as a possession or passing feeling. “Working” is Chase’s dated rendering of activity and should be read within that account.',
+  sourceHref: 'https://www.gutenberg.org/files/8438/8438-h/8438-h.htm',
+  philosopherHref: '/philosophers/aristotle/',
+  artwork: philosopherArtwork({ slug: 'aristotle' }),
+}];
 
-export const featuredQuote: FeaturedQuoteContent | null = injectedPublishedContent
-  ? injectedPublishedContent.featuredQuote
-  : staticFeaturedQuote;
+export const featuredQuotes: FeaturedQuoteContent[] = injectedPublishedContent
+  ? injectedPublishedContent.featuredQuotes
+  : staticFeaturedQuotes;
 
 export function entryHref(entry: LibraryEntry): string {
   if (entry.kind === 'philosopher') return '/philosophers/' + entry.slug + '/';
@@ -336,7 +439,7 @@ export function entrySearchText(entry: LibraryEntry): string {
     entry.kind === 'philosopher'
       ? entry.lifespan
       : entry.kind === 'work'
-        ? [entry.author, entry.originalTitle, entry.translator].join(' ')
+        ? [entry.author, entry.attribution ?? '', entry.originalTitle, entry.compositionDate, entry.translator, entry.readingLabel, entry.rightsNote].join(' ')
         : '';
 
   return [
@@ -344,6 +447,7 @@ export function entrySearchText(entry: LibraryEntry): string {
     entry.summary,
     kindDetails,
     ...entry.sections.flatMap((section) => [section.heading, ...section.paragraphs]),
+    ...entry.sources.map((source) => source.label),
   ]
     .join(' ')
     .toLowerCase();

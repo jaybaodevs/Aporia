@@ -1,6 +1,7 @@
 import EntryList from '../components/entry-list';
 import QuoteSpotlight from '../components/quote-spotlight';
-import { featuredQuote, libraryEntries } from '../content/library';
+import { requestGlobalSearchOpen } from '../components/global-search';
+import { featuredQuotes, libraryEntries } from '../content/library';
 
 const shelves = [
   {
@@ -52,7 +53,7 @@ export default function HomePage() {
             <a className="button-link" href="/philosophers/">
               Browse philosophers
             </a>
-            <a className="text-link" href="/search/">
+            <a className="text-link" href="/search/" onClick={(event) => { event.preventDefault(); requestGlobalSearchOpen(); }}>
               Search the library
             </a>
           </div>
@@ -60,7 +61,20 @@ export default function HomePage() {
         </div>
       </section>
 
-      {featuredQuote && <QuoteSpotlight quote={featuredQuote} />}
+      {featuredQuotes.length > 0 && <QuoteSpotlight quotes={featuredQuotes} />}
+
+      <section className="question-section page-frame" aria-labelledby="question-title">
+        <div className="section-heading">
+          <p className="eyebrow">A first way in</p>
+          <h2 id="question-title">Begin with a question.</h2>
+          <p>Follow a question into the ideas already gathered in the library.</p>
+        </div>
+        <ul className="question-list">
+          <li><a href="/ideas/eudaimonia/">What does it mean to live well?</a></li>
+          <li><a href="/ideas/socratic-questioning/">How do we examine what we believe?</a></li>
+          <li><a href="/ideas/nihilism/">What happens when inherited values lose their force?</a></li>
+        </ul>
+      </section>
 
       <section className="shelves-section page-frame" aria-labelledby="shelves-title">
         <div className="section-heading">
@@ -86,7 +100,7 @@ export default function HomePage() {
             <h2 id="featured-title">A few places to begin.</h2>
             <p className="eyebrow">From the collection</p>
           </div>
-          <a className="text-link" href="/search/">
+          <a className="text-link" href="/search/" onClick={(event) => { event.preventDefault(); requestGlobalSearchOpen(); }}>
             Search all entries
           </a>
         </div>
@@ -103,6 +117,13 @@ export default function HomePage() {
         <a className="text-link" href="/about/">
           Read our editorial approach
         </a>
+      </section>
+      <section className="home-about" aria-labelledby="home-about-title">
+        <div className="page-frame home-about__inner">
+          <div className="home-about__heading"><p className="eyebrow">The philosophy behind Aporia</p></div>
+          <div className="home-about__word"><span lang="grc">ἀπορία</span><em>aporia</em><p className="eyebrow">Ancient Greek · noun</p></div>
+          <div className="home-about__copy"><h2 id="home-about-title">Understanding begins with <em>a question.</em></h2><p>Aporia is an independent philosophy library dedicated to exploring the thinkers, ideas, and works that have shaped human understanding.</p><p>A place for intellectual curiosity, careful reading, and questions worth returning to.</p><a href="/about/">Learn more about Aporia <span aria-hidden="true">↗</span></a></div>
+        </div>
       </section>
     </>
   );

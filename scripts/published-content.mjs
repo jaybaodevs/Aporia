@@ -70,7 +70,7 @@ export async function loadPublishedContent({ url, publishableKey, fetchImpl = fe
 
   const seenItems = new Set();
   const entries = [];
-  let featuredQuote = null;
+  const featuredQuotes = [];
   for (const row of rows) {
     if (!isRecord(row) || row.status !== 'published') continue;
     const item = row.content_items;
@@ -85,19 +85,26 @@ export async function loadPublishedContent({ url, publishableKey, fetchImpl = fe
     if (seenItems.has(itemKey)) throw new Error('Supabase contains duplicate published content identities.');
     seenItems.add(itemKey);
 
-    const issues = validatePublishedPayload(item.kind, item.slug, row.payload);
+    const legacyQuote = item.kind === 'featured_quote' && item.slug === 'featured-quote' &&
+      row.payload.speaker === 'Socrates, as represented by Plato' && !row.payload.philosopherHref
+      ? { ...row.payload, philosopherHref: '/philosophers/socrates/' }
+      : row.payload;
+    const issues = validatePublishedPayload(item.kind, item.slug, legacyQuote);
     if (issues.length) throw new Error('Supabase contains invalid published content for ' + itemKey + '.');
+    if (item.kind === 'featured_quote' &&
+      (typeof legacyQuote.philosopherHref !== 'string' || !/^\/philosophers\/[a-z0-9]+(?:-[a-z0-9]+)*\/$/.test(legacyQuote.philosopherHref))) {
+      throw new Error('Supabase contains invalid philosopher profile destination for ' + itemKey + '.');
+    }
 
-    const normalized = { ...row.payload, kind: item.kind, slug: item.slug };
+    const normalized = { ...legacyQuote, kind: item.kind, slug: item.slug };
     if (item.kind === 'featured_quote') {
-      if (featuredQuote) throw new Error('Supabase contains more than one published featured quote.');
-      featuredQuote = normalized;
+      featuredQuotes.push(normalized);
     } else if (entryKinds.has(item.kind)) {
       entries.push(normalized);
     }
   }
 
-  if (entries.length === 0 && !featuredQuote) {
+  if (entries.length === 0 && featuredQuotes.length === 0) {
     throw new Error('Supabase returned no published content rows.');
   }
 
@@ -106,5 +113,6 @@ export async function loadPublishedContent({ url, publishableKey, fetchImpl = fe
     const createdAtRight = rows.find((row) => row.content_items?.kind === right.kind && row.content_items?.slug === right.slug)?.content_items?.created_at ?? '';
     return String(createdAtLeft).localeCompare(String(createdAtRight)) || routePath(left).localeCompare(routePath(right));
   });
-  return { entries, featuredQuote };
+  featuredQuotes.sort((left, right) => left.slug.localeCompare(right.slug));
+  return { entries, featuredQuotes };
 }

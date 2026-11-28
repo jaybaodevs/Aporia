@@ -55,7 +55,7 @@ Write in accessible English without flattening disagreement. Distinguish origina
 
 ## Design and accessibility
 
-The homepage includes one source-checked, contextualized philosopher quote spotlight; a quotation browser or collection remains out of scope.
+**Owner-approved amendment — 28 November 2026:** The homepage may show a curated set of source-checked, contextualized philosopher quotes, selecting one by UTC minute so visitors share the same quote at the same time. The existing static markup remains a complete no-JavaScript fallback. The spotlight uses the approved two-column editorial composition and links to the relevant philosopher profile. A compact question-led section may link to existing idea entries. A quotation browser or independent quote collection remains out of scope.
 
 Retain the approved Classical Immersive Editorial direction and existing palette, typography roles, and rights-checked Friedrich artwork. Make the library feel like a calm digital reading room, not a SaaS catalog. Use varied editorial composition, a clear reading column, restrained borders, legible typography, and purposeful image use. Keep navigation short and label categories in plain language.
 
