@@ -1,5 +1,6 @@
 import { philosopherEntries } from './philosophers';
 import { ideaEntries } from './ideas';
+import { applyIdeaEditorial } from './idea-editorial';
 import { workEntries } from './works';
 import { ideaArtwork, philosopherArtwork, type ConceptArtwork, type CoverArtwork, type EntryArtwork, type PortraitArtwork, workArtwork } from './artwork';
 
@@ -67,7 +68,53 @@ export type PhilosopherRelationship = {
   targetKind: EntryKind;
   targetSlug: string;
   targetTitle: string;
-  type: 'authored' | 'discusses' | 'developed' | 'criticized' | 'influenced' | 'influenced-by' | 'associated-with' | 'scholarly-debate';
+  type: RelationshipType;
+  note: string;
+  citations: CitationRef[];
+};
+
+export type RelationshipType =
+  | 'authored'
+  | 'discusses'
+  | 'developed'
+  | 'criticized'
+  | 'influenced'
+  | 'influenced-by'
+  | 'associated-with'
+  | 'scholarly-debate';
+
+export type IdeaRelationshipType = RelationshipType
+  | 'related-to'
+  | 'contrasts-with'
+  | 'conceptually-overlaps'
+  | 'historically-connected';
+
+export type IdeaRelationship = Omit<PhilosopherRelationship, 'type'> & { type: IdeaRelationshipType };
+
+export type IdeaDistinction = {
+  label: string;
+  title: string;
+  explanation: string;
+  citations: CitationRef[];
+};
+
+export type IdeaDebate = {
+  title: string;
+  position: string;
+  objection: string;
+  response: string;
+  openQuestion: string;
+  citations: CitationRef[];
+};
+
+export type IdeaEditorialNote = {
+  label: string;
+  text: string;
+  citations: CitationRef[];
+};
+
+export type IdeaReadingRecommendation = {
+  workSlug: string;
   note: string;
   citations: CitationRef[];
 };
@@ -75,6 +122,16 @@ export type PhilosopherRelationship = {
 export type IdeaEntry = EntryBase & {
   kind: 'idea';
   artwork: ConceptArtwork;
+  category?: string;
+  alternativeTerms?: string[];
+  subtitle?: string;
+  centralQuestion?: string;
+  inquiryAreas?: string[];
+  distinctions?: IdeaDistinction[];
+  debates?: IdeaDebate[];
+  editorialNotes?: IdeaEditorialNote[];
+  relationships?: IdeaRelationship[];
+  recommendedReading?: IdeaReadingRecommendation[];
 };
 
 export type WorkEntry = EntryBase & {
@@ -118,7 +175,7 @@ export const localProfileOverride = typeof __APORIA_LOCAL_PROFILE_OVERRIDE__ ===
   ? null
   : __APORIA_LOCAL_PROFILE_OVERRIDE__;
 
-const staticLibraryEntries: LibraryEntry[] = [
+const authoredStaticLibraryEntries: LibraryEntry[] = [
   {
     kind: 'philosopher',
     slug: 'friedrich-nietzsche',
@@ -332,6 +389,10 @@ const staticLibraryEntries: LibraryEntry[] = [
   ...ideaEntries,
   ...workEntries,
 ];
+
+const staticLibraryEntries = authoredStaticLibraryEntries.map((entry) =>
+  entry.kind === 'idea' ? applyIdeaEditorial(entry) : entry,
+);
 
 const baseLibraryEntries: LibraryEntry[] = injectedPublishedContent?.entries ?? staticLibraryEntries;
 if (localProfileOverride && !baseLibraryEntries.some((entry) => entry.kind === 'philosopher' && entry.slug === localProfileOverride.slug)) {

@@ -6,6 +6,7 @@ import replace from '@rollup/plugin-replace';
 import commonjs from '@rollup/plugin-commonjs';
 import { mergeExpandedProfiles } from './migrate-content-core.mjs';
 import { readExpandedPhilosopherRecords } from './profile-expansion-source.mjs';
+import { contentJson } from './rollup-content-json.mjs';
 
 export async function readStaticContent({ includeExpandedProfiles = false } = {}) {
   const root = resolve();
@@ -21,6 +22,7 @@ export async function readStaticContent({ includeExpandedProfiles = false } = {}
       replace({ __APORIA_PUBLISHED_CONTENT__: 'null', preventAssignment: true }),
       nodeResolve({ browser: false }),
       commonjs(),
+      contentJson(),
     ],
   });
   try {

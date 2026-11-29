@@ -29,7 +29,7 @@ const workDirectoryConfig: DirectoryStateConfig = {
 type WorkView = 'grid' | 'list';
 const workViewKey = 'aporia-library-view';
 
-export function WorkCard({ entry, view }: { entry: WorkEntry; view: WorkView }) {
+export function WorkCard({ entry, view, relationshipNote }: { entry: WorkEntry; view: WorkView; relationshipNote?: string }) {
   const year = workYearFromCompositionDate(entry.compositionDate);
   return (
     <li className="work-directory__item">
@@ -45,6 +45,7 @@ export function WorkCard({ entry, view }: { entry: WorkEntry; view: WorkView }) 
             <span>{entry.originalTitle}</span>
             {entry.attribution && <span>{entry.attribution}</span>}
           </p>
+          {relationshipNote && <p className="work-directory__relationship-note">{relationshipNote}</p>}
           {year === null && <p className="work-directory__date-note">Date uncertain</p>}
           <a className="work-directory__explore" href={'/library/works/' + entry.slug + '/'}>
             Explore work <span aria-hidden="true">↗</span>

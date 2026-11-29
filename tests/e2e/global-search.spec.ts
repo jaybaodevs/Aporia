@@ -186,7 +186,7 @@ test('keeps legacy Search URLs and their query and type parameters compatible', 
 test('keeps the legacy Search page usable without JavaScript', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();
-  await page.goto('http://127.0.0.1:4174/search/');
+  await page.goto('http://127.0.0.1:' + (process.env.APORIA_TEST_PORT ?? '4174') + '/search/');
   await expect(page.getByRole('searchbox', { name: 'Search the library' })).toBeVisible();
   await page.getByRole('searchbox', { name: 'Search the library' }).fill('basil');
   await expect(page.getByRole('link', { name: /Friedrich Nietzsche/i })).toBeVisible();

@@ -25,7 +25,18 @@ export type PhilosopherContentPayload = ContentBase & {
   relationships?: PhilosopherRelationship[];
 };
 
-export type IdeaContentPayload = ContentBase;
+export type IdeaContentPayload = ContentBase & {
+  category?: string;
+  alternativeTerms?: string[];
+  subtitle?: string;
+  centralQuestion?: string;
+  inquiryAreas?: string[];
+  distinctions?: Array<{ label: string; title: string; explanation: string; citations: Array<{ sourceId: string; locator?: string }> }>;
+  debates?: Array<{ title: string; position: string; objection: string; response: string; openQuestion: string; citations: Array<{ sourceId: string; locator?: string }> }>;
+  editorialNotes?: Array<{ label: string; text: string; citations: Array<{ sourceId: string; locator?: string }> }>;
+  relationships?: Array<{ targetKind: 'philosopher' | 'idea' | 'work'; targetSlug: string; targetTitle: string; type: string; note: string; citations: Array<{ sourceId: string; locator?: string }> }>;
+  recommendedReading?: Array<{ workSlug: string; note: string; citations: Array<{ sourceId: string; locator?: string }> }>;
+};
 
 export type WorkContentPayload = ContentBase & {
   author: string;
@@ -261,6 +272,77 @@ function validateOptionalPhilosopherData(value: Record<string, unknown>, sources
   }
 }
 
+function validateOptionalIdeaData(value: Record<string, unknown>, sources: unknown[], issues: ContentValidationIssue[]) {
+  const optionalText = ['category', 'subtitle', 'centralQuestion'];
+  optionalText.forEach((field) => {
+    if (value[field] !== undefined && !hasText(value[field])) {
+      issues.push({ field, code: field + '.required' });
+    }
+  });
+  for (const field of ['alternativeTerms', 'inquiryAreas']) {
+    if (value[field] !== undefined && (!Array.isArray(value[field]) || value[field].some((item) => !hasText(item)))) {
+      issues.push({ field, code: field + '.invalid' });
+    }
+  }
+
+  const sourceIds = new Set<string>();
+  for (const source of sources.filter(isRecord)) {
+    if (source.id === undefined) continue;
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(source.id)) || sourceIds.has(String(source.id))) {
+      issues.push({ field: 'sources.id', code: 'sources.id_invalid' });
+    } else {
+      sourceIds.add(String(source.id));
+    }
+    if (source.bibliography !== undefined && !hasText(source.bibliography)) {
+      issues.push({ field: 'sources.bibliography', code: 'sources.bibliography_invalid' });
+    }
+  }
+  if (Array.isArray(value.sections)) validateProfileSections(value.sections, sourceIds, 'sections', issues);
+
+  const validateCitedCollection = (
+    field: string,
+    isValid: (item: Record<string, unknown>) => boolean,
+  ) => {
+    if (value[field] === undefined) return;
+    if (!Array.isArray(value[field]) || value[field].some((item) => !isRecord(item) || !isValid(item))) {
+      issues.push({ field, code: field + '.invalid' });
+      return;
+    }
+    (value[field] as unknown[]).forEach((item, index) => {
+      if (isRecord(item)) validateCitationRefs(item.citations, sourceIds, field + '.' + index + '.citations', issues);
+    });
+  };
+
+  validateCitedCollection('distinctions', (item) =>
+    hasText(item.label) && hasText(item.title) && hasText(item.explanation) &&
+    Array.isArray(item.citations) && item.citations.length > 0,
+  );
+  validateCitedCollection('debates', (item) =>
+    hasText(item.title) && hasText(item.position) && hasText(item.objection) &&
+    hasText(item.response) && hasText(item.openQuestion) &&
+    Array.isArray(item.citations) && item.citations.length > 0,
+  );
+  validateCitedCollection('editorialNotes', (item) =>
+    hasText(item.label) && hasText(item.text) && Array.isArray(item.citations) && item.citations.length > 0,
+  );
+
+  const ideaRelationTypes = [
+    'authored', 'discusses', 'developed', 'criticized', 'influenced', 'influenced-by',
+    'associated-with', 'scholarly-debate', 'related-to', 'contrasts-with',
+    'conceptually-overlaps', 'historically-connected',
+  ];
+  validateCitedCollection('relationships', (item) =>
+    ['philosopher', 'idea', 'work'].includes(String(item.targetKind)) &&
+    /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(item.targetSlug ?? '')) && hasText(item.targetTitle) &&
+    ideaRelationTypes.includes(String(item.type)) && hasText(item.note) &&
+    Array.isArray(item.citations) && item.citations.length > 0,
+  );
+  validateCitedCollection('recommendedReading', (item) =>
+    /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(item.workSlug ?? '')) && hasText(item.note) &&
+    Array.isArray(item.citations) && item.citations.length > 0,
+  );
+}
+
 export function validateContentPayload(
   kind: ContentKind,
   slug: string,
@@ -306,6 +388,7 @@ export function validateContentPayload(
 
   if (kind === 'philosopher') requireText(value, 'lifespan', issues);
   if (kind === 'philosopher' && Array.isArray(value.sources)) validateOptionalPhilosopherData(value, value.sources, issues);
+  if (kind === 'idea' && Array.isArray(value.sources)) validateOptionalIdeaData(value, value.sources, issues);
   if (kind === 'work') {
     for (const field of ['author', 'originalTitle', 'compositionDate', 'translator', 'readingLabel', 'rightsNote']) {
       requireText(value, field, issues);

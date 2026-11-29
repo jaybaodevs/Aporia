@@ -22,6 +22,96 @@ function isRecord(value) {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
+function validateIdeaPayload(payload, issues) {
+  for (const field of ['category', 'subtitle', 'centralQuestion']) {
+    if (payload[field] !== undefined && !hasText(payload[field])) issues.push(field);
+  }
+  for (const field of ['alternativeTerms', 'inquiryAreas']) {
+    if (payload[field] !== undefined && (!Array.isArray(payload[field]) || payload[field].some((item) => !hasText(item)))) {
+      issues.push(field);
+    }
+  }
+
+  const sourceIds = new Set();
+  if (Array.isArray(payload.sources)) {
+    for (const source of payload.sources) {
+      if (!isRecord(source) || source.id === undefined) continue;
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(source.id)) || sourceIds.has(String(source.id))) {
+        issues.push('sources.id');
+      } else {
+        sourceIds.add(String(source.id));
+      }
+      if (source.bibliography !== undefined && !hasText(source.bibliography)) issues.push('sources.bibliography');
+    }
+  }
+
+  const validateCitations = (citations, field) => {
+    if (!Array.isArray(citations) || citations.length === 0) {
+      issues.push(field);
+      return;
+    }
+    for (const citation of citations) {
+      if (!isRecord(citation) || !hasText(citation.sourceId) ||
+        (citation.locator !== undefined && !hasText(citation.locator))) {
+        issues.push(field);
+      } else if (!sourceIds.has(citation.sourceId)) {
+        issues.push(field + '.sourceId');
+      }
+    }
+  };
+
+  if (Array.isArray(payload.sections)) {
+    for (const [sectionIndex, section] of payload.sections.entries()) {
+      if (!isRecord(section) || section.paragraphCitations === undefined) continue;
+      if (!Array.isArray(section.paragraphCitations) || !Array.isArray(section.paragraphs) ||
+        section.paragraphCitations.length !== section.paragraphs.length) {
+        issues.push('sections.paragraphCitations');
+        continue;
+      }
+      section.paragraphCitations.forEach((refs, paragraphIndex) => {
+        if (!Array.isArray(refs)) issues.push('sections.paragraphCitations');
+        else refs.forEach((ref) => validateCitations([ref], 'sections.' + sectionIndex + '.paragraphCitations.' + paragraphIndex));
+      });
+    }
+  }
+
+  const validateItems = (field, predicate) => {
+    if (payload[field] === undefined) return;
+    if (!Array.isArray(payload[field])) {
+      issues.push(field);
+      return;
+    }
+    payload[field].forEach((item, index) => {
+      if (!isRecord(item) || !predicate(item)) {
+        issues.push(field);
+        return;
+      }
+      validateCitations(item.citations, field + '.' + index + '.citations');
+    });
+  };
+
+  validateItems('distinctions', (item) =>
+    hasText(item.label) && hasText(item.title) && hasText(item.explanation) &&
+    Array.isArray(item.citations) && item.citations.length > 0);
+  validateItems('debates', (item) =>
+    hasText(item.title) && hasText(item.position) && hasText(item.objection) &&
+    hasText(item.response) && hasText(item.openQuestion) && Array.isArray(item.citations) && item.citations.length > 0);
+  validateItems('editorialNotes', (item) =>
+    hasText(item.label) && hasText(item.text) && Array.isArray(item.citations) && item.citations.length > 0);
+  const relationTypes = new Set([
+    'authored', 'discusses', 'developed', 'criticized', 'influenced', 'influenced-by',
+    'associated-with', 'scholarly-debate', 'related-to', 'contrasts-with',
+    'conceptually-overlaps', 'historically-connected',
+  ]);
+  validateItems('relationships', (item) =>
+    ['philosopher', 'idea', 'work'].includes(String(item.targetKind)) &&
+    /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(item.targetSlug ?? '')) && hasText(item.targetTitle) &&
+    relationTypes.has(String(item.type)) && hasText(item.note) && Array.isArray(item.citations) && item.citations.length > 0);
+  validateItems('recommendedReading', (item) =>
+    /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(item.workSlug ?? '')) && hasText(item.note) &&
+    Array.isArray(item.citations) && item.citations.length > 0);
+}
+
 export function validateDraftPayload(kind, slug, payload) {
   const issues = [];
   const require = (value, field) => { if (!hasText(value)) issues.push(field); };
@@ -39,6 +129,7 @@ export function validateDraftPayload(kind, slug, payload) {
       section.paragraphs.length === 0 || section.paragraphs.some((paragraph) => !hasText(paragraph)))) issues.push('sections');
     if (!Array.isArray(payload.sources) || payload.sources.length === 0 || payload.sources.some((source) =>
       !isRecord(source) || !hasText(source.label) || !isHttpsUrl(source.href))) issues.push('sources');
+    if (kind === 'idea') validateIdeaPayload(payload, issues);
     if (kind === 'philosopher') require(payload.lifespan, 'lifespan');
     if (kind === 'work') {
       for (const field of ['author', 'originalTitle', 'compositionDate', 'translator', 'readingLabel', 'rightsNote']) require(payload[field], field);

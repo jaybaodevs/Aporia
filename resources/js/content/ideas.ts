@@ -1,7 +1,7 @@
 import { makeIdea } from './factories';
 import { encyclopediaSource as sep } from './references';
 
-export const ideaEntries = [
+const baseIdeaEntries = [
   makeIdea({
     slug: 'eudaimonia',
     title: 'Eudaimonia',
@@ -310,4 +310,6 @@ export const ideaEntries = [
       'No-self should not be reduced to the claim that people do not exist or have no continuity. Buddhist traditions and modern scholarship debate how personal identity and responsibility work without a permanent essence.',
     sources: [sep('Nāgārjuna', 'nagarjuna'), sep('Buddha', 'buddha')],
   }),
-] as const;
+];
+
+export const ideaEntries = baseIdeaEntries;

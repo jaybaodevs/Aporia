@@ -6,7 +6,7 @@ import {
   useDirectoryState,
   type DirectoryStateConfig,
 } from '../hooks/use-directory-state';
-import { ideaSearchText, sortIdeas } from '../content/directory-content';
+import { ideaCategoryOptions, ideaSearchText, sortIdeas } from '../content/directory-content';
 import type { IdeaEntry } from '../content/library';
 
 const ideaSortOptions = [
@@ -14,23 +14,56 @@ const ideaSortOptions = [
   { value: 'name-asc', label: 'Name: A–Z' },
 ] as const;
 
-const ideaDirectoryConfig: DirectoryStateConfig = {
-  filters: {},
-  sorts: ideaSortOptions.map((option) => option.value),
-  defaultSort: 'curated',
-};
+const ideaSortValues = ideaSortOptions.map((option) => option.value);
 
-export function IdeaCard({ entry }: { entry: IdeaEntry }) {
+export function IdeaCard({
+  entry,
+  relationshipNote,
+  variant = 'related',
+}: {
+  entry: IdeaEntry;
+  relationshipNote?: string;
+  variant?: 'directory' | 'related';
+}) {
+  const href = '/ideas/' + entry.slug + '/';
+
+  if (variant === 'directory') {
+    return (
+      <li className="idea-directory__item idea-directory__item--showcase">
+        <article className="idea-directory__card idea-directory__card--showcase">
+          <div className="idea-directory__showcase-main">
+            <EntryArtwork artwork={entry.artwork} />
+            <div className="idea-directory__copy idea-directory__showcase-copy">
+              <p className="eyebrow idea-directory__kind">{entry.category?.trim() || 'Concept'}</p>
+              <h2><a className="idea-directory__profile-link" href={href}>{entry.title}</a></h2>
+              {entry.centralQuestion?.trim() && (
+                <p className="idea-directory__central-question">{entry.centralQuestion}</p>
+              )}
+              <p className="idea-directory__summary">{entry.summary}</p>
+            </div>
+          </div>
+          <footer className="idea-directory__footer">
+            <div className="idea-directory__rule" aria-hidden="true" />
+            <a className="idea-directory__explore" href={href}>
+              Explore concept <span aria-hidden="true">↗</span>
+            </a>
+          </footer>
+        </article>
+      </li>
+    );
+  }
+
   return (
     <li className="idea-directory__item">
       <article className="idea-directory__card">
         <EntryArtwork artwork={entry.artwork} />
         <div className="idea-directory__copy">
           <p className="eyebrow idea-directory__kind">Concept</p>
-          <h2><a className="idea-directory__profile-link" href={'/ideas/' + entry.slug + '/'}>{entry.title}</a></h2>
+          <h2><a className="idea-directory__profile-link" href={href}>{entry.title}</a></h2>
           <p className="idea-directory__summary">{entry.summary}</p>
+          {relationshipNote && <p className="idea-directory__relationship-note">{relationshipNote}</p>}
           <div className="idea-directory__rule" aria-hidden="true" />
-          <a className="idea-directory__explore" href={'/ideas/' + entry.slug + '/'}>
+          <a className="idea-directory__explore" href={href}>
             Explore concept <span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -40,12 +73,25 @@ export function IdeaCard({ entry }: { entry: IdeaEntry }) {
 }
 
 export default function IdeaDirectory({ entries }: { entries: IdeaEntry[] }) {
-  const { state, update } = useDirectoryState(ideaDirectoryConfig);
+  const categories = useMemo(() => ideaCategoryOptions(entries), [entries]);
+  const categoryOptions = useMemo(() => [
+    { value: 'all', label: `All categories (${entries.length})` },
+    ...categories.map(({ value, count }) => ({ value, label: `${value} (${count})` })),
+  ], [categories, entries.length]);
+  const config = useMemo<DirectoryStateConfig>(() => ({
+    filters: { category: categories.map(({ value }) => value) },
+    sorts: ideaSortValues,
+    defaultSort: 'curated',
+  }), [categories]);
+  const { state, update } = useDirectoryState(config);
   const toolbarRef = useRef<HTMLDivElement>(null);
+  const activeCategory = state.filters.category ?? 'all';
   const matches = useMemo(() => {
     const term = state.query.trim().toLocaleLowerCase();
-    return sortIdeas(entries.filter((entry) => !term || ideaSearchText(entry).includes(term)), state.sort);
-  }, [entries, state.query, state.sort]);
+    return sortIdeas(entries.filter((entry) =>
+      (activeCategory === 'all' || entry.category?.trim() === activeCategory)
+      && (!term || ideaSearchText(entry).includes(term))), state.sort);
+  }, [activeCategory, entries, state.query, state.sort]);
 
   const pageCount = Math.max(1, Math.ceil(matches.length / state.pageSize));
   useEffect(() => {
@@ -57,10 +103,10 @@ export default function IdeaDirectory({ entries }: { entries: IdeaEntry[] }) {
   const pageEntries = matches.slice(firstIndex, firstIndex + state.pageSize);
   const first = firstIndex + 1;
   const end = firstIndex + pageEntries.length;
-  const hasCriteria = Boolean(state.query.trim()) || state.sort !== 'curated' || state.pageSize !== 12;
+  const hasCriteria = Boolean(state.query.trim()) || activeCategory !== 'all' || state.sort !== 'curated' || state.pageSize !== 12;
 
   function clearFilters() {
-    update({ query: '', filters: {}, sort: 'curated', pageSize: 12, page: 1 });
+    update({ query: '', filters: { category: 'all' }, sort: 'curated', pageSize: 12, page: 1 });
   }
 
   return (
@@ -73,6 +119,12 @@ export default function IdeaDirectory({ entries }: { entries: IdeaEntry[] }) {
             <input type="search" placeholder="Search concepts and questions…" value={state.query}
               onChange={(event) => update({ ...state, query: event.currentTarget.value, page: 1 }, 'replaceState')} />
           </label>
+          <DirectorySelect
+            label="Category"
+            value={activeCategory}
+            options={categoryOptions}
+            onChange={(category) => update({ ...state, filters: { ...state.filters, category }, page: 1 })}
+          />
           <DirectorySelect
             label="Sort ideas"
             value={state.sort}
@@ -94,7 +146,7 @@ export default function IdeaDirectory({ entries }: { entries: IdeaEntry[] }) {
 
         {pageEntries.length > 0 ? (
           <ul className="idea-directory__grid">
-            {pageEntries.map((entry) => <IdeaCard key={entry.slug} entry={entry} />)}
+            {pageEntries.map((entry) => <IdeaCard key={entry.slug} entry={entry} variant="directory" />)}
           </ul>
         ) : (
           <div className="directory-empty" role="status">

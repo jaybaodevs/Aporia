@@ -72,7 +72,12 @@ function PortraitPlaceholder({ entry }: { entry: PhilosopherEntry }) {
   );
 }
 
-function PhilosopherCard({ entry, index, entering }: { entry: PhilosopherEntry; index: number; entering: boolean }) {
+export function PhilosopherCard({ entry, index, entering, relationshipNote }: {
+  entry: PhilosopherEntry;
+  index: number;
+  entering: boolean;
+  relationshipNote?: string;
+}) {
   return (
     <li className="philosopher-directory__item">
       <article className={`philosopher-directory__card${entering ? ' philosopher-directory__card--entering' : ''}`} style={{ '--directory-index': index } as CSSProperties}>
@@ -85,6 +90,7 @@ function PhilosopherCard({ entry, index, entering }: { entry: PhilosopherEntry; 
           <h2>{entry.title}</h2>
           <p className="philosopher-directory__lifespan">{entry.lifespan}</p>
           <p className="philosopher-directory__summary">{entry.summary}</p>
+          {relationshipNote && <p className="philosopher-directory__relationship-note">{relationshipNote}</p>}
           <p className="philosopher-directory__explore" aria-hidden="true">
             Explore profile <span>↗</span>
           </p>

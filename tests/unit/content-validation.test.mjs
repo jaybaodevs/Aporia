@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { validateArtworkUpload, validateContentPayload } from '../../resources/js/content/admin-content.ts';
@@ -180,6 +181,48 @@ test('rejects profile citations that do not resolve to the bibliography', () => 
   assert.ok(validateContentPayload('philosopher', 'friedrich-nietzsche', payload).some(({ code }) => code === 'citations.source_missing'));
 });
 
+test('validates sourced Ideas editorial metadata and rejects unresolved citations', () => {
+  const richIdea = {
+    ...ideaPayload,
+    sources: [{ id: 'sep-confucius', label: 'Stanford Encyclopedia of Philosophy: Confucius', href: 'https://plato.stanford.edu/entries/confucius/' }],
+    centralQuestion: 'How can care become a practiced virtue?',
+    category: 'Ethics and political philosophy',
+    alternativeTerms: ['benevolence', 'humaneness'],
+    inquiryAreas: ['Ethics', 'Moral psychology'],
+    sections: [{
+      heading: 'Meaning and practice',
+      paragraphs: ['A concise, sourced account.'],
+      paragraphCitations: [[{ sourceId: 'sep-confucius', locator: 'Virtues and Character Formation' }]],
+    }],
+    relationships: [{
+      targetKind: 'philosopher',
+      targetSlug: 'confucius',
+      targetTitle: 'Confucius',
+      type: 'discusses',
+      note: 'The Analects presents this virtue through questions of conduct and relationship.',
+      citations: [{ sourceId: 'sep-confucius', locator: 'Virtues and Character Formation' }],
+    }],
+    distinctions: [{
+      label: '01',
+      title: 'A cultivated disposition',
+      explanation: 'The term names a quality expressed through relationships and practice.',
+      citations: [{ sourceId: 'sep-confucius' }],
+    }],
+  };
+  assert.deepEqual(validateContentPayload('idea', 'ren', richIdea), []);
+
+  const unresolved = structuredClone(richIdea);
+  unresolved.relationships[0].citations[0].sourceId = 'missing-source';
+  assert.ok(validateContentPayload('idea', 'ren', unresolved).some(({ code }) => code === 'citations.source_missing'));
+
+  const malformed = structuredClone(richIdea);
+  malformed.centralQuestion = ' ';
+  malformed.distinctions[0].citations = [];
+  const codes = validateContentPayload('idea', 'ren', malformed).map(({ code }) => code);
+  assert.ok(codes.includes('centralQuestion.required'));
+  assert.ok(codes.includes('distinctions.invalid'));
+});
+
 test('rejects malformed profile timeline precision and relationship types', () => {
   const payload = {
     ...philosopherPayload,
@@ -210,6 +253,120 @@ test('validates each authored Ancient batch-one philosopher payload', async () =
     assert.equal(record.slug, slug);
     assert.ok(['standard', 'comprehensive'].includes(record.payload.editorialDepth));
     assert.deepEqual(validateContentPayload(record.kind, record.slug, record.payload), []);
+  }
+});
+
+test('validates all authored Idea articles against the existing 30-entry catalog', async () => {
+  const records = JSON.parse(await readFile(new URL('../../resources/content/idea-expansion.json', import.meta.url), 'utf8'));
+  const catalog = await readFile(new URL('../../resources/js/content/ideas.ts', import.meta.url), 'utf8');
+  const baseline = await readFile(new URL('../../resources/js/content/library.ts', import.meta.url), 'utf8');
+  const catalogSlugs = [
+    ...[...catalog.matchAll(/slug:\s*'([^']+)'/g)].map((match) => match[1]),
+    ...[...baseline.matchAll(/kind:\s*'idea',\s*slug:\s*'([^']+)'/g)].map((match) => match[1]),
+  ].sort();
+
+  assert.equal(records.length, 30);
+  assert.deepEqual(records.map((record) => record.slug).sort(), catalogSlugs);
+  for (const record of records) {
+    assert.equal(Object.hasOwn(record, 'summary'), false, record.slug + ': preserve the existing directory summary');
+    assert.equal(Object.hasOwn(record, 'artwork'), false, record.slug + ': preserve existing artwork and attribution');
+    assert.ok(record.centralQuestion, record.slug + ': central question');
+    assert.ok(record.category, record.slug + ': category');
+    assert.ok(record.sections.length >= 4, record.slug + ': article sections');
+    const sourceIds = new Set(record.sources.map((source) => source.id));
+    const sections = record.sections.map((section) => ({
+      heading: section.heading,
+      paragraphs: section.paragraphs.map(({ text }) => text),
+      paragraphCitations: section.paragraphs.map(({ citations }) => citations),
+    }));
+    for (const section of record.sections) {
+      assert.equal(section.paragraphs.every(({ citations }) => citations.length > 0), true, record.slug + ': uncited paragraph in ' + section.heading);
+      assert.equal(section.paragraphs.every(({ citations }) => citations.every(({ sourceId }) => sourceIds.has(sourceId))), true, record.slug + ': citation source missing');
+    }
+    const payload = {
+      title: record.slug,
+      summary: 'A concise directory summary remains in the existing catalog.',
+      artwork: { kind: 'concept', src: '/images/ideas/concept.svg', alt: 'Original concept illustration.', credit: 'Original conceptual artwork by Aporia.' },
+      category: record.category,
+      alternativeTerms: record.alternativeTerms,
+      subtitle: record.subtitle,
+      centralQuestion: record.centralQuestion,
+      inquiryAreas: record.inquiryAreas,
+      sections,
+      sources: record.sources,
+      distinctions: record.distinctions,
+      debates: record.debates,
+      editorialNotes: record.editorialNotes,
+      relationships: record.relationships,
+      recommendedReading: record.recommendedReading,
+    };
+    assert.deepEqual(validateContentPayload('idea', record.slug, payload), [], record.slug);
+  }
+});
+
+test('keeps authored Idea articles free of repeated section headings and exact duplicate paragraphs', async () => {
+  const records = JSON.parse(await readFile(new URL('../../resources/content/idea-expansion.json', import.meta.url), 'utf8'));
+
+  for (const record of records) {
+    const headings = record.sections.map(({ heading }) => heading.trim());
+    assert.equal(new Set(headings).size, headings.length, record.slug + ': repeated section heading');
+
+    const paragraphs = record.sections.flatMap(({ paragraphs }) => paragraphs.map(({ text }) => text.trim()));
+    assert.equal(new Set(paragraphs).size, paragraphs.length, record.slug + ': exact duplicate paragraph');
+
+    for (const section of record.sections) {
+      for (const paragraph of section.paragraphs) {
+        const sourceIds = paragraph.citations.map(({ sourceId }) => sourceId);
+        assert.equal(new Set(sourceIds).size, sourceIds.length, record.slug + ': duplicate source citation');
+      }
+    }
+  }
+});
+
+test('keeps authored Idea relationships and reading recommendations on existing catalog routes', async () => {
+  const records = JSON.parse(await readFile(new URL('../../resources/content/idea-expansion.json', import.meta.url), 'utf8'));
+  const [ideas, baseline, philosophers, works] = await Promise.all([
+    readFile(new URL('../../resources/js/content/ideas.ts', import.meta.url), 'utf8'),
+    readFile(new URL('../../resources/js/content/library.ts', import.meta.url), 'utf8'),
+    readFile(new URL('../../resources/js/content/philosophers.ts', import.meta.url), 'utf8'),
+    readFile(new URL('../../resources/js/content/works.ts', import.meta.url), 'utf8'),
+  ]);
+  const slugs = (text) => new Set([...text.matchAll(/slug:\s*'([^']+)'/g)].map((match) => match[1]));
+  const ideaSlugs = slugs(ideas);
+  for (const match of baseline.matchAll(/kind:\s*'idea',\s*slug:\s*'([^']+)'/g)) ideaSlugs.add(match[1]);
+  const philosopherSlugs = slugs(philosophers);
+  for (const match of baseline.matchAll(/kind:\s*'philosopher',\s*slug:\s*'([^']+)'/g)) philosopherSlugs.add(match[1]);
+  const workSlugs = slugs(works);
+
+  for (const entry of records) {
+    for (const relationship of entry.relationships ?? []) {
+      const targets = relationship.targetKind === 'idea'
+        ? ideaSlugs
+        : relationship.targetKind === 'philosopher' ? philosopherSlugs : workSlugs;
+      assert.ok(targets.has(relationship.targetSlug), `${entry.slug} links to missing ${relationship.targetKind}:${relationship.targetSlug}`);
+    }
+    for (const recommendation of entry.recommendedReading ?? []) {
+      assert.ok(workSlugs.has(recommendation.workSlug), `${entry.slug} recommends missing work:${recommendation.workSlug}`);
+    }
+  }
+});
+
+test('exports the expanded article payload for every existing Idea, including Nihilism', async () => {
+  const compile = spawnSync(process.execPath, ['node_modules/typescript/bin/tsc', '-p', 'tsconfig.build.json'], {
+    cwd: process.cwd(), stdio: 'ignore',
+  });
+  assert.equal(compile.status, 0, 'compile the static catalog before exporting it');
+  const authored = JSON.parse(await readFile(new URL('../../resources/content/idea-expansion.json', import.meta.url), 'utf8'));
+  const { readStaticContent } = await import('../../scripts/static-content-export.mjs');
+  const { entries } = await readStaticContent();
+
+  assert.equal(entries.filter((entry) => entry.kind === 'idea').length, 30);
+  for (const record of authored) {
+    const entry = entries.find((candidate) => candidate.kind === 'idea' && candidate.slug === record.slug);
+    assert.ok(entry, record.slug + ': static catalog route exists');
+    assert.equal(entry.sections.length, record.sections.length, record.slug + ': expanded sections reach the renderer');
+    assert.equal(entry.centralQuestion, record.centralQuestion, record.slug + ': editorial question reaches the renderer');
+    assert.equal(entry.sources.length, record.sources.length, record.slug + ': expanded bibliography reaches the renderer');
   }
 });
 

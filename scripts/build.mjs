@@ -8,6 +8,7 @@ import { rollup } from 'rollup';
 import { loadPublishedContent } from './published-content.mjs';
 import { resolveBuildContentSource } from './build-content-source.mjs';
 import { createLocalProfileOverride } from './local-profile-override.mjs';
+import { contentJson } from './rollup-content-json.mjs';
 
 const projectRoot = resolve();
 const localPreviewEnabled = process.env.APORIA_LOCAL_PROFILE_OVERRIDE === '1';
@@ -53,6 +54,7 @@ const browserBundle = await rollup({
     }),
     nodeResolve({ browser: true }),
     commonjs(),
+    contentJson(),
   ],
 });
 
@@ -77,6 +79,7 @@ const rendererBundle = await rollup({
     }),
     nodeResolve({ browser: false }),
     commonjs(),
+    contentJson(),
   ],
 });
 

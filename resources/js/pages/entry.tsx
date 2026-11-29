@@ -1,6 +1,7 @@
 import EntryList from '../components/entry-list';
 import EntryArtwork from '../components/entry-artwork';
 import PhilosopherProfile from '../components/philosopher-profile';
+import IdeaProfile from '../components/idea-profile';
 import {
   collectionHref,
   entryKindLabel,
@@ -14,14 +15,12 @@ type EntryPageProps = {
 
 export default function EntryPage({ entry }: EntryPageProps) {
   if (entry.kind === 'philosopher') return <PhilosopherProfile entry={entry} />;
+  if (entry.kind === 'idea') return <IdeaProfile entry={entry} />;
 
-  const relatedEntries =
-    entry.kind === 'idea'
-        ? libraryEntries.filter((candidate) => candidate.kind === 'philosopher')
-        : libraryEntries.filter(
-            (candidate) =>
-              candidate.kind === 'philosopher' && candidate.title === entry.author,
-          );
+  const relatedEntries = libraryEntries.filter(
+    (candidate) =>
+      candidate.kind === 'philosopher' && candidate.title === entry.author,
+  );
   return (
     <div className="reading-page page-frame">
       <nav className="breadcrumbs" aria-label="Breadcrumb">

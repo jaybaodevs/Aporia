@@ -74,10 +74,24 @@ export function sortWorks(entries: WorkEntry[], sort: string): WorkEntry[] {
 export function ideaSearchText(entry: IdeaEntry): string {
   return [
     entry.title,
+    entry.category ?? '',
+    entry.centralQuestion ?? '',
+    ...(entry.inquiryAreas ?? []),
     entry.summary,
     ...entry.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...(section.subsections ?? []).flatMap((subsection) => [subsection.heading, ...subsection.paragraphs])]),
     ...entry.sources.map((source) => source.label),
   ].join(' ').toLocaleLowerCase();
+}
+
+export function ideaCategoryOptions(entries: IdeaEntry[]): Array<{ value: string; count: number }> {
+  const counts = new Map<string, number>();
+  for (const entry of entries) {
+    const category = entry.category?.trim();
+    if (category) counts.set(category, (counts.get(category) ?? 0) + 1);
+  }
+  return [...counts.entries()]
+    .map(([value, count]) => ({ value, count }))
+    .sort((a, b) => a.value.localeCompare(b.value, 'en'));
 }
 
 export function sortIdeas(entries: IdeaEntry[], sort: string): IdeaEntry[] {

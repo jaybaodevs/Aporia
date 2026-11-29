@@ -15,6 +15,8 @@
     "migrate:profiles:local": "npm run typecheck && node scripts/migrate-content.mjs --profiles-only",
     "migrate:content:hosted": "npm run typecheck && node scripts/migrate-content-hosted.mjs",
     "migrate:profiles:hosted": "npm run typecheck && node scripts/migrate-content-hosted.mjs --profiles-only",
+    "publish:ideas:hosted": "npm run typecheck && node scripts/migrate-content-hosted.mjs --ideas-only",
+    "sync:ideas:hosted-drafts": "npm run typecheck && node scripts/sync-ideas-drafts-hosted.mjs",
     "test:db": "supabase test db",
     "test:publish-local": "node scripts/test-local-publish.mjs",
     "test:e2e": "node scripts/test-e2e.mjs"

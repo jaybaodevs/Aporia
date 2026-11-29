@@ -89,7 +89,22 @@ export function migrationAction(existingVersion, payload) {
   return 'save_new_draft';
 }
 
-export function planHostedImport(payload, versions, { replacePublished = false } = {}) {
+export function planHostedImport(payload, versions, { replacePublished = false, requireExistingDraft = false } = {}) {
+  if (requireExistingDraft) {
+    const drafts = versions.filter((version) => version.status === 'draft');
+    if (drafts.length > 1) return { action: 'conflict' };
+    if (drafts.length === 1) {
+      return migrationAction(drafts[0], payload) === 'publish_existing_draft'
+        ? { action: 'publish_existing_draft' }
+        : { action: 'conflict' };
+    }
+
+    const latestPublished = versions.find((version) => version.status === 'published');
+    return latestPublished && migrationAction(latestPublished, payload) === 'skip'
+      ? { action: 'skip' }
+      : { action: 'conflict' };
+  }
+
   const latestPublished = versions.find((version) => version.status === 'published');
   if (latestPublished) {
     const publishedAction = migrationAction(latestPublished, payload);
@@ -105,6 +120,22 @@ export function planHostedImport(payload, versions, { replacePublished = false }
   if (existingDraft) {
     return { action: migrationAction(existingDraft, payload) === 'publish_existing_draft' ? 'publish_existing_draft' : 'conflict' };
   }
+
+  return { action: 'save_new_draft' };
+}
+
+export function planIdeaDraftSync(payload, versions) {
+  if (!payload || typeof payload !== 'object' || Array.isArray(payload) || !Array.isArray(versions)) {
+    throw new Error('Idea draft sync requires a content payload and version list.');
+  }
+
+  const existingDraft = versions.find((version) => version.status === 'draft');
+  if (existingDraft) {
+    return { action: isSamePayload(existingDraft.payload, payload) ? 'skip' : 'conflict' };
+  }
+
+  const latestPublished = versions.find((version) => version.status === 'published');
+  if (latestPublished && isSamePayload(latestPublished.payload, payload)) return { action: 'skip' };
 
   return { action: 'save_new_draft' };
 }

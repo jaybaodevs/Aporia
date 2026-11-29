@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { normalizeMigrationRecords, normalizeExpandedProfileRecords, migrationAction, planHostedImport, mergeExpandedProfiles } from '../../scripts/migrate-content-core.mjs';
+import { normalizeMigrationRecords, normalizeExpandedProfileRecords, migrationAction, planHostedImport, planIdeaDraftSync, mergeExpandedProfiles } from '../../scripts/migrate-content-core.mjs';
 
 const idea = {
   kind: 'idea', slug: 'ren', title: 'Ren', summary: 'A relational ethical ideal.',
@@ -65,6 +65,27 @@ test('skips identical hosted publishes and resumes an identical interrupted draf
   assert.deepEqual(planHostedImport(idea, [{ status: 'published', payload: idea }]), { action: 'skip' });
   assert.deepEqual(planHostedImport(idea, [{ status: 'draft', payload: idea }]), { action: 'publish_existing_draft' });
   assert.deepEqual(planHostedImport(idea, []), { action: 'save_new_draft' });
+});
+
+test('batch publication refuses to create new drafts when an approved draft is missing', () => {
+  const olderPublished = { status: 'published', payload: { ...idea, summary: 'Earlier summary.' } };
+  assert.deepEqual(planHostedImport(idea, [olderPublished], { replacePublished: true, requireExistingDraft: true }), { action: 'conflict' });
+  assert.deepEqual(planHostedImport(idea, [], { replacePublished: true, requireExistingDraft: true }), { action: 'conflict' });
+  assert.deepEqual(planHostedImport(idea, [{ status: 'draft', payload: { ...idea, title: 'Unapproved edit' } }], { replacePublished: true, requireExistingDraft: true }), { action: 'conflict' });
+  assert.deepEqual(planHostedImport(idea, [{ status: 'published', payload: idea }, { status: 'draft', payload: { ...idea, title: 'Unapproved edit' } }], { replacePublished: true, requireExistingDraft: true }), { action: 'conflict' });
+  assert.deepEqual(planHostedImport(idea, [{ status: 'published', payload: idea }], { replacePublished: true, requireExistingDraft: true }), { action: 'skip' });
+});
+
+test('plans Idea draft sync without replacing published content or owner drafts', () => {
+  assert.deepEqual(planIdeaDraftSync(idea, []), { action: 'save_new_draft' });
+  assert.deepEqual(planIdeaDraftSync(idea, [{ status: 'published', payload: { ...idea, summary: 'Existing published summary.' } }]), { action: 'save_new_draft' });
+  assert.deepEqual(planIdeaDraftSync(idea, [{ status: 'published', payload: idea }]), { action: 'skip' });
+  assert.deepEqual(planIdeaDraftSync(idea, [{ status: 'draft', payload: idea }]), { action: 'skip' });
+  assert.deepEqual(planIdeaDraftSync(idea, [{ status: 'draft', payload: { ...idea, title: 'Owner draft in progress' } }]), { action: 'conflict' });
+  assert.deepEqual(planIdeaDraftSync(idea, [
+    { status: 'draft', payload: { ...idea, title: 'Owner draft in progress' } },
+    { status: 'published', payload: idea },
+  ]), { action: 'conflict' });
 });
 
 test('replaces catalog philosopher content with the authored expanded payloads', () => {

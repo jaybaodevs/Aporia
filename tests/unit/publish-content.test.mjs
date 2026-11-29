@@ -88,3 +88,14 @@ test('rejects incomplete or unsafe content before publication', () => {
     sources: [{ label: 'Source', href: 'http://example.test' }],
   }).length >= 2);
 });
+
+test('returns validation issues for malformed cited Idea sections instead of throwing', () => {
+  const malformed = {
+    ...basePayload,
+    summary: 'A sourced Idea with a malformed section.',
+    sections: [{ heading: 'Definition', paragraphCitations: [[]] }],
+    sources: [{ id: 'source', label: 'Reference', href: 'https://example.test/reference' }],
+  };
+  assert.doesNotThrow(() => validateDraftPayload('idea', 'careful-idea', malformed));
+  assert.ok(validateDraftPayload('idea', 'careful-idea', malformed).length > 0);
+});

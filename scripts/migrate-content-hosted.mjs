@@ -57,7 +57,7 @@ function countKinds(records) {
   ]));
 }
 
-async function prepareImport(client, records, { replacePublished = false } = {}) {
+async function prepareImport(client, records, { replacePublished = false, requireExistingDraft = false } = {}) {
   const plans = [];
   const conflicts = [];
   for (const record of records) {
@@ -70,7 +70,7 @@ async function prepareImport(client, records, { replacePublished = false } = {})
       : { data: [], error: null };
     if (versionsResult.error) throw new Error('Could not read hosted content versions.');
     const versions = versionsResult.data ?? [];
-    const { action } = planHostedImport(record.payload, versions, { replacePublished });
+    const { action } = planHostedImport(record.payload, versions, { replacePublished, requireExistingDraft });
     plans.push({ record, item, versions, action });
     if (action === 'conflict') conflicts.push(record.kind + ':' + record.slug);
   }
@@ -120,6 +120,21 @@ async function importRecords(client, plans) {
   return { imported, skipped };
 }
 
+async function verifyPublishedIdeas(client, records) {
+  for (const record of records) {
+    const { data: item, error: itemError } = await client.from('content_items')
+      .select('id').eq('kind', 'idea').eq('slug', record.slug).maybeSingle();
+    if (itemError || !item) throw new Error('Could not verify the published Idea ' + record.slug + '.');
+    const { data: versions, error: versionsError } = await client.from('content_versions')
+      .select('id,version_number,status,payload').eq('content_item_id', item.id)
+      .order('version_number', { ascending: false });
+    if (versionsError || planHostedImport(record.payload, versions ?? []).action !== 'skip') {
+      throw new Error('The published Idea could not be verified for ' + record.slug + '.');
+    }
+  }
+  return records.length;
+}
+
 async function main() {
   const settings = validateHostedImportSettings(
     process.env.APORIA_HOSTED_SUPABASE_URL,
@@ -127,18 +142,28 @@ async function main() {
   );
   ensureCompiledContent();
   const profilesOnly = process.argv.includes('--profiles-only');
+  const ideasOnly = process.argv.includes('--ideas-only');
+  if (profilesOnly && ideasOnly) throw new Error('Choose either --profiles-only or --ideas-only.');
   let records;
   if (profilesOnly) {
     records = normalizeExpandedProfileRecords(await readExpandedPhilosopherRecords());
   } else {
     const source = await readStaticContent();
     records = normalizeMigrationRecords(source.entries, source.featuredQuotes);
+    if (ideasOnly) {
+      records = records.filter((record) => record.kind === 'idea');
+      if (records.length !== 30 || new Set(records.map((record) => record.slug)).size !== 30) {
+        throw new Error('Idea-only publication requires exactly 30 unique authored Ideas.');
+      }
+    }
   }
   const counts = countKinds(records);
   stdout.write('Target: hosted Aporia project (jyiewaqbmlcflpblunph)\n');
   stdout.write('Validated import: ' + JSON.stringify(counts) + ' — ' + records.length + ' records.\n');
   if (profilesOnly) {
     stdout.write('Profile-only mode publishes the authored expanded philosopher profiles; ideas, works, and featured quotes are untouched.\n');
+  } else if (ideasOnly) {
+    stdout.write('Idea-only mode publishes the 30 existing owner drafts and archives their prior published versions. Other content is untouched. No Vercel build is triggered.\n');
   } else {
     stdout.write('This publishes the initial catalog in Supabase. It does not deploy the public site.\n');
   }
@@ -159,16 +184,26 @@ async function main() {
       throw new Error('This account is not the configured owner.');
     }
     try {
-      const plans = await prepareImport(client, records, { replacePublished: profilesOnly });
+      const plans = await prepareImport(client, records, {
+        replacePublished: profilesOnly || ideasOnly,
+        requireExistingDraft: ideasOnly,
+      });
+      if (ideasOnly && plans.some((plan) => !['publish_existing_draft', 'skip'].includes(plan.action))) {
+        throw new Error('Idea-only publication found an Idea without a matching approved draft. No content was changed.');
+      }
       if (profilesOnly) {
         stdout.write('Profiles in scope: ' + plans.map((plan) => plan.record.slug).join(', ') + '\n');
+      } else if (ideasOnly) {
+        stdout.write('Ideas in scope: ' + plans.map((plan) => plan.record.slug).join(', ') + '\n');
       }
       const planned = plans.filter((plan) => plan.action !== 'skip').length;
       const alreadyCurrent = plans.length - planned;
       stdout.write('Ready to publish: ' + planned + ' record(s); already current: ' + alreadyCurrent + '.\n');
       const confirmation = profilesOnly
         ? 'PUBLISH ' + records.length + ' PHILOSOPHER PROFILES TO APORIA HOSTED PROJECT'
-        : 'IMPORT ' + records.length + ' RECORDS TO APORIA HOSTED PROJECT';
+        : ideasOnly
+          ? 'PUBLISH 30 APPROVED IDEA DRAFTS TO APORIA HOSTED PROJECT'
+          : 'IMPORT ' + records.length + ' RECORDS TO APORIA HOSTED PROJECT';
       const confirmRl = createInterface({ input: stdin, output: stdout });
       let response;
       try {
@@ -179,7 +214,8 @@ async function main() {
       if (response !== confirmation) throw new Error('Import cancelled; the hosted catalog was not changed.');
 
       const result = await importRecords(client, plans);
-      stdout.write(JSON.stringify({ ...result, counts }) + '\n');
+      const verified = ideasOnly ? await verifyPublishedIdeas(client, records) : null;
+      stdout.write(JSON.stringify({ ...result, counts, ...(ideasOnly ? { verifiedPublished: verified } : {}) }) + '\n');
     } finally {
       await client.auth.signOut({ scope: 'local' });
     }
