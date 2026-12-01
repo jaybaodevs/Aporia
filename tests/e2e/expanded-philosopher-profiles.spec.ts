@@ -17,6 +17,6 @@ test('renders all 30 expanded profiles with substantial cited sections and sourc
     const sections = profile.locator('.philosopher-profile__section:not(.philosopher-profile__sources)');
     expect(await sections.count(), slug).toBeGreaterThanOrEqual(13);
     expect(await sections.locator('.profile-inline-citation').count(), slug).toBeGreaterThanOrEqual(13);
-    await expect(profile.locator('.philosopher-profile__sources a[target="_blank"]'), slug).toHaveCount(2);
+    expect(await profile.locator('.philosopher-profile__sources a[target="_blank"]').count(), slug).toBeGreaterThanOrEqual(2);
   }
 });

@@ -29,15 +29,51 @@ const workDirectoryConfig: DirectoryStateConfig = {
 type WorkView = 'grid' | 'list';
 const workViewKey = 'aporia-library-view';
 
-export function WorkCard({ entry, view, relationshipNote }: { entry: WorkEntry; view: WorkView; relationshipNote?: string }) {
+export function WorkCard({ entry, view, relationshipNote, variant = 'directory' }: {
+  entry: WorkEntry;
+  view: WorkView;
+  relationshipNote?: string;
+  variant?: 'directory' | 'related';
+}) {
   const year = workYearFromCompositionDate(entry.compositionDate);
+  const href = '/library/works/' + entry.slug + '/';
+
+  if (variant === 'related') {
+    return (
+      <li className="work-directory__item work-directory__item--related">
+        <article className="related-content-card work-directory__card work-directory__card--related" data-card-variant="related">
+          <a className="work-directory__primary" href={href} aria-label={'Explore work: ' + entry.title}>
+            <EntryArtwork artwork={entry.artwork} />
+            <div className="work-directory__copy work-directory__copy--related">
+              <p className="eyebrow work-directory__kind">A philosophical work</p>
+              <h3>{entry.title}</h3>
+              <p className="work-directory__author">{entry.author}</p>
+              <p className="work-directory__metadata">
+                <span>{entry.compositionDate}</span>
+                <span>{entry.translator} translation</span>
+                <span>{entry.originalTitle}</span>
+                {entry.attribution && <span>{entry.attribution}</span>}
+              </p>
+              {relationshipNote && <p className="related-content-card__relationship">{relationshipNote}</p>}
+              {year === null && <p className="work-directory__date-note">Date uncertain</p>}
+              <span className="work-directory__explore">
+                Explore work <span aria-hidden="true">↗</span>
+              </span>
+            </div>
+          </a>
+        </article>
+      </li>
+    );
+  }
+
   return (
     <li className="work-directory__item">
       <article className={view === 'grid' ? 'work-directory__card' : 'work-directory__row'}>
+        <a className="work-directory__primary" href={href} aria-label={entry.title}>
         <EntryArtwork artwork={entry.artwork} />
         <div className="work-directory__copy">
           {view === 'grid' && <p className="eyebrow work-directory__kind">A philosophical work</p>}
-          <h2><a className="work-directory__profile-link" href={'/library/works/' + entry.slug + '/'}>{entry.title}</a></h2>
+          <h2>{entry.title}</h2>
           <p className="work-directory__author">{entry.author}</p>
           <p className="work-directory__metadata">
             <span>{entry.compositionDate}</span>
@@ -47,10 +83,11 @@ export function WorkCard({ entry, view, relationshipNote }: { entry: WorkEntry; 
           </p>
           {relationshipNote && <p className="work-directory__relationship-note">{relationshipNote}</p>}
           {year === null && <p className="work-directory__date-note">Date uncertain</p>}
-          <a className="work-directory__explore" href={'/library/works/' + entry.slug + '/'}>
+          <span className="work-directory__explore">
             Explore work <span aria-hidden="true">↗</span>
-          </a>
+          </span>
         </div>
+        </a>
       </article>
     </li>
   );

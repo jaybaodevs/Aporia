@@ -32,7 +32,7 @@ export const workEntries = [
     context:
       'The Republic moves between a proposed city, accounts of the soul, and images such as the cave and the sun. These arguments are staged through a dialogue and should be read with attention to their speakers and setting.',
     editionNote:
-      'Project Gutenberg ebook 1497 links Jowett’s English translation. It is a nineteenth-century translation; its wording and interpretive choices differ from modern editions.',
+      'The reading action opens Project Gutenberg ebook 1497, which carries Benjamin Jowett’s English translation. The expanded guide also cites Jowett’s Internet Classics Archive text at MIT; these are separate hosts for the same translation. Jowett’s nineteenth-century wording differs from modern editions.',
     readingHref: 'https://www.gutenberg.org/ebooks/1497',
     gutenbergId: 1497,
     sources: [sep('Plato', 'plato')],
@@ -49,7 +49,7 @@ export const workEntries = [
     context:
       'The speeches are framed as a recollection of a banquet, so the work’s claims about love arrive through a chain of reports and contrasting voices. Its philosophical argument and dramatic design work together.',
     editionNote:
-      'Project Gutenberg ebook 1600 carries Jowett’s translation and introductory material. The older English text is useful as a historical edition, not a substitute for comparing translations.',
+      'The reading action opens Project Gutenberg ebook 1600, Benjamin Jowett’s translation. The expanded guide also cites Jowett’s Internet Classics Archive text at MIT. These are separate hosts for the same older English translation, not separate translations.',
     readingHref: 'https://www.gutenberg.org/ebooks/1600',
     gutenbergId: 1600,
     sources: [sep('Plato', 'plato')],
@@ -60,13 +60,13 @@ export const workEntries = [
     author: 'Aristotle',
     originalTitle: 'Ἠθικὰ Νικομάχεια (Ethika Nikomacheia)',
     compositionDate: '4th century BCE; the surviving text reflects an editorial history',
-    translator: 'F. H. Peters',
+    translator: 'D. P. Chase',
     summary:
       'A set of ethical inquiries about flourishing, virtue, choice, friendship, and the activities that make a life go well.',
     context:
       'Aristotle asks what human beings ultimately seek and examines character traits through their roles in action. The work is associated with teaching and compilation, so its structure does not read like a single modern essay.',
     editionNote:
-      'Project Gutenberg ebook 8438 is the linked Peters translation. The translator and edition belong to the modern reception of Aristotle and should be distinguished from the Greek text.',
+      'The linked Project Gutenberg ebook 8438 is attributed to D. P. Chase. The expanded guide separately cites W. D. Ross’s translation at MIT’s Internet Classics Archive; the two translations should not be conflated when comparing wording or Bekker references.',
     readingHref: 'https://www.gutenberg.org/ebooks/8438',
     gutenbergId: 8438,
     sources: [sep('Aristotle', 'aristotle')],
@@ -83,7 +83,7 @@ export const workEntries = [
     context:
       'The Poetics considers plot, character, imitation, and the effects of tragic drama. Its surviving discussion is concise, and scholars debate what has been lost and how key terms should be understood.',
     editionNote:
-      'Project Gutenberg ebook 1974 identifies S. H. Butcher as translator. Butcher’s Victorian terminology has shaped later English discussion of the text.',
+      'The reading action opens Project Gutenberg ebook 1974, attributed to S. H. Butcher. The expanded guide also cites Butcher’s Internet Classics Archive text at MIT. His Victorian terminology has shaped later English discussion of the text.',
     readingHref: 'https://www.gutenberg.org/ebooks/1974',
     gutenbergId: 1974,
     sources: [sep('Aristotle', 'aristotle')],
@@ -146,13 +146,13 @@ export const workEntries = [
     author: 'Augustine of Hippo',
     originalTitle: 'De civitate Dei',
     compositionDate: '413–426 CE',
-    translator: 'Marcus Dods',
+    translator: 'Marcus Dods, with George Wilson and J. J. Smith (composite translation)',
     summary:
       'The first volume of Augustine’s wide-ranging work on history, political community, worship, and human ends.',
     context:
       'Augustine wrote the City of God over many years in response to disputes about Rome and Christianity. The work contrasts communities defined by different loves, rather than offering a simple blueprint for a political state.',
     editionNote:
-      'Project Gutenberg ebook 45304 links the first volume in Marcus Dods’ English translation. It is one part of a larger work and should not be read as the complete City of God.',
+      'Project Gutenberg ebook 45304 is Volume I, Books I–XIII, of the composite Dods-edited translation: George Wilson translated Book IV, J. J. Smith translated Books V–VIII, and Marcus Dods translated the remaining books in this volume. It is not the complete twenty-two-book work.',
     readingHref: 'https://www.gutenberg.org/ebooks/45304',
     gutenbergId: 45304,
     sources: [sep('Augustine', 'augustine')],

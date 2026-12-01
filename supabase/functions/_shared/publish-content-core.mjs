@@ -112,6 +112,77 @@ function validateIdeaPayload(payload, issues) {
     Array.isArray(item.citations) && item.citations.length > 0);
 }
 
+function validateWorkEditorialPayload(payload, issues) {
+  const sourceIds = new Set();
+  if (Array.isArray(payload.sources)) {
+    for (const source of payload.sources) {
+      if (!isRecord(source) || source.id === undefined) continue;
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(source.id)) || sourceIds.has(String(source.id))) issues.push('sources.id');
+      else sourceIds.add(String(source.id));
+      if (source.bibliography !== undefined && !hasText(source.bibliography)) issues.push('sources.bibliography');
+    }
+  }
+  const validateCitations = (citations, field) => {
+    if (!Array.isArray(citations) || citations.length === 0) { issues.push(field); return; }
+    for (const citation of citations) {
+      if (!isRecord(citation) || !hasText(citation.sourceId) || (citation.locator !== undefined && !hasText(citation.locator))) issues.push(field);
+      else if (!sourceIds.has(citation.sourceId)) issues.push(field + '.sourceId');
+    }
+  };
+  const validateParagraphGroups = (sections, field) => {
+    if (!Array.isArray(sections)) return;
+    for (const [sectionIndex, section] of sections.entries()) {
+      if (!isRecord(section)) continue;
+      if (section.paragraphCitations !== undefined) {
+        if (!Array.isArray(section.paragraphCitations) || !Array.isArray(section.paragraphs) || section.paragraphCitations.length !== section.paragraphs.length) {
+          issues.push(field + '.paragraphCitations');
+        } else section.paragraphCitations.forEach((refs, paragraphIndex) => {
+          if (!Array.isArray(refs)) issues.push(field + '.paragraphCitations');
+          else if (refs.length) refs.forEach((ref) => validateCitations([ref], `${field}.${sectionIndex}.paragraphCitations.${paragraphIndex}`));
+        });
+      }
+      if (section.subsections !== undefined) validateParagraphGroups(section.subsections, field + '.subsections');
+    }
+  };
+  validateParagraphGroups(payload.sections, 'sections');
+
+  if (payload.editorialClassification !== undefined && !hasText(payload.editorialClassification)) issues.push('editorialClassification');
+  if (payload.editionNote !== undefined && !hasText(payload.editionNote)) issues.push('editionNote');
+  if (payload.structure !== undefined) {
+    if (!Array.isArray(payload.structure)) issues.push('structure');
+    else payload.structure.forEach((part, index) => {
+      if (!isRecord(part) || !hasText(part.label) || !hasText(part.description)) issues.push('structure');
+      else validateCitations(part.citations, 'structure.' + index + '.citations');
+    });
+  }
+
+  if (payload.readerCompanion !== undefined) {
+    const guide = payload.readerCompanion;
+    if (!isRecord(guide) || !hasText(guide.approach) || !Array.isArray(guide.guideposts) || guide.guideposts.length === 0 ||
+        !Array.isArray(guide.questions) || guide.questions.length === 0) issues.push('readerCompanion');
+    else {
+      for (const [index, item] of guide.guideposts.entries()) {
+        if (!isRecord(item) || !hasText(item.label) || !hasText(item.explanation)) issues.push('readerCompanion.guideposts');
+        else validateCitations(item.citations, 'readerCompanion.guideposts.' + index + '.citations');
+      }
+      for (const [index, item] of guide.questions.entries()) {
+        if (!isRecord(item) || !hasText(item.question) || !hasText(item.whyItMatters)) issues.push('readerCompanion.questions');
+        else validateCitations(item.citations, 'readerCompanion.questions.' + index + '.citations');
+      }
+    }
+  }
+
+  if (payload.relatedEntries !== undefined) {
+    if (!Array.isArray(payload.relatedEntries)) issues.push('relatedEntries');
+    else payload.relatedEntries.forEach((relation, index) => {
+      if (!isRecord(relation) || !['philosopher', 'idea', 'work'].includes(String(relation.targetKind)) ||
+          !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(relation.targetSlug ?? '')) || !hasText(relation.targetTitle) ||
+          !hasText(relation.relation) || !hasText(relation.note)) issues.push('relatedEntries');
+      else validateCitations(relation.citations, 'relatedEntries.' + index + '.citations');
+    });
+  }
+}
+
 export function validateDraftPayload(kind, slug, payload) {
   const issues = [];
   const require = (value, field) => { if (!hasText(value)) issues.push(field); };
@@ -134,6 +205,7 @@ export function validateDraftPayload(kind, slug, payload) {
     if (kind === 'work') {
       for (const field of ['author', 'originalTitle', 'compositionDate', 'translator', 'readingLabel', 'rightsNote']) require(payload[field], field);
       if (!isHttpsUrl(payload.readingHref)) issues.push('readingHref');
+      validateWorkEditorialPayload(payload, issues);
     }
   }
 

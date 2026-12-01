@@ -1,0 +1,15 @@
+{
+  "thus-spoke-zarathustra": [
+    { "sectionIndex": 6, "paragraphIndex": 0, "phrase": "thou shalt", "sourceId": "gutenberg-zarathustra", "locator": "Part I, On the Three Metamorphoses" }
+  ],
+  "discourse-on-method": [
+    { "sectionIndex": 6, "paragraphIndex": 0, "phrase": "I think, therefore I am", "sourceId": "veitch-discourse", "locator": "Part IV" }
+  ],
+  "critique-of-pure-reason": [
+    { "sectionIndex": 3, "paragraphIndex": 0, "phrase": "All bodies are extended", "sourceId": "kant-meiklejohn-4280", "locator": "Introduction, IV–VII" }
+  ],
+  "social-contract-rousseau": [
+    { "sectionIndex": 6, "paragraphIndex": 2, "phrase": "forced to be free", "sourceId": "rousseau-social-contract-46333", "locator": "Book I, Chapters VII–VIII" },
+    { "sectionIndex": 20, "paragraphIndex": 3, "phrase": "forced to be free", "sourceId": "rousseau-social-contract-46333", "locator": "Book I, Chapters IV–VIII" }
+  ]
+}

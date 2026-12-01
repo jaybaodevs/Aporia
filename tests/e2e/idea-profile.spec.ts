@@ -28,9 +28,9 @@ test('keeps related Idea cards on profiles in their existing compact variant', a
   await page.goto('/ideas/nihilism/');
   const relatedIdeas = page.locator('.idea-profile__related-ideas');
   await expect(relatedIdeas.locator('a[href^="/ideas/"]')).not.toHaveCount(0);
-  await expect(relatedIdeas.locator('.idea-directory__relationship-note')).not.toHaveCount(0);
+  await expect(relatedIdeas.locator('.related-content-card__relationship')).not.toHaveCount(0);
   await expect(relatedIdeas.locator('.idea-directory__item--showcase')).toHaveCount(0);
-  await expect(relatedIdeas.locator('.idea-directory__central-question')).toHaveCount(0);
+  await expect(relatedIdeas.locator('.idea-directory__central-question')).toHaveCount(2);
 });
 
 test('keeps expanded ideas readable and free of horizontal overflow on a phone', async ({ page }) => {

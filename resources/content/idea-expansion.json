@@ -43,7 +43,8 @@
             "text": "Nihilism is not one doctrine with a single founder or settled definition. It names a family of positions that deny, question, or diagnose the absence of some kind of value, meaning, knowledge, or reality. The word therefore needs a qualifier: a claim about moral facts is different from a claim about the meaning of a human life, and neither by itself entails that nothing exists or that every action is permitted.",
             "citations": [
               {
-                "sourceId": "iep-nihilism"
+                "sourceId": "iep-nihilism",
+                "locator": "?1 Origins"
               }
             ]
           },
@@ -65,7 +66,8 @@
             "text": "Existential nihilism concerns whether human life has an objective or ultimate meaning. Moral nihilism concerns whether there are objective moral truths or facts. Epistemological forms question whether knowledge or justified belief is possible, while metaphysical forms deny that certain disputed entities exist. These labels mark different questions; accepting one does not automatically settle the others.",
             "citations": [
               {
-                "sourceId": "iep-nihilism"
+                "sourceId": "iep-nihilism",
+                "locator": "?1 Origins"
               }
             ]
           },
@@ -73,10 +75,12 @@
             "text": "A further distinction separates a thesis from a mood or diagnosis. One can argue that moral facts do not exist without feeling despair, and one can experience a loss of purpose without holding a theory about moral reality. Treating every use of “nihilism” as a synonym for pessimism collapses philosophical argument into a description of emotion.",
             "citations": [
               {
-                "sourceId": "iep-nihilism"
+                "sourceId": "iep-nihilism",
+                "locator": "?1 Origins"
               },
               {
-                "sourceId": "sep-nietzsche"
+                "sourceId": "sep-nietzsche",
+                "locator": "?2 Critique of Religion and Morality"
               }
             ]
           }
@@ -112,7 +116,8 @@
             "text": "A common argument for existential nihilism begins from the thought that the universe does not appear to assign human lives a purpose from outside human activity. Critics reply that the absence of a cosmic assignment would not show that relationships, projects, or achievements lack value. The disagreement turns partly on what “meaning” is supposed to require.",
             "citations": [
               {
-                "sourceId": "iep-nihilism"
+                "sourceId": "iep-nihilism",
+                "locator": "?3 Existential Nihilism"
               }
             ]
           },
@@ -120,7 +125,8 @@
             "text": "Moral nihilist arguments face a related challenge: if moral facts do not exist, what explains the authority of moral judgment, and can moral criticism remain more than preference? Realists dispute the starting point or defend naturalistic accounts of value; anti-realists may preserve practical standards while denying that they are mind-independent facts. These positions are not interchangeable.",
             "citations": [
               {
-                "sourceId": "iep-nihilism"
+                "sourceId": "iep-nihilism",
+                "locator": "?1 Origins"
               }
             ]
           }
@@ -147,7 +153,8 @@
             "text": "The word nihilism has carried political, cultural, and philosophical meanings that should not be collapsed. Nineteenth-century Russian usage often named a challenge to inherited authority and convention; later European debates used it to describe a crisis in the grounds of value. A present-day article must therefore ask whether it means a political posture, a diagnosis of a culture, or a thesis about value or knowledge. The word alone does not identify the argument.",
             "citations": [
               {
-                "sourceId": "iep-nihilism"
+                "sourceId": "iep-nihilism",
+                "locator": "?1 Origins"
               }
             ]
           },
@@ -155,7 +162,8 @@
             "text": "Nietzsche's treatment is historically specific. He asks what follows when Christian belief and the moral framework supported by it lose their credibility in European culture. This is a diagnosis of a process and its consequences, not a proof that all values are impossible. It also is not a neutral description of every society: his account concerns a particular intellectual history, and its scope remains a matter of interpretation.",
             "citations": [
               {
-                "sourceId": "sep-nietzsche"
+                "sourceId": "sep-nietzsche",
+                "locator": "?2 Critique of Religion and Morality"
               }
             ]
           }
@@ -168,7 +176,8 @@
             "text": "Moral nihilism is itself a family of positions. Error theory, for example, treats ordinary moral judgments as attempting to report objective facts while holding that no such facts exist. Other skeptical views question whether moral knowledge is available or whether moral claims have the kind of truth their speakers assume. These positions differ from the simpler observation that people disagree about right and wrong.",
             "citations": [
               {
-                "sourceId": "iep-nihilism"
+                "sourceId": "iep-nihilism",
+                "locator": "?1 Origins"
               }
             ]
           },
@@ -176,7 +185,8 @@
             "text": "A central challenge is to explain what would count as a moral fact and why moral experience should be taken to reveal one. Critics answer that the absence of a special moral object does not show that reasons, harms, obligations, or practices are unreal. The debate turns on competing accounts of what moral language does and what makes a reason authoritative, not merely on whether people feel strongly about their judgments.",
             "citations": [
               {
-                "sourceId": "iep-nihilism"
+                "sourceId": "iep-nihilism",
+                "locator": "?1 Origins"
               }
             ]
           }
@@ -194,7 +204,7 @@
             ]
           },
           {
-            "text": "The debate depends partly on what ?objective? or ?ultimate? is supposed to mean. A purpose assigned by a deity, a value that applies regardless of anyone's attitudes, and a meaning created through commitments are different candidates. Rejecting one does not by itself refute the others. Clear analysis separates these possibilities before moving from a claim about the universe to a conclusion about how a person should live.",
+            "text": "The debate depends partly on what “objective” or “ultimate” is supposed to mean. A purpose assigned by a deity, a value that applies regardless of anyone's attitudes, and a meaning created through commitments are different candidates. Rejecting one does not by itself refute the others. Clear analysis separates these possibilities before moving from a claim about the universe to a conclusion about how a person should live.",
             "citations": [
               {
                 "sourceId": "iep-nihilism"
@@ -236,7 +246,7 @@
             ]
           },
           {
-            "text": "Readers disagree about whether Nietzsche overcomes nihilism, transforms it, or leaves the crisis unresolved. Terms such as value creation and revaluation do not settle the question on their own; their meaning depends on the arguments and literary voices in particular works. Treating Nietzsche as a simple advocate of ?nothing matters? misses his sustained concern with how people interpret, rank, and affirm values.",
+            "text": "Readers disagree about whether Nietzsche overcomes nihilism, transforms it, or leaves the crisis unresolved. Terms such as value creation and revaluation do not settle the question on their own; their meaning depends on the arguments and literary voices in particular works. Treating Nietzsche as a simple advocate of “nothing matters” misses his sustained concern with how people interpret, rank, and affirm values.",
             "citations": [
               {
                 "sourceId": "sep-nietzsche"
@@ -622,7 +632,7 @@
             ]
           },
           {
-            "text": "Translations such as ?humaneness? and ?benevolence? foreground moral concern, while ?authoritative conduct? emphasizes cultivated ability to respond appropriately. Each rendering can narrow the idea if taken as complete. The texts do not offer a single dictionary definition that resolves every context; readers must follow how ren interacts with ritual, learning, emotion, and public conduct in the passage at hand.",
+            "text": "Translations such as “humaneness” and “benevolence” foreground moral concern, while “authoritative conduct” emphasizes cultivated ability to respond appropriately. Each rendering can narrow the idea if taken as complete. The texts do not offer a single dictionary definition that resolves every context; readers must follow how ren interacts with ritual, learning, emotion, and public conduct in the passage at hand.",
             "citations": [
               {
                 "sourceId": "sep-confucius"
@@ -833,7 +843,7 @@
       {
         "targetKind": "philosopher",
         "targetSlug": "mencius",
-        "targetTitle": "Mencius",
+        "targetTitle": "Mencius (Mengzi)",
         "type": "developed",
         "note": "Mencius gives moral development an account based on incipient responses that can grow through suitable conditions and practice.",
         "citations": [
@@ -871,7 +881,7 @@
       {
         "targetKind": "work",
         "targetSlug": "sayings-of-mencius",
-        "targetTitle": "The Works of Mencius",
+        "targetTitle": "The Sayings of Mencius",
         "type": "discusses",
         "note": "Mencius develops a distinct account of moral feeling and cultivation that can be read alongside Confucius's treatment of ren.",
         "citations": [
@@ -1109,7 +1119,7 @@
         "heading": "Why translation remains contested",
         "paragraphs": [
           {
-            "text": "?Happiness? can sound like a feeling, while ?flourishing? can suggest a modern measure of well-being. Neither translation is exact. The Greek term points toward living and doing well across a whole life, but the content of that life remains argued over. Translators and interpreters should therefore explain the account behind the word rather than relying on an English equivalent to carry the theory.",
+            "text": "“Happiness” can sound like a feeling, while “flourishing” can suggest a modern measure of well-being. Neither translation is exact. The Greek term points toward living and doing well across a whole life, but the content of that life remains argued over. Translators and interpreters should therefore explain the account behind the word rather than relying on an English equivalent to carry the theory.",
             "citations": [
               {
                 "sourceId": "sep-aristotle-ethics"
@@ -1793,7 +1803,7 @@
       {
         "targetKind": "philosopher",
         "targetSlug": "mencius",
-        "targetTitle": "Mencius",
+        "targetTitle": "Mencius (Mengzi)",
         "type": "associated-with",
         "note": "Mencius treats moral beginnings as capacities that require cultivation, offering a distinct East Asian account of character development.",
         "citations": [
@@ -2294,7 +2304,7 @@
         "targetKind": "work",
         "targetSlug": "meditations",
         "targetTitle": "Meditations",
-        "type": "authored",
+        "type": "discusses",
         "note": "Marcus Aurelius's notes offer a primary route into Roman Stoic reflection, but they are not a systematic textbook of the whole school.",
         "citations": [
           {
@@ -2306,8 +2316,8 @@
       {
         "targetKind": "work",
         "targetSlug": "enchiridion",
-        "targetTitle": "Enchiridion",
-        "type": "authored",
+        "targetTitle": "The Enchiridion",
+        "type": "discusses",
         "note": "Epictetus's handbook preserves practical Stoic teachings in a concise form.",
         "citations": [
           {
@@ -3115,7 +3125,7 @@
             ]
           },
           {
-            "text": "A good reconstruction also notices the questioner?s choices. Socrates selects which answer to pursue and which assumptions to test, so the dialogue does not remove the need to assess his reasoning. Readers can ask whether an interlocutor is represented fairly and whether an alternative interpretation of the terms would change the result. This scrutiny keeps the method reciprocal.",
+            "text": "A good reconstruction also notices the questioner's choices. Socrates selects which answer to pursue and which assumptions to test, so the dialogue does not remove the need to assess his reasoning. Readers can ask whether an interlocutor is represented fairly and whether an alternative interpretation of the terms would change the result. This scrutiny keeps the method reciprocal.",
             "citations": [
               {
                 "sourceId": "sep-plato-shorter-ethics",
@@ -3555,16 +3565,16 @@
             ]
           },
           {
-            "text": "In the Republic, dialectical inquiry is presented as moving beyond assumptions toward an account of first principles. The image helps distinguish mathematical reasoning, which proceeds from assumptions, from inquiry that asks what grounds those assumptions. Plato?s proposal is ambitious and is not a simple endorsement of modern scientific method; it leaves open how such inquiry can reliably reach its object.",
+            "text": "In the Republic, dialectical inquiry is presented as moving beyond assumptions toward an account of first principles. The image helps distinguish mathematical reasoning, which proceeds from assumptions, from inquiry that asks what grounds those assumptions. Plato's proposal is ambitious and is not a simple endorsement of modern scientific method; it leaves open how such inquiry can reliably reach its object.",
             "citations": [
               {
                 "sourceId": "primary-plato-republic",
-                "locator": "Republic 510b?511c; 531d?534e"
+                "locator": "Republic 510b–511c; 531d–534e"
               }
             ]
           },
           {
-            "text": "The images do not make the learner?s progress effortless. The released prisoner initially sees poorly and needs time to adjust, which suggests that understanding requires sustained practice and correction. Yet the image alone cannot prove that a particular interpreter has reached knowledge of the Good. That further claim depends on the dialogue?s account of dialectic, education, and the reasons offered for political authority.",
+            "text": "The images do not make the learner's progress effortless. The released prisoner initially sees poorly and needs time to adjust, which suggests that understanding requires sustained practice and correction. Yet the image alone cannot prove that a particular interpreter has reached knowledge of the Good. That further claim depends on the dialogue's account of dialectic, education, and the reasons offered for political authority.",
             "citations": [
               {
                 "sourceId": "sep-plato-metaphysics",
@@ -3641,7 +3651,7 @@
       {
         "targetKind": "work",
         "targetSlug": "republic",
-        "targetTitle": "Republic",
+        "targetTitle": "The Republic",
         "type": "discusses",
         "note": "The Republic develops the images of the Sun, Line, and Cave in an account of knowledge, education, and the Good.",
         "citations": [
@@ -3842,7 +3852,7 @@
         "heading": "Academic skepticism and the force of arguments",
         "paragraphs": [
           {
-            "text": "Academic skeptics argue against claims to knowledge and can use opposing arguments to weaken confidence in dogmatic positions. Their methods differ from Pyrrhonian suspension, even though later writers sometimes use ?skeptic? broadly for both. The comparison matters because a claim that knowledge is impossible may itself look like a conclusion, while a practice of withholding assent aims to avoid settling that question.",
+            "text": "Academic skeptics argue against claims to knowledge and can use opposing arguments to weaken confidence in dogmatic positions. Their methods differ from Pyrrhonian suspension, even though later writers sometimes use “skeptic” broadly for both. The comparison matters because a claim that knowledge is impossible may itself look like a conclusion, while a practice of withholding assent aims to avoid settling that question.",
             "citations": [
               {
                 "sourceId": "sep-skepticism-ancient"
@@ -3997,7 +4007,7 @@
             ]
           },
           {
-            "text": "The modes themselves should not be mistaken for a single proof that no one can know anything. They are argumentative resources skeptics can use against a particular dogmatic claim, and the response depends on the target and the available evidence. Scholars also debate whether systematizing the modes fits the skeptic?s self-description as someone who investigates each question as it arises.",
+            "text": "The modes themselves should not be mistaken for a single proof that no one can know anything. They are argumentative resources skeptics can use against a particular dogmatic claim, and the response depends on the target and the available evidence. Scholars also debate whether systematizing the modes fits the skeptic's self-description as someone who investigates each question as it arises.",
             "citations": [
               {
                 "sourceId": "sep-skepticism-ancient",
@@ -4262,7 +4272,7 @@
         "heading": "Observation and the reach of experience",
         "paragraphs": [
           {
-            "text": "Empiricism does not require that every justified belief come from a single unmediated sensation. Experience can include reflection on mental operations, memory, testimony, and the results of organized inquiry. The important question is what role experience plays in supplying or constraining concepts and knowledge. Different empiricists give distinct answers, so the tradition cannot be summarized as ?believe only what you see.?",
+            "text": "Empiricism does not require that every justified belief come from a single unmediated sensation. Experience can include reflection on mental operations, memory, testimony, and the results of organized inquiry. The important question is what role experience plays in supplying or constraining concepts and knowledge. Different empiricists give distinct answers, so the tradition cannot be summarized as “believe only what you see.”",
             "citations": [
               {
                 "sourceId": "sep-rationalism-empiricism"
@@ -4470,7 +4480,7 @@
             ]
           },
           {
-            "text": "Locke?s account also complicates the idea that an empiricist must reject necessary truths. He allows reason to demonstrate some relations among ideas, including in mathematics and morality, while holding that the ideas used in such reasoning arise through sensation or reflection. This illustrates why the dispute concerns the source and scope of knowledge rather than whether reasoning has any role.",
+            "text": "Locke's account also complicates the idea that an empiricist must reject necessary truths. He allows reason to demonstrate some relations among ideas, including in mathematics and morality, while holding that the ideas used in such reasoning arise through sensation or reflection. This illustrates why the dispute concerns the source and scope of knowledge rather than whether reasoning has any role.",
             "citations": [
               {
                 "sourceId": "sep-rationalism-empiricism",
@@ -4561,7 +4571,7 @@
         "targetKind": "work",
         "targetSlug": "enquiry-human-understanding",
         "targetTitle": "An Enquiry Concerning Human Understanding",
-        "type": "authored",
+        "type": "developed",
         "note": "Hume's work examines experience, causal reasoning, and belief in the external world.",
         "citations": [
           {
@@ -4779,7 +4789,7 @@
             ]
           },
           {
-            "text": "The label ?innate ideas? can hide several claims: that some ideas are present from birth, that the mind has capacities which shape experience, or that certain principles are knowable independently of particular observations. These are not the same thesis. An account should specify which one it defends, since evidence against one formulation may leave other rationalist claims untouched.",
+            "text": "The label “innate ideas” can hide several claims: that some ideas are present from birth, that the mind has capacities which shape experience, or that certain principles are knowable independently of particular observations. These are not the same thesis. An account should specify which one it defends, since evidence against one formulation may leave other rationalist claims untouched.",
             "citations": [
               {
                 "sourceId": "sep-rationalism-empiricism"
@@ -4985,8 +4995,8 @@
       {
         "targetKind": "work",
         "targetSlug": "discourse-on-method",
-        "targetTitle": "Discourse on the Method",
-        "type": "authored",
+        "targetTitle": "Discourse on Method",
+        "type": "developed",
         "note": "Descartes presents a methodological search for secure knowledge and a role for reason in inquiry.",
         "citations": [
           {
@@ -4999,7 +5009,7 @@
         "targetKind": "work",
         "targetSlug": "ethics-spinoza",
         "targetTitle": "Ethics",
-        "type": "authored",
+        "type": "developed",
         "note": "Spinoza's work presents a geometrically organized metaphysical and ethical system.",
         "citations": [
           {
@@ -5176,7 +5186,7 @@
         ]
       },
       {
-        "heading": "Mind?body problem and dualism",
+        "heading": "Mind–body problem and dualism",
         "paragraphs": [
           {
             "text": "Dualism is one family of answers to the mind–body problem, not another name for the problem itself. Substance dualists treat mind and body as distinct kinds of thing; property dualists hold that mental properties are not reducible to physical properties. Physicalist approaches, in turn, vary over whether mental states are identical with brain states, realized by them, or explained through functional organization.",
@@ -6538,7 +6548,7 @@
         "targetKind": "work",
         "targetSlug": "utilitarianism-mill",
         "targetTitle": "Utilitarianism",
-        "type": "authored",
+        "type": "developed",
         "note": "Mill’s short work presents a historically important defense of the principle of utility and its account of happiness.",
         "citations": [
           {
@@ -6698,7 +6708,7 @@
         "heading": "Maxims, universal law, and contradiction",
         "paragraphs": [
           {
-            "text": "The universal-law formulation asks an agent to consider the maxim?the principle on which they act?and whether it could be willed as a universal law. Its application depends on formulating the maxim at the right level: an overly narrow description can disguise a self-serving exception, while an overly broad one may miss the relevant purpose. Interpretation is therefore part of the moral reasoning, not a mechanical afterthought.",
+            "text": "The universal-law formulation asks an agent to consider the maxim—the principle on which they act—and whether it could be willed as a universal law. Its application depends on formulating the maxim at the right level: an overly narrow description can disguise a self-serving exception, while an overly broad one may miss the relevant purpose. Interpretation is therefore part of the moral reasoning, not a mechanical afterthought.",
             "citations": [
               {
                 "sourceId": "sep-kant-moral"
@@ -8969,7 +8979,7 @@
       {
         "targetKind": "work",
         "targetSlug": "daodejing",
-        "targetTitle": "Daodejing",
+        "targetTitle": "The Daodejing (Tao Teh King)",
         "type": "discusses",
         "note": "The text associated with Laozi develops dao alongside virtue, naturalness, and nonaction.",
         "citations": [
@@ -9346,7 +9356,7 @@
       {
         "targetKind": "work",
         "targetSlug": "daodejing",
-        "targetTitle": "Daodejing",
+        "targetTitle": "The Daodejing (Tao Teh King)",
         "type": "discusses",
         "note": "The Laozi text returns to nonaction in its reflections on virtue, naturalness, and political conduct.",
         "citations": [
@@ -10039,7 +10049,7 @@
       {
         "targetKind": "philosopher",
         "targetSlug": "mencius",
-        "targetTitle": "Mencius",
+        "targetTitle": "Mencius (Mengzi)",
         "type": "developed",
         "note": "Mencius develops an account of ethical cultivation and human capacities within the Confucian tradition.",
         "citations": [
@@ -10409,7 +10419,7 @@
       {
         "targetKind": "philosopher",
         "targetSlug": "mencius",
-        "targetTitle": "Mencius",
+        "targetTitle": "Mencius (Mengzi)",
         "type": "developed",
         "note": "Mencius uses the sprout analogy to explain how moral beginnings can be nurtured into virtues.",
         "citations": [
@@ -10448,7 +10458,7 @@
       {
         "targetKind": "work",
         "targetSlug": "sayings-of-mencius",
-        "targetTitle": "The Works of Mencius",
+        "targetTitle": "The Sayings of Mencius",
         "type": "discusses",
         "note": "The received Mengzi contains the dialogues and arguments through which Mencius develops moral beginnings and human nature.",
         "citations": [
@@ -10816,7 +10826,7 @@
       {
         "targetKind": "philosopher",
         "targetSlug": "mencius",
-        "targetTitle": "Mencius",
+        "targetTitle": "Mencius (Mengzi)",
         "type": "scholarly-debate",
         "note": "Xunzi’s account is often contrasted with Mencius’s moral beginnings, although both argue that people can be educated toward goodness.",
         "citations": [

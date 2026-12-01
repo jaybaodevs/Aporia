@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { normalizeMigrationRecords, normalizeExpandedProfileRecords, migrationAction, planHostedImport, planIdeaDraftSync, mergeExpandedProfiles } from '../../scripts/migrate-content-core.mjs';
+import * as migrationCore from '../../scripts/migrate-content-core.mjs';
+import { normalizeMigrationRecords, normalizeExpandedProfileRecords, migrationAction, planHostedImport, planIdeaDraftSync, planWorkDraftSync, selectExpandedWorkRecords, mergeExpandedProfiles } from '../../scripts/migrate-content-core.mjs';
 
 const idea = {
   kind: 'idea', slug: 'ren', title: 'Ren', summary: 'A relational ethical ideal.',
@@ -15,6 +16,10 @@ const quote = {
   sourceHref: 'https://www.gutenberg.org/ebooks/1656',
   philosopherHref: '/philosophers/socrates/',
   artwork: { kind: 'portrait', src: '/images/socrates-bust.jpg', alt: 'A marble bust.', creator: 'Photographer', sourceTitle: 'Bust', license: 'CC BY 4.0', licenseHref: 'https://creativecommons.org/licenses/by/4.0/' },
+};
+const workRecord = {
+  kind: 'work', slug: 'thus-spoke-zarathustra',
+  payload: { title: 'Thus Spoke Zarathustra', summary: 'An expanded reading companion.', sections: [{ heading: 'A section', paragraphs: ['An original article paragraph.'] }] },
 };
 
 test('preserves stable kind and slug identities while moving entry fields into payloads', () => {
@@ -86,6 +91,136 @@ test('plans Idea draft sync without replacing published content or owner drafts'
     { status: 'draft', payload: { ...idea, title: 'Owner draft in progress' } },
     { status: 'published', payload: idea },
   ]), { action: 'conflict' });
+});
+test('selects only exactly the expanded work slugs from normalized migration records', () => {
+  const records = [
+    workRecord,
+    { kind: 'work', slug: 'analects', payload: { title: 'The Analects' } },
+    { kind: 'idea', slug: 'ren', payload: { title: 'Ren' } },
+  ];
+  assert.deepEqual(
+    selectExpandedWorkRecords(records, ['analects', 'thus-spoke-zarathustra']),
+    [records[1], records[0]],
+  );
+});
+test('expanded work draft selection rejects duplicate or missing identities', () => {
+  assert.throws(() => selectExpandedWorkRecords([workRecord, workRecord], ['thus-spoke-zarathustra']), /duplicate/i);
+  assert.throws(() => selectExpandedWorkRecords([workRecord], ['analects']), /missing/i);
+  assert.throws(() => selectExpandedWorkRecords([workRecord], ['thus-spoke-zarathustra', 'unknown']), /missing/i);
+});
+
+test('selects authored profile, Idea, and work expansions in stable order', () => {
+  assert.equal(typeof migrationCore.selectAuthoredExpansionRecords, 'function');
+  if (typeof migrationCore.selectAuthoredExpansionRecords !== 'function') return;
+  const profile = { kind: 'philosopher', slug: 'socrates', payload: { title: 'Socrates' } };
+  const selectedIdea = { kind: 'idea', slug: 'ren', payload: { title: 'Ren' } };
+  const selectedWork = { kind: 'work', slug: 'analects', payload: { title: 'The Analects' } };
+  const manifest = [
+    { kind: 'philosopher', slug: profile.slug },
+    { kind: 'idea', slug: selectedIdea.slug },
+    { kind: 'work', slug: selectedWork.slug },
+  ];
+  assert.deepEqual(
+    migrationCore.selectAuthoredExpansionRecords({ profiles: [profile], ideas: [selectedIdea], works: [selectedWork], manifest }),
+    [profile, selectedIdea, selectedWork],
+  );
+});
+
+test('authored expansion selection rejects empty groups and duplicate identities', () => {
+  assert.equal(typeof migrationCore.selectAuthoredExpansionRecords, 'function');
+  if (typeof migrationCore.selectAuthoredExpansionRecords !== 'function') return;
+  const profile = { kind: 'philosopher', slug: 'socrates', payload: { title: 'Socrates' } };
+  const selectedIdea = { kind: 'idea', slug: 'ren', payload: { title: 'Ren' } };
+  const selectedWork = { kind: 'work', slug: 'analects', payload: { title: 'The Analects' } };
+  const manifest = [
+    { kind: 'philosopher', slug: profile.slug },
+    { kind: 'idea', slug: selectedIdea.slug },
+    { kind: 'work', slug: selectedWork.slug },
+  ];
+  assert.throws(() => migrationCore.selectAuthoredExpansionRecords({ profiles: [], ideas: [selectedIdea], works: [selectedWork], manifest }), /empty/i);
+  assert.throws(() => migrationCore.selectAuthoredExpansionRecords({ profiles: [profile, profile], ideas: [selectedIdea], works: [selectedWork], manifest }), /duplicate/i);
+});
+
+test('authored publication selection includes only explicitly manifested changed identities', () => {
+  const socrates = { kind: 'philosopher', slug: 'socrates', payload: { title: 'Socrates' } };
+  const aristotle = { kind: 'philosopher', slug: 'aristotle', payload: { title: 'Aristotle' } };
+  const renRecord = { kind: 'idea', slug: 'ren', payload: { title: 'Ren' } };
+  const nihilism = { kind: 'idea', slug: 'nihilism', payload: { title: 'Nihilism' } };
+  const analects = { kind: 'work', slug: 'analects', payload: { title: 'The Analects' } };
+  const apology = { kind: 'work', slug: 'apology', payload: { title: 'Apology' } };
+  const manifest = [
+    { kind: 'philosopher', slug: 'aristotle' },
+    { kind: 'idea', slug: 'nihilism' },
+    { kind: 'work', slug: 'apology' },
+  ];
+  assert.deepEqual(migrationCore.selectAuthoredExpansionRecords({
+    profiles: [socrates, aristotle], ideas: [renRecord, nihilism], works: [analects, apology], manifest,
+  }), [aristotle, nihilism, apology]);
+  assert.throws(() => migrationCore.selectAuthoredExpansionRecords({
+    profiles: [socrates, aristotle], ideas: [renRecord, nihilism], works: [analects, apology], manifest: [],
+  }), /manifest.*empty/i);
+  assert.throws(() => migrationCore.selectAuthoredExpansionRecords({
+    profiles: [socrates, aristotle], ideas: [renRecord, nihilism], works: [analects, apology],
+    manifest: [{ kind: 'work', slug: 'missing' }],
+  }), /missing expansion/i);
+  assert.throws(() => migrationCore.selectAuthoredExpansionRecords({
+    profiles: [socrates, aristotle], ideas: [renRecord, nihilism], works: [analects, apology],
+    manifest: [{ kind: 'idea', slug: 'nihilism' }, { kind: 'idea', slug: 'nihilism' }],
+  }), /duplicate identity/i);
+});
+
+test('verifies a matching Published payload only when no draft remains', () => {
+  assert.equal(typeof migrationCore.verifyPublishedPayload, 'function');
+  if (typeof migrationCore.verifyPublishedPayload !== 'function') return;
+  assert.equal(migrationCore.verifyPublishedPayload(idea, [
+    { status: 'published', payload: idea },
+    { status: 'archived', payload: { ...idea, title: 'Earlier title' } },
+  ]), true);
+  assert.equal(migrationCore.verifyPublishedPayload(idea, [{ status: 'published', payload: { ...idea, title: 'Stale' } }]), false);
+  assert.equal(migrationCore.verifyPublishedPayload(idea, [
+    { status: 'published', payload: idea },
+    { status: 'published', payload: { ...idea, title: 'Conflicting current version' } },
+  ]), false);
+  assert.equal(migrationCore.verifyPublishedPayload(idea, []), false);
+  assert.equal(migrationCore.verifyPublishedPayload(idea, [{ status: 'draft', payload: idea }]), false);
+  assert.equal(migrationCore.verifyPublishedPayload(idea, [
+    { status: 'published', payload: idea },
+    { status: 'draft', payload: { ...idea, title: 'Pending update' } },
+  ]), false);
+});
+
+test('plans authored publication without preserving a pending draft', () => {
+  assert.equal(typeof migrationCore.planAuthoredExpansionPublish, 'function');
+  if (typeof migrationCore.planAuthoredExpansionPublish !== 'function') return;
+  assert.deepEqual(migrationCore.planAuthoredExpansionPublish(idea, []), { action: 'save_new_draft' });
+  assert.deepEqual(migrationCore.planAuthoredExpansionPublish(idea, [{ status: 'published', payload: idea }]), { action: 'skip' });
+  assert.deepEqual(migrationCore.planAuthoredExpansionPublish(idea, [
+    { status: 'published', payload: idea },
+    { status: 'draft', payload: idea },
+  ]), { action: 'publish_existing_draft' });
+  assert.deepEqual(migrationCore.planAuthoredExpansionPublish(idea, [
+    { status: 'published', payload: idea },
+    { status: 'draft', payload: { ...idea, title: 'Different owner draft' } },
+  ]), { action: 'conflict' });
+  assert.deepEqual(migrationCore.planAuthoredExpansionPublish(idea, [
+    { status: 'published', payload: { ...idea, title: 'Older published text' } },
+  ]), { action: 'save_new_draft' });
+  assert.deepEqual(migrationCore.planAuthoredExpansionPublish(idea, [
+    { status: 'draft', payload: idea },
+    { status: 'draft', payload: idea },
+  ]), { action: 'conflict' });
+  assert.deepEqual(migrationCore.planAuthoredExpansionPublish(idea, [
+    { status: 'published', payload: idea },
+    { status: 'published', payload: { ...idea, title: 'Duplicate active publication' } },
+    { status: 'draft', payload: idea },
+  ]), { action: 'conflict' });
+});
+test('plans work draft saves without replacing an existing owner draft or published version', () => {
+  assert.deepEqual(planWorkDraftSync(workRecord.payload, []), { action: 'save_new_draft' });
+  assert.deepEqual(planWorkDraftSync(workRecord.payload, [{ status: 'published', payload: workRecord.payload }]), { action: 'skip' });
+  assert.deepEqual(planWorkDraftSync(workRecord.payload, [{ status: 'published', payload: { ...workRecord.payload, title: 'Older title' } }]), { action: 'save_new_draft' });
+  assert.deepEqual(planWorkDraftSync(workRecord.payload, [{ status: 'draft', payload: workRecord.payload }]), { action: 'skip' });
+  assert.deepEqual(planWorkDraftSync(workRecord.payload, [{ status: 'draft', payload: { ...workRecord.payload, title: 'Owner-edited draft' } }]), { action: 'conflict' });
 });
 
 test('replaces catalog philosopher content with the authored expanded payloads', () => {

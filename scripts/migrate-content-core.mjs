@@ -14,6 +14,13 @@ function isSamePayload(left, right) {
   return JSON.stringify(canonical(left)) === JSON.stringify(canonical(right));
 }
 
+export function verifyPublishedPayload(payload, versions) {
+  if (!payload || typeof payload !== 'object' || Array.isArray(payload) || !Array.isArray(versions)) return false;
+  if (versions.some((version) => version?.status === 'draft')) return false;
+  const publishedVersions = versions.filter((version) => version?.status === 'published');
+  return publishedVersions.length === 1 && isSamePayload(publishedVersions[0].payload, payload);
+}
+
 function normalizeEntryRecords(entries) {
   if (!Array.isArray(entries)) throw new Error('Content export must contain an entry array.');
   return entries.map((entry) => {
@@ -124,6 +131,23 @@ export function planHostedImport(payload, versions, { replacePublished = false, 
   return { action: 'save_new_draft' };
 }
 
+export function planAuthoredExpansionPublish(payload, versions) {
+  if (!payload || typeof payload !== 'object' || Array.isArray(payload) || !Array.isArray(versions)) {
+    throw new Error('Authored publication requires a content payload and version list.');
+  }
+  const published = versions.filter((version) => version.status === 'published');
+  if (published.length > 1) return { action: 'conflict' };
+  const drafts = versions.filter((version) => version.status === 'draft');
+  if (drafts.length > 1) return { action: 'conflict' };
+  if (drafts.length === 1) {
+    return isSamePayload(drafts[0].payload, payload)
+      ? { action: 'publish_existing_draft' }
+      : { action: 'conflict' };
+  }
+  if (published.length === 1 && isSamePayload(published[0].payload, payload)) return { action: 'skip' };
+  return { action: 'save_new_draft' };
+}
+
 export function planIdeaDraftSync(payload, versions) {
   if (!payload || typeof payload !== 'object' || Array.isArray(payload) || !Array.isArray(versions)) {
     throw new Error('Idea draft sync requires a content payload and version list.');
@@ -137,5 +161,81 @@ export function planIdeaDraftSync(payload, versions) {
   const latestPublished = versions.find((version) => version.status === 'published');
   if (latestPublished && isSamePayload(latestPublished.payload, payload)) return { action: 'skip' };
 
+  return { action: 'save_new_draft' };
+}
+
+export function selectExpandedWorkRecords(records, expandedSlugs) {
+  if (!Array.isArray(records) || !Array.isArray(expandedSlugs) || expandedSlugs.length === 0) {
+    throw new Error('Expanded work draft selection requires work records and at least one editorial slug.');
+  }
+  const expectedSlugs = new Set();
+  for (const slug of expandedSlugs) {
+    if (typeof slug !== 'string' || !slug.trim()) throw new Error('Expanded work source contains an invalid slug.');
+    if (expectedSlugs.has(slug)) throw new Error('Expanded work source contains duplicate slug ' + slug + '.');
+    expectedSlugs.add(slug);
+  }
+
+  const selected = [];
+  for (const slug of expandedSlugs) {
+    const matches = records.filter((record) => record?.kind === 'work' && record.slug === slug);
+    if (matches.length > 1) throw new Error('Expanded work catalog contains duplicate identity ' + slug + '.');
+    if (matches.length === 0) throw new Error('Expanded work source is missing from the existing catalog: ' + slug + '.');
+    selected.push(matches[0]);
+  }
+  return selected;
+}
+
+export function selectAuthoredExpansionRecords({ profiles, ideas, works, manifest } = {}) {
+  const groups = [
+    ['philosopher', profiles],
+    ['idea', ideas],
+    ['work', works],
+  ];
+  const identities = new Set();
+  const recordsByIdentity = new Map();
+
+  for (const [kind, records] of groups) {
+    if (!Array.isArray(records) || records.length === 0) {
+      throw new Error('Authored ' + kind + ' expansion set is empty or invalid.');
+    }
+    for (const record of records) {
+      if (record?.kind !== kind || typeof record.slug !== 'string' || !record.slug.trim()
+        || !record.payload || typeof record.payload !== 'object' || Array.isArray(record.payload)) {
+        throw new Error('Authored ' + kind + ' expansion contains an invalid record identity.');
+      }
+      const identity = kind + ':' + record.slug;
+      if (identities.has(identity)) throw new Error('Authored expansion contains duplicate identity ' + identity + '.');
+      identities.add(identity);
+      recordsByIdentity.set(identity, record);
+    }
+  }
+  if (!Array.isArray(manifest) || manifest.length === 0) throw new Error('Authored publication manifest is empty or invalid.');
+  const manifestIdentities = new Set();
+  return manifest.map((item) => {
+    if (!item || !['philosopher', 'idea', 'work'].includes(item.kind) || typeof item.slug !== 'string' || !item.slug.trim()) {
+      throw new Error('Authored publication manifest contains an invalid identity.');
+    }
+    const identity = item.kind + ':' + item.slug;
+    if (manifestIdentities.has(identity)) throw new Error('Authored publication manifest contains duplicate identity ' + identity + '.');
+    manifestIdentities.add(identity);
+    const record = recordsByIdentity.get(identity);
+    if (!record) throw new Error('Authored publication manifest references a missing expansion: ' + identity + '.');
+    return record;
+  });
+}
+
+export function planWorkDraftSync(payload, versions) {
+  if (!payload || typeof payload !== 'object' || Array.isArray(payload) || !Array.isArray(versions)) {
+    throw new Error('Work draft sync requires a content payload and version list.');
+  }
+
+  const drafts = versions.filter((version) => version.status === 'draft');
+  if (drafts.length > 1) return { action: 'conflict' };
+  if (drafts.length === 1) {
+    return { action: isSamePayload(drafts[0].payload, payload) ? 'skip' : 'conflict' };
+  }
+
+  const latestPublished = versions.find((version) => version.status === 'published');
+  if (latestPublished && isSamePayload(latestPublished.payload, payload)) return { action: 'skip' };
   return { action: 'save_new_draft' };
 }

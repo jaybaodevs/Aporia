@@ -144,6 +144,40 @@ test('browses the Library bookshelf, list view, supported filters, and URL pagin
   await expect(page.locator('.work-directory__list > li')).toHaveCount(12);
 });
 
+test('opens a work when its bookshelf cover is clicked', async ({ page }) => {
+  await page.goto('/library/');
+  const card = page.locator('.work-directory__grid > li').first();
+  const workHref = await card.locator('.work-directory__primary').getAttribute('href');
+  expect(workHref).toBeTruthy();
+
+  await card.locator('.entry-artwork img').click();
+  await expect(page).toHaveURL(new URL(workHref!, page.url()).toString());
+});
+
+test('a bookshelf work card exposes one keyboard link for its full content', async ({ page }) => {
+  await page.goto('/library/');
+  const card = page.locator('.work-directory__grid > li').first();
+  const destination = await card.locator('.work-directory__primary').getAttribute('href');
+  expect(destination).toBeTruthy();
+  await expect(card.locator('a[href="' + destination + '"]')).toHaveCount(1);
+
+  await card.locator('a[href="' + destination + '"]').focus();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(new URL(destination!, page.url()).toString());
+});
+
+test('the compact bibliographic list makes the cover and details navigable together', async ({ page }) => {
+  await page.addInitScript(() => window.localStorage.setItem('aporia-library-view', 'list'));
+  await page.goto('/library/');
+  const card = page.locator('.work-directory__list > li').first();
+  const primary = card.locator('.work-directory__primary');
+  const destination = await primary.getAttribute('href');
+  expect(destination).toBeTruthy();
+  await expect(card.locator('a')).toHaveCount(1);
+  await card.locator('.work-directory__metadata').click();
+  await expect(page).toHaveURL(new URL(destination!, page.url()).toString());
+});
+
 test('Ideas directory supports filtering, question search, and shareable pagination', async ({ page }) => {
   await page.goto('/ideas/');
   await expect(page.getByRole('heading', { level: 1, name: 'The Ideas.' })).toBeVisible();
@@ -443,8 +477,9 @@ test('keeps the portrait grid responsive and shows a placeholder when artwork fa
     expect(widthState.document).toBeLessThanOrEqual(widthState.viewport);
   }
 
-  await page.route('**/wikimedia.org/**', (route) => route.fulfill({ status: 404, body: '' }));
   await page.goto('/philosophers/');
+  await page.locator('.philosopher-directory__grid .entry-artwork img').first()
+    .evaluate((image) => image.dispatchEvent(new Event('error')));
   await expect(page.getByRole('img', { name: /Portrait unavailable for/ }).first()).toBeVisible();
   await expect(page.locator('.philosopher-directory__grid .entry-artwork__credit a')).toHaveCount(24);
 });
@@ -729,19 +764,19 @@ test('Phase 2: shows Analects metadata, rights caveat, sources, and Legge readin
   await expect(page.getByText(/Compiled over time; textual fixing by the 2nd century BCE/i)).toBeVisible();
   await expect(page.getByText(/formed through a history of compilation and interpretation/i)).toBeVisible();
   await expect(page.getByText('Attribution', { exact: true })).toBeVisible();
-  await expect(page.getByText('Traditionally associated with Confucius', { exact: true })).toBeVisible();
+  await expect(page.locator('#work-authors').getByText('Traditionally associated with Confucius', { exact: true })).toBeVisible();
   await expect(page.getByText('Author', { exact: true })).toHaveCount(0);
-  await expect(page.getByRole('link', { name: 'Confucius', exact: true })).toBeVisible();
+  await expect(page.locator('#work-authors').getByRole('link', { name: 'Confucius', exact: true })).toBeVisible();
   await expect(page.getByText('James Legge', { exact: true })).toBeVisible();
   await expect(page.getByText(/public domain in the U\.S\..*jurisdiction/i)).toBeVisible();
   await expect(
     page.getByRole('link', { name: 'Read James Legge’s English translation at Project Gutenberg', exact: true }),
   ).toHaveAttribute('href', 'https://www.gutenberg.org/ebooks/3330');
   await expect(
-    page.getByRole('link', { name: 'Stanford Encyclopedia of Philosophy: Confucius', exact: true }),
+    page.locator('#work-sources').getByRole('link', { name: /Stanford Encyclopedia of Philosophy: Confucius/ }),
   ).toHaveAttribute('href', 'https://plato.stanford.edu/entries/confucius/');
   await expect(
-    page.getByRole('link', { name: 'Project Gutenberg: The Analects of Confucius', exact: true }),
+    page.locator('#work-sources').getByRole('link', { name: /Confucius, The Analects, James Legge translation/ }),
   ).toHaveAttribute('href', 'https://www.gutenberg.org/ebooks/3330');
 });
 
@@ -782,7 +817,7 @@ for (const [path, expected] of [
       ? page.locator('.philosopher-directory__profile-link[href]')
       : path === '/ideas/'
         ? page.locator('.idea-directory__profile-link[href]')
-        : page.locator('.work-directory__profile-link[href]');
+        : page.locator('.work-directory__primary[href]');
     const hrefs = await links.evaluateAll((elements) => elements.map((element) => (element as HTMLAnchorElement).getAttribute('href') ?? ''));
     expect(hrefs.length).toBeGreaterThanOrEqual(30);
     const linkName = path === '/philosophers/' ? `Explore profile: ${expected}` : expected;
@@ -816,7 +851,7 @@ test('prioritizes an explicitly attributed work in the philosopher reading room'
   await page.goto('/philosophers/socrates/');
   const related = page.locator('.philosopher-profile__works');
   await expect(related.locator('a').first()).toHaveAttribute('href', '/library/works/apology/');
-  await expect(related.locator('a[href="/library/works/apology/"]')).toHaveCount(2);
+  await expect(related.locator('a[href="/library/works/apology/"]')).toHaveCount(1);
 });
 
 test('opens the Library filtered to a philosopher when the author filter supports it', async ({ page }) => {
@@ -920,7 +955,7 @@ test('shows original cover artwork for every library work and on work detail pag
   expect(coverRows.every((cover) => cover.alt.length > 0 && cover.credit.includes('Original cover artwork by Aporia.'))).toBe(true);
 
   await page.goto('/library/works/meditations/');
-  const detailCover = page.locator('.reading-header .entry-artwork--cover img');
+  const detailCover = page.locator('.work-profile__artwork .entry-artwork--cover img');
   await expect(detailCover).toHaveAttribute('alt', /.+/);
   await expect.poll(() => detailCover.evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
 });

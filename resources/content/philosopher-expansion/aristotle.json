@@ -428,8 +428,8 @@
     "relationships": [
       {
         "targetKind": "work",
-        "targetSlug": "aristotle-nicomachean-ethics-i-10",
-        "targetTitle": "Nicomachean Ethics, Book I, chapters 1–10",
+        "targetSlug": "nicomachean-ethics",
+        "targetTitle": "Nicomachean Ethics",
         "type": "authored",
         "note": "This selection introduces the highest human good, flourishing, and the function argument.",
         "citations": [
@@ -442,7 +442,7 @@
       {
         "targetKind": "work",
         "targetSlug": "poetics",
-        "targetTitle": "Poetics",
+        "targetTitle": "The Poetics",
         "type": "authored",
         "note": "The treatise analyzes poetic representation, especially the structure of tragedy.",
         "citations": [

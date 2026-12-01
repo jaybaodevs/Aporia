@@ -176,8 +176,8 @@ export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry 
         <section className="philosopher-profile__related" aria-labelledby="profile-works-title">
           <p className="eyebrow">From the reading room</p>
           <h2 id="profile-works-title">Explore the original works.</h2>
-          <ul className="work-directory__grid philosopher-profile__works">
-            {works.map((work) => <WorkCard key={work.slug} entry={work} view="grid" />)}
+          <ul className="work-directory__grid related-content-grid philosopher-profile__works">
+            {works.map((work) => <WorkCard key={work.slug} entry={work} view="grid" variant="related" />)}
           </ul>
           {canViewAllWorks && (
             <a className="philosopher-profile__view-all text-link" href={'/library/?author=' + encodeURIComponent(entry.title)}>
@@ -192,8 +192,8 @@ export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry 
           <p className="eyebrow">Paths of inquiry</p>
           <h2 id="profile-discovery-title">Further discovery.</h2>
           <p className="philosopher-profile__discovery-note">Other ideas in the library that mention {entry.title}.</p>
-          <ul className="idea-directory__grid philosopher-profile__ideas">
-            {discoveredIdeas.map((idea) => <IdeaCard key={idea.slug} entry={idea} />)}
+          <ul className="idea-directory__grid related-content-grid philosopher-profile__ideas">
+            {discoveredIdeas.map((idea) => <IdeaCard key={idea.slug} entry={idea} variant="related" relationshipLabel="Connection to this philosopher" />)}
           </ul>
         </section>
       )}

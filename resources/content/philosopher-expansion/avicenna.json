@@ -19,7 +19,7 @@
       {
         "heading": "Scholar, physician, and author",
         "paragraphs": [
-          "Ibn Sina lived from 980 to 1037 in the Persianate intellectual world. He served at courts and wrote across medicine and philosophy, often under demanding political circumstances. His autobiography, continued by a student, offers important evidence but is not a complete record. The immense range of his writing means that no single treatise represents every stage or aspect of his thought."
+          "Ibn Sina’s birth year cannot be established precisely; the Stanford Encyclopedia dates his life to about 970–1037 and notes estimates ranging across the 970s, perhaps as early as 964. He served at courts and wrote across medicine and philosophy, often under demanding political circumstances. His autobiography, continued by a student, offers important evidence but is not a complete record. The immense range of his writing means that no single treatise represents every stage or aspect of his thought."
         ],
         "paragraphCitations": [
           [
@@ -52,8 +52,8 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "Essence and existence"
+              "sourceId": "metaphysics-scholarship",
+              "locator": "§3.2 The Distinction Between Essence and Existence; ?4.1 Possibility and Necessity"
             }
           ]
         ]
@@ -107,7 +107,7 @@
       {
         "heading": "A polymath in the Persianate Islamic world",
         "paragraphs": [
-          "Avicenna, or Ibn Sina, lived from 980 to 1037 and wrote across philosophy, medicine, logic, and the sciences. His autobiography, continued by a student, is an important but shaped source for his life; later biographies add traditions that require caution. He worked under changing political circumstances and composed major writings while moving among courts and centers of learning. His philosophical project draws on Aristotle and late antique commentators while reorganizing inherited materials into a distinctive system. It should be studied within Arabic philosophy, not as a mere transmission belt between Greece and Europe."
+          "Avicenna, or Ibn Sina, is commonly dated to about 970–1037, though his exact birth year remains uncertain; the available biographical evidence permits a range of estimates. He wrote across philosophy, medicine, logic, and the sciences. His autobiography, continued by a student, is an important but shaped source for his life; later biographies add traditions that require caution. He worked under changing political circumstances and composed major writings while moving among courts and centers of learning. His philosophical project draws on Aristotle and late antique commentators while reorganizing inherited materials into a distinctive system. It should be studied within Arabic philosophy, not as a mere transmission belt between Greece and Europe."
         ],
         "paragraphCitations": [
           [
@@ -126,8 +126,8 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§4 Essence and existence"
+              "sourceId": "metaphysics-scholarship",
+              "locator": "§3.2 The Distinction Between Essence and Existence"
             }
           ]
         ]
@@ -140,8 +140,8 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§5 The Necessary Existent"
+              "sourceId": "metaphysics-scholarship",
+              "locator": "§4.1 Possibility and Necessity; ?4.2 The Existence of the Necessary Principle"
             }
           ]
         ]
@@ -176,7 +176,7 @@
           [
             {
               "sourceId": "scholarship",
-              "locator": "§8 Intellect and knowledge"
+              "locator": "§4 The Metaphysics of the Rational Soul; Practical Philosophy"
             }
           ]
         ]
@@ -189,8 +189,8 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§6 Causality and emanation"
+              "sourceId": "metaphysics-scholarship",
+              "locator": "§5 Causality and Cosmology; ?5.4 Emanation: Celestial Intelligences, Souls and Bodies"
             }
           ]
         ]
@@ -205,13 +205,13 @@
           [
             {
               "sourceId": "scholarship",
-              "locator": "§1 Life and works; §2 The Canon"
+              "locator": "§1.1 Life; ?1.2 Works"
             }
           ],
           [
             {
               "sourceId": "scholarship",
-              "locator": "§1 Life and works; §2 The Canon"
+              "locator": "§1.1 Life; ?1.2 Works"
             }
           ]
         ]
@@ -224,8 +224,8 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§3 Metaphysics; §4 Essence and existence"
+              "sourceId": "metaphysics-scholarship",
+              "locator": "§3.2 The Distinction Between Essence and Existence; ?4.1 Possibility and Necessity"
             }
           ]
         ]
@@ -243,6 +243,12 @@
         "label": "Stanford Encyclopedia of Philosophy: Avicenna, primary literature guide",
         "href": "https://plato.stanford.edu/entries/ibn-sina/#PriLit",
         "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      },
+      {
+        "id": "metaphysics-scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Ibn Sina?s Metaphysics",
+        "href": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+        "bibliography": "Scholarly entry with current sections on essence, existence, modality, and causality."
       }
     ]
   }

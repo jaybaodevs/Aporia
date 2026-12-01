@@ -1,5 +1,6 @@
 :root {
   color-scheme: light dark;
+  --compact-header-height: 3.5rem;
   --canvas: #f4f0e6;
   --surface: #e6ddcc;
   --ink: #1c1b18;
@@ -3131,18 +3132,19 @@ h2 {
 }
 .work-directory__item { min-width: 0; padding-top: 1rem; border-top: 1px solid var(--line); }
 .work-directory__card { display: flex; height: 100%; min-width: 0; flex-direction: column; }
-.work-directory__card > .entry-artwork,
-.work-directory__row > .entry-artwork { width: 100%; margin: 0; }
-.work-directory__card > .entry-artwork img {
+.work-directory__primary { display: flex; height: 100%; min-width: 0; flex-direction: column; color: inherit; text-decoration: none; }
+.work-directory__row { display: block; }
+.work-directory__row .work-directory__primary { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 1.4rem; align-items: start; }
+.work-directory__primary > .entry-artwork { width: 100%; margin: 0; }
+.work-directory__primary > .entry-artwork img {
   display: block;
   width: 100%;
   aspect-ratio: 3 / 4;
   object-fit: contain;
   background: var(--surface);
-  transition: transform 420ms ease;
+  transition: transform 300ms ease;
 }
-.work-directory__card > .entry-artwork .entry-artwork__placeholder,
-.work-directory__row > .entry-artwork .entry-artwork__placeholder {
+.work-directory__primary > .entry-artwork .entry-artwork__placeholder {
   display: grid;
   aspect-ratio: 3 / 4;
   place-items: center;
@@ -3153,9 +3155,9 @@ h2 {
   font-size: 1rem;
   text-align: center;
 }
-.work-directory__card:hover > .entry-artwork img { transform: scale(1.02); }
-.work-directory__card > .entry-artwork .entry-artwork__credit,
-.work-directory__row > .entry-artwork .entry-artwork__credit {
+.work-directory__card:hover .entry-artwork img,
+.work-directory__primary:focus-visible .entry-artwork img { transform: scale(1.02); }
+.work-directory__primary > .entry-artwork .entry-artwork__credit {
   margin-top: 0.45rem;
   color: var(--walnut);
   font-family: var(--interface);
@@ -3179,13 +3181,13 @@ h2 {
   font-weight: 400;
   line-height: 1.12;
 }
-.work-directory__copy h2 a,
+.work-directory__copy h2,
 .idea-directory__copy h2 a { color: inherit; text-decoration: none; text-underline-offset: 0.16em; }
-.work-directory__copy h2 a:hover,
+.work-directory__primary:hover .work-directory__copy h2,
+.work-directory__primary:focus-visible .work-directory__copy h2,
 .idea-directory__copy h2 a:hover { color: var(--accent); text-decoration: underline; }
-.work-directory__copy h2 a:focus-visible,
+.work-directory__primary:focus-visible,
 .idea-directory__copy h2 a:focus-visible,
-.work-directory__explore:focus-visible,
 .idea-directory__explore:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .work-directory__author { margin: 0.45rem 0 0; font-family: var(--heading); font-size: 1.12rem; }
 .work-directory__metadata {
@@ -3228,11 +3230,13 @@ h2 {
 .work-directory__view-switch button + button { border-left: 1px solid var(--line); }
 .work-directory__view-switch button[aria-pressed="true"] { background: var(--surface); color: var(--ink); }
 .work-directory__list { display: grid; gap: 0; margin: 0.7rem 0 0; padding: 0; list-style: none; }
-.work-directory__row { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 1.4rem; align-items: start; }
-.work-directory__row > .entry-artwork img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--surface); }
+.work-directory__row .entry-artwork img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--surface); }
 .work-directory__row .work-directory__copy { padding-top: 0; }
 .work-directory__row .work-directory__metadata { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.work-directory__profile-link { text-decoration-thickness: 1px; }
+.work-directory__primary:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.entry-card--work { position: relative; }
+.entry-card__work-primary { text-decoration-thickness: 1px; }
+.entry-card__work-primary::after { position: absolute; z-index: 1; inset: 0; content: ''; }
 
 /* Ideas: small symbolic illustrations sit beside, rather than above, each concept. */
 .idea-directory__grid {
@@ -3251,9 +3255,9 @@ h2 {
   border: 1px solid var(--line);
   background: var(--surface);
 }
-.idea-directory__item:not(.idea-directory__item--showcase) { min-height: 15.5rem; }
+.idea-directory__item:not(.idea-directory__item--showcase):not(.idea-directory__item--related) { min-height: 15.5rem; }
 .idea-directory__card { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; align-items: start; }
-.idea-directory__item:not(.idea-directory__item--showcase) .idea-directory__card { height: 100%; }
+.idea-directory__item:not(.idea-directory__item--showcase):not(.idea-directory__item--related) .idea-directory__card { height: 100%; }
 .idea-directory__card > .entry-artwork { width: 100%; margin: 0; }
 .idea-directory__card > .entry-artwork img {
   display: block;
@@ -3286,7 +3290,7 @@ h2 {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
 }
-.idea-directory__item:not(.idea-directory__item--showcase) .idea-directory__copy { height: 100%; }
+.idea-directory__item:not(.idea-directory__item--showcase):not(.idea-directory__item--related) .idea-directory__copy { height: 100%; }
 .idea-directory__copy { display: flex; min-width: 0; flex-direction: column; }
 .idea-directory__copy h2 {
   margin: 0;
@@ -3390,14 +3394,16 @@ h2 {
 }
 @media (max-width: 380px) {
   .work-directory__grid { grid-template-columns: minmax(0, 1fr); }
-  .work-directory__row { grid-template-columns: 5rem minmax(0, 1fr); gap: 0.9rem; }
+  .work-directory__row .work-directory__primary { grid-template-columns: 5rem minmax(0, 1fr); gap: 0.9rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .work-directory__card > .entry-artwork img,
+  .work-directory__primary > .entry-artwork img,
   .idea-directory__card > .entry-artwork img,
   .idea-directory__card--showcase .idea-directory__showcase-main > .entry-artwork img,
   .work-directory__explore span,
   .idea-directory__explore span { transition: none; }
+  .work-directory__card:hover .entry-artwork img,
+  .work-directory__primary:focus-visible .entry-artwork img { transform: none; }
   .idea-directory__card--showcase:hover .idea-directory__showcase-main > .entry-artwork img { transform: none; }
 }
 
@@ -3764,10 +3770,61 @@ h2 {
 .idea-profile__sources li > span { color: var(--walnut); font-size: 0.72rem; }
 .idea-profile__sources > .text-link { font: 0.75rem var(--interface); }
 
+/* Library work profiles use the shared reading-room outline and editorial prose. */
+.work-profile__hero {
+  display: grid;
+  grid-template-columns: minmax(15rem, 0.62fr) minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: center;
+  padding-bottom: clamp(2rem, 4vw, 3.5rem);
+  border-bottom: 1px solid var(--line-strong);
+}
+.work-profile__artwork { width: 100%; max-width: 31rem; padding: 0.5rem; border: 1px solid var(--line-strong); background: var(--surface); }
+.work-profile__artwork .entry-artwork { width: 100%; margin: 0; }
+.work-profile__artwork .entry-artwork img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--surface); }
+.work-profile__artwork .entry-artwork__placeholder { display: grid; aspect-ratio: 3 / 4; place-items: center; color: var(--walnut); font-family: var(--heading); text-align: center; }
+.work-profile__artwork .entry-artwork__credit { padding: 0.55rem 0.15rem 0.1rem; font-size: 0.68rem; }
+.work-profile__introduction { min-width: 0; }
+.work-profile__introduction > .eyebrow { margin-bottom: 0.8rem; color: var(--accent); }
+.work-profile__introduction h1 { max-width: 16ch; margin: 0; font: 400 clamp(3rem, 6.5vw, 5rem)/1.02 var(--heading); text-wrap: balance; overflow-wrap: anywhere; }
+.work-profile__original-title { margin: 0.45rem 0 0; color: var(--walnut); font: italic 1.15rem/1.5 var(--heading); overflow-wrap: anywhere; }
+.work-profile__author { display: grid; gap: 0.35rem; margin: 1.15rem 0 0; font: 1.35rem/1.3 var(--heading); }
+.work-profile__author a { color: inherit; text-decoration-color: var(--bronze); text-underline-offset: 0.2em; }
+.work-profile__author span { color: var(--walnut); font: 0.75rem/1.5 var(--interface); }
+.work-profile__summary { max-width: 56ch; margin: 1rem 0 0; color: var(--walnut); font: clamp(1.12rem, 1.45vw, 1.3rem)/1.6 var(--reading); }
+.work-profile__metadata { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.5rem; margin: 1.4rem 0 0; padding-block: 1rem; border-block: 1px solid var(--line); }
+.work-profile__metadata dt { color: var(--accent); font: 600 0.64rem var(--interface); letter-spacing: 0.12em; text-transform: uppercase; }
+.work-profile__metadata dd { margin: 0.28rem 0 0; color: var(--walnut); font: 0.9rem/1.45 var(--interface); }
+.work-profile__metadata dd span { display: block; margin-top: 0.2rem; font-size: 0.72rem; }
+.work-profile__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.35rem; font: 0.78rem var(--interface); }
+.work-profile__actions a, .work-profile__sources > .text-link { text-decoration-color: var(--bronze); text-underline-offset: 0.24em; }
+.work-profile__edition { display: grid; grid-template-columns: minmax(8rem, 0.3fr) minmax(0, 1fr); gap: 0.4rem 1.5rem; max-width: 72rem; margin: clamp(2rem, 4vw, 3rem) auto 0; padding: 1.15rem 1.4rem; border-left: 2px solid var(--bronze); background: var(--surface); }
+.work-profile__edition > .eyebrow { grid-row: span 2; margin: 0.25rem 0 0; color: var(--accent); }
+.work-profile__edition p:not(.eyebrow) { margin: 0; color: var(--walnut); font: 0.82rem/1.55 var(--interface); }
+.work-profile__edition .work-profile__rights { margin-top: 0.35rem; }
+.work-profile__article { max-width: 78rem; }
+.work-profile__prose { max-width: 72ch; }
+.work-profile__section h2 { max-width: 30ch; }
+.work-profile__subsection h3 { font: 400 clamp(1.45rem, 2.3vw, 1.8rem)/1.2 var(--heading); }
+.work-profile__structure, .work-profile__guideposts ol, .work-profile__questions ol { display: grid; gap: 1rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.work-profile__structure li, .work-profile__guideposts li, .work-profile__questions li { padding-top: 0.9rem; border-top: 1px solid var(--line); }
+.work-profile__structure h3, .work-profile__guideposts h4, .work-profile__questions h4 { margin: 0 0 0.45rem; color: var(--accent); font: 600 0.75rem/1.4 var(--interface); letter-spacing: 0.04em; }
+.work-profile__guideposts, .work-profile__questions { margin-top: 1.8rem; }
+.work-profile__guideposts > h3, .work-profile__questions > h3 { margin: 0; font: 400 1.45rem/1.2 var(--heading); }
+.work-profile__related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 1.25rem; }
+.work-profile__related-philosophers { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 1.25rem; }
+.work-profile__sources ol { display: grid; gap: 0; margin: 0 0 1.2rem; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.work-profile__sources li { display: grid; gap: 0.35rem; padding: 0.85rem 0; border-bottom: 1px solid var(--line); font: 0.78rem/1.5 var(--interface); scroll-margin-top: 5.5rem; }
+.work-profile__sources li a { overflow-wrap: anywhere; }
+.work-profile__sources li p { margin: 0; color: var(--walnut); font: 0.72rem/1.5 var(--interface); }
+.work-profile__sources > .text-link { font: 0.75rem var(--interface); }
+
 @media (max-width: 900px) {
   .idea-profile__hero { grid-template-columns: minmax(0, 1.5fr) minmax(13rem, 0.9fr); gap: 2rem; }
   .idea-profile__introduction h1 { font-size: clamp(3.1rem, 7.2vw, 4.8rem); }
   .idea-profile__philosophers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .work-profile__hero { grid-template-columns: minmax(13rem, 0.55fr) minmax(0, 1fr); gap: 2rem; }
+  .work-profile__introduction h1 { font-size: clamp(2.8rem, 6vw, 4rem); }
 }
 @media (max-width: 680px) {
   .idea-profile { width: min(calc(100% - 2rem), 88rem); padding-block: 1.25rem 4rem; }
@@ -3782,11 +3839,21 @@ h2 {
   .idea-profile__related-ideas,
   .idea-profile__works { grid-template-columns: minmax(0, 1fr); }
   .idea-profile__related-ideas .idea-directory__card { grid-template-columns: 5.5rem minmax(0, 1fr); }
+  .work-profile { width: min(calc(100% - 2rem), 88rem); padding-block: 1.25rem 4rem; }
+  .work-profile__hero { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding-block: 1rem 2rem; }
+  .work-profile__introduction h1 { max-width: 100%; font-size: clamp(2.8rem, 12vw, 4rem); }
+  .work-profile__artwork { width: min(100%, 24rem); max-width: none; justify-self: start; }
+  .work-profile__edition { grid-template-columns: minmax(0, 1fr); margin-top: 1.5rem; }
+  .work-profile__edition > .eyebrow { grid-row: auto; }
+  .work-profile__article { grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-top: 2rem; }
+  .work-profile__related-grid, .work-profile__related-philosophers { grid-template-columns: minmax(0, 1fr); }
+  .work-profile__related-grid .idea-directory__card { grid-template-columns: 5.5rem minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
   .idea-profile__introduction,
   .idea-profile__artwork,
   .idea-profile__section { animation: none; }
+  .work-profile__section { animation: none; }
 }
 
 /* About: an editorial introduction and charter */
@@ -3852,3 +3919,237 @@ html { scroll-padding-top: 4.5rem; }
   .compact-header .global-search-trigger__label, .compact-header .global-search-trigger kbd { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .compact-header { transition: none; } }
+
+/* Related content uses compact editorial references rather than directory cards. */
+.related-content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 34rem), 1fr));
+  align-items: stretch;
+  gap: 1rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.related-content-grid > li {
+  min-width: 0;
+  min-height: 0;
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.related-content-card {
+  min-width: 0;
+  height: 100%;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.related-content-card p:not(.eyebrow) {
+  margin: 0;
+  color: var(--walnut);
+  font: 0.88rem/1.55 var(--interface);
+  overflow-wrap: anywhere;
+}
+.related-content-card h3 {
+  margin: 0;
+  color: var(--ink);
+  font: 400 clamp(1.45rem, 2vw, 1.85rem)/1.12 var(--heading);
+  overflow-wrap: anywhere;
+}
+.related-content-card__relationship { margin-top: 0.55rem !important; }
+.related-content-card__action {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+  color: var(--accent);
+  font: 0.76rem/1.4 var(--interface);
+  text-decoration-color: var(--bronze);
+  text-underline-offset: 0.22em;
+}
+.related-content-card__action:focus-visible,
+.idea-directory__card--related a:focus-visible,
+.work-directory__card--related .work-directory__primary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.philosopher-directory__item--related .philosopher-directory__card,
+.philosopher-directory__item--author .philosopher-directory__card {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  height: auto;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 1rem;
+}
+.philosopher-directory__item--author .philosopher-directory__card { grid-template-columns: 9rem minmax(0, 1fr); }
+.philosopher-directory__item--related .philosopher-card__artwork,
+.philosopher-directory__item--author .philosopher-card__artwork { width: 100%; }
+.philosopher-directory__item--related .philosopher-directory__copy,
+.philosopher-directory__item--author .philosopher-directory__copy { min-width: 0; padding: 0; }
+.related-content-card .philosopher-directory__period { margin: 0 0 0.35rem; font-size: 0.62rem; }
+.related-content-card .philosopher-directory__lifespan { margin: 0.3rem 0 0; font-size: 0.75rem; }
+.related-content-card .philosopher-directory__summary {
+  display: block;
+  min-height: 0;
+  margin: 0.6rem 0 0;
+  overflow: visible;
+  font: 0.9rem/1.6 var(--reading);
+  -webkit-line-clamp: unset;
+}
+.related-content-card .entry-artwork__credit { overflow: visible; overflow-wrap: anywhere; white-space: normal; }
+.philosopher-directory__copy--related h3 a,
+.philosopher-directory__copy--author h3 a { color: inherit; text-decoration-color: var(--bronze); text-underline-offset: 0.2em; }
+.philosopher-directory__copy--related h3 a:hover,
+.philosopher-directory__copy--author h3 a:hover { color: var(--accent); }
+.philosopher-directory__copy--related,
+.philosopher-directory__copy--author { display: flex; flex-direction: column; }
+.philosopher-directory__copy--related .related-content-card__action,
+.philosopher-directory__copy--author .related-content-card__action { margin-top: auto; padding-top: 0.85rem; }
+.work-profile__author-list { margin-top: 1rem; }
+.work-profile__author-credit { margin: 0.75rem 0 0 !important; color: var(--walnut); font: 0.82rem/1.5 var(--interface) !important; }
+.work-profile__author-list,
+.work-profile__related-philosophers,
+.work-profile__related-grid,
+.idea-profile__philosophers,
+.idea-profile__works,
+.idea-profile__related-ideas,
+.philosopher-profile__works,
+.philosopher-profile__ideas {
+  padding-left: 0;
+  list-style: none;
+}
+.work-profile__author-list { margin-bottom: 0; }
+.work-profile__attribution { padding: 1rem; border: 1px solid var(--line); background: var(--surface); }
+.work-profile__attribution h3 { margin: 0; font: 400 1.5rem/1.2 var(--heading); }
+.work-profile__attribution > p:not(.eyebrow),
+.work-profile__attribution-note p:not(.eyebrow) { margin: 0.6rem 0 0 !important; color: var(--walnut); font: 0.88rem/1.55 var(--interface) !important; }
+.work-profile__attribution-note { margin: 0.75rem 0 0; padding: 0.85rem 1rem; border-left: 2px solid var(--bronze); background: var(--surface); }
+.work-profile__attribution-note .eyebrow { margin: 0 0 0.3rem; }
+.work-profile__attribution-note p:not(.eyebrow) { margin: 0 !important; }
+.work-profile__authors > .eyebrow { color: var(--accent); }
+
+.idea-directory__item--related {
+  min-height: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.idea-directory__item--related .idea-directory__card {
+  display: grid;
+  grid-template-columns: minmax(5.625rem, 6.875rem) minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  align-items: start;
+  gap: 0.9rem 1rem;
+  height: auto;
+}
+.idea-directory__item--related .idea-directory__card > .entry-artwork { grid-column: auto; grid-row: auto; }
+.idea-directory__item--related .idea-directory__copy { height: auto; }
+.idea-directory__item--related .idea-directory__kind { margin: 0 0 0.35rem; }
+.idea-directory__item--related .idea-directory__copy h3 { margin: 0; }
+.idea-directory__item--related .idea-directory__copy h3 a { color: inherit; text-decoration: none; }
+.idea-directory__item--related .idea-directory__copy h3 a:hover { color: var(--accent); text-decoration: underline; }
+.idea-directory__item--related .idea-directory__central-question {
+  margin: 0.45rem 0 0;
+  color: var(--ink);
+  font: italic 0.98rem/1.45 var(--heading);
+}
+.idea-directory__item--related .idea-directory__summary {
+  display: block;
+  min-height: 0;
+  margin: 0.55rem 0 0;
+  overflow: visible;
+  font: 0.88rem/1.55 var(--interface);
+  -webkit-line-clamp: unset;
+}
+.idea-directory__item--related .entry-artwork__credit {
+  display: block;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  -webkit-line-clamp: unset;
+}
+.idea-directory__item--related .idea-directory__connection { margin-top: 0.8rem; }
+.idea-directory__item--related .idea-directory__connection .eyebrow { margin: 0 0 0.3rem; }
+.idea-directory__item--related .idea-directory__footer {
+  grid-column: 1 / -1;
+  align-self: end;
+  margin-top: 0.85rem;
+  padding: 0 0 0.2rem;
+}
+.idea-directory__footer--related .idea-directory__rule { margin: 0 0 0.15rem; }
+.idea-directory__footer--related .idea-directory__explore { margin: 0; padding-top: 0.7rem; }
+
+.work-directory__item--related { padding: 0; border: 0; }
+.work-directory__card--related { height: auto; }
+.work-directory__card--related .work-directory__primary {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  height: auto;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: inherit;
+  text-decoration: none;
+}
+.work-directory__card--related .work-directory__primary > .entry-artwork { width: 100%; }
+.work-directory__card--related .work-directory__primary > .entry-artwork img,
+.work-directory__card--related .work-directory__primary > .entry-artwork .entry-artwork__placeholder { aspect-ratio: 3 / 4; }
+.work-directory__card--related .work-directory__copy { min-width: 0; padding: 0; }
+.work-directory__card--related .work-directory__copy h3 { transition: color 180ms ease; }
+.work-directory__card--related .work-directory__primary:hover .work-directory__copy h3,
+.work-directory__card--related .work-directory__primary:focus-visible .work-directory__copy h3 { color: var(--accent); }
+.work-directory__card--related .work-directory__author { margin-top: 0.35rem; font-size: 1rem; }
+.related-content-card .work-directory__metadata {
+  gap: 0.2rem;
+  margin: 0.45rem 0 0;
+  overflow-wrap: anywhere;
+  font: 0.72rem/1.45 var(--interface);
+}
+.related-content-card .work-directory__metadata span { display: block; overflow: visible; }
+.work-directory__card--related .work-directory__explore { margin: 0.7rem 0 0; padding: 0; }
+.work-directory__card--related .work-directory__relationship-note { margin-top: 0.55rem; }
+
+.philosopher-profile__contents {
+  top: calc(var(--compact-header-height) + 1.5rem);
+  max-height: calc(100dvh - var(--compact-header-height) - 3.5rem);
+  min-height: 0;
+  overflow: hidden;
+}
+.philosopher-profile__contents nav {
+  display: flex;
+  max-height: calc(100dvh - var(--compact-header-height) - 2rem);
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+}
+.philosopher-profile__contents-list {
+  flex: 0 1 auto;
+  min-height: 0;
+  max-height: calc(100dvh - var(--compact-header-height) - 10rem);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--line-strong) transparent;
+  scrollbar-width: thin;
+}
+.philosopher-profile__contents-list ol { margin: 0.12rem 0 0.25rem 0.55rem; padding: 0; list-style: none; }
+.philosopher-profile__contents-list:focus-visible { outline: 2px solid var(--bronze); outline-offset: 2px; }
+
+@media (max-width: 900px) {
+  .philosopher-directory__item--author .philosopher-directory__card { grid-template-columns: 8rem minmax(0, 1fr); }
+}
+@media (max-width: 680px) {
+  .related-content-grid { grid-template-columns: minmax(0, 1fr); gap: 0.85rem; }
+  .philosopher-directory__item--author .philosopher-directory__card,
+  .philosopher-directory__item--related .philosopher-directory__card { grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0.85rem; padding: 0.85rem; }
+  .idea-directory__item--related { padding: 0.85rem; }
+  .idea-directory__item--related .idea-directory__card { grid-template-columns: 5.625rem minmax(0, 1fr); gap: 0.85rem; }
+  .work-directory__card--related .work-directory__primary { grid-template-columns: 5.25rem minmax(0, 1fr); gap: 0.85rem; padding: 0.85rem; }
+  .philosopher-profile__contents { position: static; top: auto; z-index: auto; max-height: none; overflow: visible; }
+  .philosopher-profile__contents nav { max-height: 65dvh; }
+  .philosopher-profile__contents-list { max-height: 50dvh; }
+}

@@ -1,0 +1,210 @@
+[
+    {
+        "kind":  "philosopher",
+        "slug":  "friedrich-nietzsche"
+    },
+    {
+        "kind":  "philosopher",
+        "slug":  "aristotle"
+    },
+    {
+        "kind":  "philosopher",
+        "slug":  "avicenna"
+    },
+    {
+        "kind":  "philosopher",
+        "slug":  "thomas-hobbes"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "nihilism"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "ren"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "eudaimonia"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "virtue-ethics"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "stoicism"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "socratic-questioning"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "platonic-forms"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "philosophical-skepticism"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "empiricism"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "rationalism"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "mind-body-problem"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "utilitarianism"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "categorical-imperative"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "dao"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "wu-wei"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "junzi"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "mencius-moral-sprouts"
+    },
+    {
+        "kind":  "idea",
+        "slug":  "xunzi-human-nature"
+    },
+    {
+        "kind":  "work",
+        "slug":  "thus-spoke-zarathustra"
+    },
+    {
+        "kind":  "work",
+        "slug":  "analects"
+    },
+    {
+        "kind":  "work",
+        "slug":  "apology"
+    },
+    {
+        "kind":  "work",
+        "slug":  "republic"
+    },
+    {
+        "kind":  "work",
+        "slug":  "symposium"
+    },
+    {
+        "kind":  "work",
+        "slug":  "nicomachean-ethics"
+    },
+    {
+        "kind":  "work",
+        "slug":  "poetics"
+    },
+    {
+        "kind":  "work",
+        "slug":  "enchiridion"
+    },
+    {
+        "kind":  "work",
+        "slug":  "meditations"
+    },
+    {
+        "kind":  "work",
+        "slug":  "confessions-augustine"
+    },
+    {
+        "kind":  "work",
+        "slug":  "city-of-god-volume-one"
+    },
+    {
+        "kind":  "work",
+        "slug":  "daodejing"
+    },
+    {
+        "kind":  "work",
+        "slug":  "sayings-of-mencius"
+    },
+    {
+        "kind":  "work",
+        "slug":  "dhammapada"
+    },
+    {
+        "kind":  "work",
+        "slug":  "bhagavad-gita-song-celestial"
+    },
+    {
+        "kind":  "work",
+        "slug":  "upanishads-sacred-books-east"
+    },
+    {
+        "kind":  "work",
+        "slug":  "discourse-on-method"
+    },
+    {
+        "kind":  "work",
+        "slug":  "ethics-spinoza"
+    },
+    {
+        "kind":  "work",
+        "slug":  "enquiry-human-understanding"
+    },
+    {
+        "kind":  "work",
+        "slug":  "critique-of-pure-reason"
+    },
+    {
+        "kind":  "work",
+        "slug":  "a-vindication-of-the-rights-of-woman"
+    },
+    {
+        "kind":  "work",
+        "slug":  "utilitarianism-mill"
+    },
+    {
+        "kind":  "work",
+        "slug":  "on-liberty"
+    },
+    {
+        "kind":  "work",
+        "slug":  "souls-of-black-folk"
+    },
+    {
+        "kind":  "work",
+        "slug":  "leviathan"
+    },
+    {
+        "kind":  "work",
+        "slug":  "second-treatise-of-government"
+    },
+    {
+        "kind":  "work",
+        "slug":  "social-contract-rousseau"
+    },
+    {
+        "kind":  "work",
+        "slug":  "communist-manifesto"
+    },
+    {
+        "kind":  "work",
+        "slug":  "on-the-duty-of-civil-disobedience"
+    },
+    {
+        "kind":  "work",
+        "slug":  "beyond-good-and-evil"
+    }
+]

@@ -39,7 +39,7 @@
           [
             {
               "sourceId": "scholarship",
-              "locator": "Human nature"
+              "locator": "§2 Mind and Language; §3 Materialism"
             }
           ]
         ]
@@ -52,8 +52,8 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "State of nature"
+              "sourceId": "political-scholarship",
+              "locator": "§3 The State of Nature"
             }
           ]
         ]
@@ -66,8 +66,8 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "Political authority"
+              "sourceId": "political-scholarship",
+              "locator": "§7 Establishing Sovereign Authority"
             }
           ]
         ]
@@ -80,8 +80,8 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "Religion and politics"
+              "sourceId": "political-scholarship",
+              "locator": "§10 Religion and Social Instability"
             }
           ]
         ]
@@ -113,7 +113,7 @@
           [
             {
               "sourceId": "scholarship",
-              "locator": "§2 Mind and language; §4 Method"
+              "locator": "§2 Mind and Language; §3 Materialism"
             }
           ]
         ]
@@ -126,8 +126,8 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§7 State of nature"
+              "sourceId": "political-scholarship",
+              "locator": "§3 The State of Nature; §4 The State of Nature Is a State of War"
             }
           ]
         ]
@@ -140,8 +140,8 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§8 Laws of nature"
+              "sourceId": "political-scholarship",
+              "locator": "§6 The Laws of Nature"
             }
           ]
         ]
@@ -155,14 +155,18 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§9 Sovereignty"
+              "sourceId": "political-scholarship",
+              "locator": "§7 Establishing Sovereign Authority"
             }
           ],
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§9 Sovereignty"
+              "sourceId": "political-scholarship",
+              "locator": "§7 Establishing Sovereign Authority"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Leviathan, Chapter XVII"
             }
           ]
         ]
@@ -175,8 +179,8 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§5 Philosophy of religion"
+              "sourceId": "political-scholarship",
+              "locator": "§10 Religion and Social Instability"
             }
           ]
         ]
@@ -190,14 +194,14 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§10 Liberty and necessity"
+              "sourceId": "political-scholarship",
+              "locator": "§9 Responsibility and the Limits of Political Obligation"
             }
           ],
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§10 Liberty and necessity"
+              "sourceId": "political-scholarship",
+              "locator": "§9 Responsibility and the Limits of Political Obligation"
             }
           ]
         ]
@@ -210,8 +214,12 @@
         "paragraphCitations": [
           [
             {
-              "sourceId": "scholarship",
-              "locator": "§9 Sovereignty"
+              "sourceId": "political-scholarship",
+              "locator": "§7 Establishing Sovereign Authority"
+            },
+            {
+              "sourceId": "primary",
+              "locator": "Leviathan, Chapter XVI"
             }
           ]
         ]
@@ -225,7 +233,7 @@
           [
             {
               "sourceId": "scholarship",
-              "locator": "§1 Life and works; §2 Mind and language; §9 Sovereignty"
+              "locator": "§1 Life and Works; §2 Mind and Language"
             }
           ]
         ]
@@ -243,6 +251,12 @@
         "label": "Thomas Hobbes, Leviathan",
         "href": "https://www.gutenberg.org/ebooks/3207",
         "bibliography": "Primary text or scholarly guide to primary literature; edition and locator identified in the reading section."
+      },
+      {
+        "id": "political-scholarship",
+        "label": "Stanford Encyclopedia of Philosophy: Hobbes?s Moral and Political Philosophy",
+        "href": "https://plato.stanford.edu/entries/hobbes-moral/",
+        "bibliography": "Scholarly overview of Hobbes?s political theory; cited section headings are from the current entry."
       }
     ]
   }

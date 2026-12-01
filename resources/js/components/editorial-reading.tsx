@@ -1,4 +1,4 @@
-import { useEffect, useState, type RefObject } from 'react';
+import { useEffect, useRef, useState, type RefObject } from 'react';
 import type { CitationRef, EntrySection, EntrySource } from '../content/library';
 import { formatCitationLocator } from '../content/citation-presentation.mjs';
 
@@ -8,6 +8,8 @@ export type ReadingOutlineSection = {
   key: string;
   parentId?: string;
 };
+
+type OutlineTreeNode = { section: ReadingOutlineSection; children: OutlineTreeNode[] };
 
 export function headingSlug(value: string) {
   return value
@@ -99,7 +101,42 @@ export function ArticleContents({ sections, activeId, progress, onSelect, classN
   className?: string;
 }) {
   const [contentsOpen, setContentsOpen] = useState(false);
+  const listRef = useRef<HTMLOListElement>(null);
+
+  useEffect(() => {
+    const list = listRef.current;
+    const activeLink = list?.querySelector<HTMLAnchorElement>('a[aria-current="location"]');
+    if (!list || !activeLink) return;
+    const listBounds = list.getBoundingClientRect();
+    const linkBounds = activeLink.getBoundingClientRect();
+    if (linkBounds.top < listBounds.top + 2) list.scrollTop -= listBounds.top + 2 - linkBounds.top;
+    else if (linkBounds.bottom > listBounds.bottom - 2) list.scrollTop += linkBounds.bottom - listBounds.bottom + 2;
+  }, [activeId]);
+
   if (sections.length < 2) return null;
+
+  const roots: OutlineTreeNode[] = [];
+  const items = new Map<string, OutlineTreeNode>();
+  sections.forEach((section) => {
+    const item: OutlineTreeNode = { section, children: [] };
+    items.set(section.id, item);
+    if (section.parentId) items.get(section.parentId)?.children.push(item);
+    else roots.push(item);
+  });
+
+  const renderItems = (outlineItems: OutlineTreeNode[], nested = false) => outlineItems.map(({ section, children }) => (
+    <li className={nested ? className + '-item--nested' : undefined} key={section.id}>
+      <a
+        href={'#' + section.id}
+        aria-current={activeId === section.id ? 'location' : undefined}
+        onClick={() => onSelect(section.id)}
+      >
+        {section.heading}
+      </a>
+      {children.length > 0 && <ol>{renderItems(children, true)}</ol>}
+    </li>
+  ));
+
   return (
     <aside className={className} data-open={contentsOpen}>
       <button className={className + '-toggle'} type="button" aria-expanded={contentsOpen} onClick={() => setContentsOpen(!contentsOpen)}>
@@ -107,18 +144,8 @@ export function ArticleContents({ sections, activeId, progress, onSelect, classN
       </button>
       <nav aria-label="On this page">
         <p className="eyebrow">On this page</p>
-        <ol>
-          {sections.map((section) => (
-            <li className={section.parentId ? className + '-item--nested' : undefined} key={section.id}>
-              <a
-                href={'#' + section.id}
-                aria-current={activeId === section.id ? 'location' : undefined}
-                onClick={() => onSelect(section.id)}
-              >
-                {section.heading}
-              </a>
-            </li>
-          ))}
+        <ol className={className + '-list'} ref={listRef} tabIndex={0} aria-label="Article sections">
+          {renderItems(roots)}
         </ol>
         <div
           className="philosopher-profile__progress"

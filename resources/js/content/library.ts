@@ -1,7 +1,9 @@
 import { philosopherEntries } from './philosophers';
 import { ideaEntries } from './ideas';
 import { applyIdeaEditorial } from './idea-editorial';
+import { applyWorkEditorial } from './work-editorial';
 import { workEntries } from './works';
+import { mergeExpandedPhilosopherEntries } from './philosopher-expansions';
 import { ideaArtwork, philosopherArtwork, type ConceptArtwork, type CoverArtwork, type EntryArtwork, type PortraitArtwork, workArtwork } from './artwork';
 
 export type EntryKind = 'philosopher' | 'idea' | 'work';
@@ -145,6 +147,32 @@ export type WorkEntry = EntryBase & {
   readingHref: string;
   readingLabel: string;
   rightsNote: string;
+  editorialClassification?: string;
+  structure?: WorkStructurePart[];
+  readerCompanion?: WorkReaderCompanion;
+  relatedEntries?: WorkRelationship[];
+  editionNote?: string;
+};
+
+export type WorkStructurePart = {
+  label: string;
+  description: string;
+  citations: CitationRef[];
+};
+
+export type WorkReaderCompanion = {
+  approach: string;
+  guideposts: Array<{ label: string; explanation: string; citations: CitationRef[] }>;
+  questions: Array<{ question: string; whyItMatters: string; citations: CitationRef[] }>;
+};
+
+export type WorkRelationship = {
+  targetKind: 'philosopher' | 'idea' | 'work';
+  targetSlug: string;
+  targetTitle: string;
+  relation: string;
+  note: string;
+  citations: CitationRef[];
 };
 
 export type LibraryEntry = PhilosopherEntry | IdeaEntry | WorkEntry;
@@ -175,7 +203,7 @@ export const localProfileOverride = typeof __APORIA_LOCAL_PROFILE_OVERRIDE__ ===
   ? null
   : __APORIA_LOCAL_PROFILE_OVERRIDE__;
 
-const authoredStaticLibraryEntries: LibraryEntry[] = [
+const authoredStaticLibraryEntriesBeforeProfileExpansion: LibraryEntry[] = [
   {
     kind: 'philosopher',
     slug: 'friedrich-nietzsche',
@@ -390,8 +418,14 @@ const authoredStaticLibraryEntries: LibraryEntry[] = [
   ...workEntries,
 ];
 
+const authoredStaticLibraryEntries = mergeExpandedPhilosopherEntries(authoredStaticLibraryEntriesBeforeProfileExpansion);
+
 const staticLibraryEntries = authoredStaticLibraryEntries.map((entry) =>
-  entry.kind === 'idea' ? applyIdeaEditorial(entry) : entry,
+  entry.kind === 'idea'
+    ? applyIdeaEditorial(entry)
+    : entry.kind === 'work'
+      ? applyWorkEditorial(entry)
+      : entry,
 );
 
 const baseLibraryEntries: LibraryEntry[] = injectedPublishedContent?.entries ?? staticLibraryEntries;
@@ -448,7 +482,7 @@ const staticFeaturedQuotes: FeaturedQuoteContent[] = [{
   text: 'Short then is the time which every man lives.',
   speaker: 'Marcus Aurelius',
   work: 'The Meditations',
-  passage: 'Book II, §10',
+  passage: 'Book III, §10',
   translator: 'George Long',
   context: 'Marcus places the brevity of an individual life beside the smallness of the place one inhabits and the fragility of posthumous fame. The passage asks what deserves attention within those limits.',
   sourceHref: 'https://www.gutenberg.org/files/15877/15877-h/15877-h.htm',
@@ -514,7 +548,7 @@ const staticFeaturedQuotes: FeaturedQuoteContent[] = [{
   text: 'Happiness is a kind of Working.',
   speaker: 'Aristotle',
   work: 'The Nicomachean Ethics',
-  passage: 'Book I, chapter 10',
+  passage: 'Book IX, chapter 9 (1170a)',
   translator: 'D. P. Chase',
   context: 'Aristotle treats flourishing as an activity of the soul in accordance with excellence, not merely as a possession or passing feeling. “Working” is Chase’s dated rendering of activity and should be read within that account.',
   sourceHref: 'https://www.gutenberg.org/files/8438/8438-h/8438-h.htm',

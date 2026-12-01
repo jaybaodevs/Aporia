@@ -34,7 +34,7 @@ function periodLabel(entry: PhilosopherEntry) {
   return historicalPeriods.find((item) => item.value === period)?.label ?? 'Dates uncertain';
 }
 
-function PortraitPlaceholder({ entry }: { entry: PhilosopherEntry }) {
+export function PhilosopherPortrait({ entry }: { entry: PhilosopherEntry }) {
   const [failed, setFailed] = useState(false);
   const artwork = entry.artwork;
   const sourceHref = 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(artwork.sourceTitle.replaceAll(' ', '_'));
@@ -72,19 +72,40 @@ function PortraitPlaceholder({ entry }: { entry: PhilosopherEntry }) {
   );
 }
 
-export function PhilosopherCard({ entry, index, entering, relationshipNote }: {
+export function PhilosopherCard({ entry, index = 0, entering = false, relationshipNote, variant = 'directory' }: {
   entry: PhilosopherEntry;
-  index: number;
-  entering: boolean;
+  index?: number;
+  entering?: boolean;
   relationshipNote?: string;
+  variant?: 'directory' | 'related' | 'author';
 }) {
+  if (variant !== 'directory') {
+    return (
+      <li className={`philosopher-directory__item philosopher-directory__item--${variant}`}>
+        <article className={`related-content-card philosopher-directory__card philosopher-directory__card--${variant}`} data-card-variant={variant}>
+          <PhilosopherPortrait entry={entry} />
+          <div className={`philosopher-directory__copy philosopher-directory__copy--${variant}`}>
+            <p className="eyebrow philosopher-directory__period">{periodLabel(entry)}</p>
+            <h3><a href={`/philosophers/${entry.slug}/`}>{entry.title}</a></h3>
+            <p className="philosopher-directory__lifespan">{entry.lifespan}</p>
+            <p className="philosopher-directory__summary">{entry.summary}</p>
+            {relationshipNote && <p className="related-content-card__relationship">{relationshipNote}</p>}
+            <a className="related-content-card__action" href={`/philosophers/${entry.slug}/`}>
+              Explore profile <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </li>
+    );
+  }
+
   return (
     <li className="philosopher-directory__item">
       <article className={`philosopher-directory__card${entering ? ' philosopher-directory__card--entering' : ''}`} style={{ '--directory-index': index } as CSSProperties}>
         <a className="philosopher-directory__profile-link" href={`/philosophers/${entry.slug}/`} aria-label={`Explore profile: ${entry.title}`}>
           <span className="visually-hidden">Explore profile: {entry.title}</span>
         </a>
-        <PortraitPlaceholder entry={entry} />
+        <PhilosopherPortrait entry={entry} />
         <div className="philosopher-directory__copy">
           <p className="eyebrow philosopher-directory__period">{periodLabel(entry)}</p>
           <h2>{entry.title}</h2>

@@ -19,10 +19,12 @@ const ideaSortValues = ideaSortOptions.map((option) => option.value);
 export function IdeaCard({
   entry,
   relationshipNote,
+  relationshipLabel = 'Connection to this work',
   variant = 'related',
 }: {
   entry: IdeaEntry;
   relationshipNote?: string;
+  relationshipLabel?: string;
   variant?: 'directory' | 'related';
 }) {
   const href = '/ideas/' + entry.slug + '/';
@@ -54,19 +56,29 @@ export function IdeaCard({
   }
 
   return (
-    <li className="idea-directory__item">
-      <article className="idea-directory__card">
+    <li className="idea-directory__item idea-directory__item--related">
+      <article className="related-content-card idea-directory__card idea-directory__card--related" data-card-variant="related">
         <EntryArtwork artwork={entry.artwork} />
-        <div className="idea-directory__copy">
-          <p className="eyebrow idea-directory__kind">Concept</p>
-          <h2><a className="idea-directory__profile-link" href={href}>{entry.title}</a></h2>
+        <div className="idea-directory__copy idea-directory__copy--related">
+          <p className="eyebrow idea-directory__kind">{entry.category?.trim() || 'Concept'}</p>
+          <h3><a className="idea-directory__profile-link" href={href}>{entry.title}</a></h3>
+          {entry.centralQuestion?.trim() && (
+            <p className="idea-directory__central-question">{entry.centralQuestion}</p>
+          )}
           <p className="idea-directory__summary">{entry.summary}</p>
-          {relationshipNote && <p className="idea-directory__relationship-note">{relationshipNote}</p>}
+          {relationshipNote && (
+            <div className="idea-directory__connection">
+              <p className="eyebrow">{relationshipLabel}</p>
+              <p className="related-content-card__relationship">{relationshipNote}</p>
+            </div>
+          )}
+        </div>
+        <footer className="idea-directory__footer idea-directory__footer--related">
           <div className="idea-directory__rule" aria-hidden="true" />
           <a className="idea-directory__explore" href={href}>
             Explore concept <span aria-hidden="true">↗</span>
           </a>
-        </div>
+        </footer>
       </article>
     </li>
   );

@@ -180,9 +180,9 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
             <section className="philosopher-profile__section idea-profile__section idea-profile__relationships" id="idea-relationships">
               <p className="eyebrow">Documented intellectual relationships</p>
               <h2>Thinkers in conversation.</h2>
-              {philosopherRelations.length > 0 && <ul className="philosopher-directory__grid idea-profile__philosophers">
-                {philosopherRelations.map(({ relation, target }, index) => target.kind === 'philosopher' && (
-                  <PhilosopherCard key={target.slug} entry={target} index={index} entering={false} relationshipNote={relation.note} />
+              {philosopherRelations.length > 0 && <ul className="philosopher-directory__grid related-content-grid idea-profile__philosophers">
+                {philosopherRelations.map(({ relation, target }) => target.kind === 'philosopher' && (
+                  <PhilosopherCard key={target.slug} entry={target} variant="related" relationshipNote={relation.note} />
                 ))}
               </ul>}
             </section>
@@ -192,8 +192,8 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
             <section className="philosopher-profile__section idea-profile__section idea-profile__reading" id="idea-reading">
               <p className="eyebrow">From the reading room</p>
               <h2>Return to the original works.</h2>
-              <ul className="work-directory__grid idea-profile__works">
-                {readingWorks.slice(0, 6).map(({ target, note }) => <WorkCard key={target.slug} entry={target} view="grid" relationshipNote={note} />)}
+              <ul className="work-directory__grid related-content-grid idea-profile__works">
+                {readingWorks.slice(0, 6).map(({ target, note }) => <WorkCard key={target.slug} entry={target} view="grid" variant="related" relationshipNote={note} />)}
               </ul>
             </section>
           )}
@@ -216,9 +216,9 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
         <section className="philosopher-profile__related" aria-labelledby="idea-related-title">
           <p className="eyebrow">Connected ideas</p>
           <h2 id="idea-related-title">Ideas do not exist in isolation.</h2>
-          <ul className="idea-directory__grid philosopher-profile__ideas idea-profile__related-ideas">
+          <ul className="idea-directory__grid related-content-grid philosopher-profile__ideas idea-profile__related-ideas">
             {ideaRelations.map(({ relation, target }) => target.kind === 'idea' && (
-              <IdeaCard key={target.slug} entry={target} relationshipNote={relation.note} />
+              <IdeaCard key={target.slug} entry={target} relationshipNote={relation.note} relationshipLabel="Connection to this idea" />
             ))}
           </ul>
         </section>

@@ -1,5 +1,5 @@
 import type { EntryArtwork } from './artwork';
-import type { EntrySection, EntrySource, PhilosopherReadingRecommendation, PhilosopherRelationship, PhilosopherTimelineEvent } from './library';
+import type { EntrySection, EntrySource, PhilosopherReadingRecommendation, PhilosopherRelationship, PhilosopherTimelineEvent, WorkEntry } from './library';
 
 export type ContentKind = 'philosopher' | 'idea' | 'work' | 'featured_quote';
 export type ContentVersionStatus = 'draft' | 'published' | 'archived';
@@ -38,16 +38,11 @@ export type IdeaContentPayload = ContentBase & {
   recommendedReading?: Array<{ workSlug: string; note: string; citations: Array<{ sourceId: string; locator?: string }> }>;
 };
 
-export type WorkContentPayload = ContentBase & {
-  author: string;
-  attribution?: string;
-  originalTitle: string;
-  compositionDate: string;
-  translator: string;
-  readingHref: string;
-  readingLabel: string;
-  rightsNote: string;
-};
+export type WorkContentPayload = ContentBase & Pick<WorkEntry,
+  'author' | 'attribution' | 'originalTitle' | 'compositionDate' | 'translator' |
+  'readingHref' | 'readingLabel' | 'rightsNote' | 'editorialClassification' |
+  'structure' | 'readerCompanion' | 'relatedEntries' | 'editionNote'
+>;
 
 export type FeaturedQuoteContentPayload = {
   text: string;
@@ -343,6 +338,64 @@ function validateOptionalIdeaData(value: Record<string, unknown>, sources: unkno
   );
 }
 
+function validateOptionalWorkData(value: Record<string, unknown>, sources: unknown[], issues: ContentValidationIssue[]) {
+  for (const field of ['editorialClassification', 'editionNote']) {
+    if (value[field] !== undefined && !hasText(value[field])) issues.push({ field, code: field + '.required' });
+  }
+  const sourceIds = new Set<string>();
+  for (const source of sources.filter(isRecord)) {
+    if (source.id === undefined) continue;
+    if (!slugPattern.test(String(source.id)) || sourceIds.has(String(source.id))) {
+      issues.push({ field: 'sources.id', code: 'sources.id_invalid' });
+    } else sourceIds.add(String(source.id));
+    if (source.bibliography !== undefined && !hasText(source.bibliography)) {
+      issues.push({ field: 'sources.bibliography', code: 'sources.bibliography_invalid' });
+    }
+  }
+  if (Array.isArray(value.sections)) validateProfileSections(value.sections, sourceIds, 'sections', issues);
+
+  if (value.structure !== undefined && (!Array.isArray(value.structure) || value.structure.some((part) =>
+    !isRecord(part) || !hasText(part.label) || !hasText(part.description) || !Array.isArray(part.citations) || part.citations.length === 0
+  ))) {
+    issues.push({ field: 'structure', code: 'structure.invalid' });
+  } else if (Array.isArray(value.structure)) {
+    value.structure.forEach((part, index) => {
+      if (isRecord(part)) validateCitationRefs(part.citations, sourceIds, `structure.${index}.citations`, issues);
+    });
+  }
+
+  if (value.readerCompanion !== undefined) {
+    const companion = value.readerCompanion;
+    if (!isRecord(companion) || !hasText(companion.approach) || !Array.isArray(companion.guideposts) || companion.guideposts.length === 0 ||
+        !Array.isArray(companion.questions) || companion.questions.length === 0) {
+      issues.push({ field: 'readerCompanion', code: 'readerCompanion.invalid' });
+    } else {
+      for (const [index, guide] of companion.guideposts.entries()) {
+        if (!isRecord(guide) || !hasText(guide.label) || !hasText(guide.explanation) || !Array.isArray(guide.citations) || guide.citations.length === 0) {
+          issues.push({ field: `readerCompanion.guideposts.${index}`, code: 'guidepost.invalid' });
+        } else validateCitationRefs(guide.citations, sourceIds, `readerCompanion.guideposts.${index}.citations`, issues);
+      }
+      for (const [index, question] of companion.questions.entries()) {
+        if (!isRecord(question) || !hasText(question.question) || !hasText(question.whyItMatters) || !Array.isArray(question.citations) || question.citations.length === 0) {
+          issues.push({ field: `readerCompanion.questions.${index}`, code: 'question.invalid' });
+        } else validateCitationRefs(question.citations, sourceIds, `readerCompanion.questions.${index}.citations`, issues);
+      }
+    }
+  }
+
+  if (value.relatedEntries !== undefined && (!Array.isArray(value.relatedEntries) || value.relatedEntries.some((relation) =>
+    !isRecord(relation) || !['philosopher', 'idea', 'work'].includes(String(relation.targetKind)) ||
+    !slugPattern.test(String(relation.targetSlug ?? '')) || !hasText(relation.targetTitle) ||
+    !hasText(relation.relation) || !hasText(relation.note) || !Array.isArray(relation.citations) || relation.citations.length === 0
+  ))) {
+    issues.push({ field: 'relatedEntries', code: 'relatedEntries.invalid' });
+  } else if (Array.isArray(value.relatedEntries)) {
+    value.relatedEntries.forEach((relation, index) => {
+      if (isRecord(relation)) validateCitationRefs(relation.citations, sourceIds, `relatedEntries.${index}.citations`, issues);
+    });
+  }
+}
+
 export function validateContentPayload(
   kind: ContentKind,
   slug: string,
@@ -394,6 +447,7 @@ export function validateContentPayload(
       requireText(value, field, issues);
     }
     if (!isHttpsUrl(value.readingHref)) issues.push({ field: 'readingHref', code: 'readingHref.https' });
+    if (Array.isArray(value.sources)) validateOptionalWorkData(value, value.sources, issues);
   }
 
   return issues;

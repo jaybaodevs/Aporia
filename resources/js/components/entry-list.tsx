@@ -17,14 +17,13 @@ export default function EntryList({ entries, showArtwork = true }: EntryListProp
         <li className="entry-list__item" key={entry.kind + ':' + entry.slug}>
           <article
             className={
-              showArtwork
-                ? 'entry-card entry-card--illustrated'
-                : 'entry-card'
+              (showArtwork ? 'entry-card entry-card--illustrated' : 'entry-card') +
+              (entry.kind === 'work' ? ' entry-card--work' : '')
             }
           >
             {showArtwork && <EntryArtwork artwork={entry.artwork} />}
             <h2>
-              <a href={entryHref(entry)}>{entry.title}</a>
+              <a className={entry.kind === 'work' ? 'entry-card__work-primary' : undefined} href={entryHref(entry)}>{entry.title}</a>
             </h2>
             <p className="eyebrow">{entryKindLabel(entry.kind)}</p>
             <p className="entry-card__summary">{entry.summary}</p>

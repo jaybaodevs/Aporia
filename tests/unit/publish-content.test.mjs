@@ -79,6 +79,36 @@ test('builds the public media URL from the Edge Function request origin', () => 
   );
 });
 
+test('validates cited work reading metadata and rejects unresolved source references', () => {
+  const work = {
+    title: 'A sample work',
+    summary: 'A sourced editorial introduction.',
+    artwork: { kind: 'cover', src: '/images/works/sample.svg', alt: 'An original book cover.', credit: 'Original artwork by Aporia.' },
+    sections: [{ heading: 'Argument', paragraphs: ['A claim.'], paragraphCitations: [[{ sourceId: 'primary' }]] }],
+    sources: [{ id: 'primary', label: 'The primary text', href: 'https://example.org/text' }],
+    author: 'A philosopher',
+    originalTitle: 'Original title',
+    compositionDate: 'Ancient period',
+    translator: 'A translator',
+    readingHref: 'https://example.org/edition',
+    readingLabel: 'Read the edition',
+    rightsNote: 'Rights depend on jurisdiction.',
+    editorialClassification: 'Philosophical dialogue',
+    editionNote: 'Translation note.',
+    structure: [{ label: 'Part I', description: 'Opening movement.', citations: [{ sourceId: 'primary' }] }],
+    readerCompanion: {
+      approach: 'Read the argument slowly.',
+      guideposts: [{ label: 'Voice', explanation: 'Track the speaker.', citations: [{ sourceId: 'primary' }] }],
+      questions: [{ question: 'What follows?', whyItMatters: 'It tests the premise.', citations: [{ sourceId: 'primary' }] }],
+    },
+    relatedEntries: [{ targetKind: 'idea', targetSlug: 'an-idea', targetTitle: 'An idea', relation: 'develops', note: 'A documented relation.', citations: [{ sourceId: 'primary' }] }],
+  };
+  assert.deepEqual(validateDraftPayload('work', 'sample-work', work), []);
+  const unresolved = structuredClone(work);
+  unresolved.readerCompanion.guideposts[0].citations[0].sourceId = 'not-in-sources';
+  assert.ok(validateDraftPayload('work', 'sample-work', unresolved).some((issue) => issue.endsWith('.sourceId')));
+});
+
 test('rejects incomplete or unsafe content before publication', () => {
   assert.ok(validateDraftPayload('idea', 'careful-idea', {
     title: 'A careful idea',
