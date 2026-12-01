@@ -70,13 +70,13 @@ export default function SiteLayout({ children, path, directory, entryKind }: Sit
 
       <header className="site-header" id="site-top" ref={headerRef}>
         <div className="masthead">
-          <a className="wordmark" href="/" aria-label="Aporia home">
-            <span className="wordmark__symbol" aria-hidden="true">
-              Α
+          <a className="masthead__brand" href="/" aria-label="Aporia home">
+            <img className="masthead__logo masthead__logo--primary" src="/brand/aporia-logo-primary.svg" alt="" width="380" height="88" />
+            <span className="masthead__compact-lockup" aria-hidden="true">
+              <img src="/brand/aporia-emblem.svg" alt="" width="100" height="100" />
+              <span>APORIA</span>
             </span>
-            <span>APORIA</span>
           </a>
-          <p className="masthead__tagline">The Pursuit of Understanding</p>
         </div>
 
         <div className="main-navigation">
@@ -97,7 +97,10 @@ export default function SiteLayout({ children, path, directory, entryKind }: Sit
 
       <div ref={compactRef} className="compact-header" data-visible={visible} inert={!visible} onKeyDown={(event) => { if (event.key === 'Escape' && menuOpen) { setMenuOpen(false); (event.currentTarget.querySelector('.compact-menu-toggle') as HTMLButtonElement | null)?.focus(); } }}>
         <div className="compact-header__inner page-frame">
-          <a className="compact-header__brand" href="/" aria-label="Aporia home"><span aria-hidden="true">Α</span> APORIA</a>
+          <a className="compact-header__brand" href="/" aria-label="Aporia home">
+            <img src="/brand/aporia-emblem.svg" alt="" width="100" height="100" />
+            <span>APORIA</span>
+          </a>
           <nav className="compact-header__nav" aria-label="Compact navigation" data-open={menuOpen}>
             <ul>{navigation.map(({ href, label }) => <li key={href}><a href={href} aria-current={activePath === href ? 'page' : undefined}>{label}</a></li>)}</ul>
           </nav>

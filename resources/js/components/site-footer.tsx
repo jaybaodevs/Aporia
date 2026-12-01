@@ -38,7 +38,7 @@ export default function SiteFooter({ path }: { path: string }) {
       <div className="site-footer__main page-frame">
         <div className="site-footer__brand">
           <a className="wordmark wordmark--footer" href="/" aria-label="Aporia home">
-            <span className="wordmark__symbol" aria-hidden="true">Α</span>
+            <img className="wordmark__symbol" src="/brand/aporia-emblem.svg" alt="" width="100" height="100" />
             <span>APORIA</span>
           </a>
           <p className="site-footer__tagline">The Pursuit of Understanding</p>

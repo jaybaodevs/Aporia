@@ -22,6 +22,18 @@ test('introduces Aporia and links into the static library', async ({ page }) => 
   await expect(page.locator('.main-navigation').getByRole('button', { name: /open search/i })).toBeVisible();
 });
 
+test('keeps the homepage question links the same height on desktop', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/');
+
+  const heights = await page.locator('.question-list a').evaluateAll((links) =>
+    links.map((link) => Math.round(link.getBoundingClientRect().height)),
+  );
+
+  expect(heights).toHaveLength(3);
+  expect(Math.max(...heights) - Math.min(...heights)).toBeLessThanOrEqual(1);
+});
+
 test('loads its local artwork with descriptive alternative text', async ({ page }) => {
   await page.goto('/');
 
@@ -152,9 +164,9 @@ test('keeps homepage entry cards readable on phone widths', async ({ page }) => 
 test('provides a loadable browser icon for the Aporia wordmark', async ({ page }) => {
   await page.goto('/');
 
-  await expect(page.locator('link[rel="icon"]')).toHaveAttribute('href', '/favicon.svg');
+  await expect(page.locator('link[rel="icon"]')).toHaveAttribute('href', '/brand/aporia-favicon.svg');
   const icon = await page.evaluate(async () => {
-    const response = await fetch('/favicon.svg');
+    const response = await fetch('/brand/aporia-favicon.svg');
     return {
       status: response.status,
       contentType: response.headers.get('content-type'),

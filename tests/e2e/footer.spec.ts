@@ -2,6 +2,20 @@ import { expect, test } from '@playwright/test';
 
 const footer = (page: import('@playwright/test').Page) => page.getByRole('contentinfo');
 
+test('uses the new emblem in the footer and browser favicon', async ({ page }) => {
+  await page.goto('/');
+
+  const brand = footer(page).getByRole('link', { name: 'Aporia home' });
+  await expect(brand.locator('img')).toHaveAttribute('src', '/brand/aporia-emblem.svg');
+  await expect(brand.locator('img')).toHaveAttribute('alt', '');
+
+  const favicon = page.locator('link[rel="icon"]');
+  await expect(favicon).toHaveAttribute('href', '/brand/aporia-favicon.svg');
+  const response = await page.request.get('/brand/aporia-favicon.svg');
+  expect(response.ok()).toBe(true);
+  expect(response.headers()['content-type']).toContain('image/svg+xml');
+});
+
 test('renders the editorial footer on every public route and keeps the admin standalone', async ({ page }) => {
   for (const route of [
     '/',

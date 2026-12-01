@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="60" viewBox="0 0 330 60" fill="none">
+  <style>
+    .wordmark { fill: #151412; }
+    @media (prefers-color-scheme: dark) {
+      .wordmark { fill: #EAE3D5; }
+    }
+  </style>
+  <g transform="translate(68 1) scale(.58)">
+    <circle cx="50" cy="50" r="42" stroke="#BBA17A" stroke-width="1.8" />
+    <circle cx="50" cy="43" r="13" stroke="#BBA17A" stroke-width="1.3" />
+    <path d="m50 18 3.1 7.1 7.1 3.1-7.1 3.1-3.1 7.1-3.1-7.1-7.1-3.1 7.1-3.1L50 18Z" fill="#BBA17A" />
+    <path d="M50 36v23" stroke="#BBA17A" stroke-width="1.4" />
+    <path d="M18 62c11-3 22-1 32 7 10-8 21-10 32-7v20c-11-3-22-1-32 7-10-8-21-10-32-7V62Z" stroke="#BBA17A" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M50 69v20M23 66c8-1 16 1 23 5m31-5c-8-1-16 1-23 5" stroke="#BBA17A" stroke-width="1.3" stroke-linecap="round" />
+  </g>
+  <text class="wordmark" x="132" y="39" font-family="Cinzel, Georgia, serif" font-size="24" font-weight="600" letter-spacing="4">APORIA</text>
+</svg>
