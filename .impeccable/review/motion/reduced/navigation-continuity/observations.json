@@ -1,0 +1,85 @@
+{
+  "mode": "reduced",
+  "phases": [
+    {
+      "name": "fresh-tab",
+      "events": [
+        {
+          "kind": "document-start",
+          "path": "/",
+          "at": 11,
+          "launchActive": false
+        }
+      ]
+    },
+    {
+      "name": "launch-dismissed",
+      "events": [
+        {
+          "kind": "document-start",
+          "path": "/",
+          "at": 11,
+          "launchActive": false
+        },
+        {
+          "kind": "pageshow",
+          "path": "/",
+          "at": 293,
+          "launchActive": true
+        }
+      ]
+    },
+    {
+      "name": "same-tab-navigation",
+      "events": [
+        {
+          "kind": "document-start",
+          "path": "/philosophers/",
+          "at": 21,
+          "launchActive": false
+        },
+        {
+          "kind": "pageshow",
+          "path": "/philosophers/",
+          "at": 92,
+          "launchActive": false
+        }
+      ]
+    },
+    {
+      "name": "same-tab-reload",
+      "events": [
+        {
+          "kind": "document-start",
+          "path": "/philosophers/",
+          "at": 14,
+          "launchActive": false
+        },
+        {
+          "kind": "pageshow",
+          "path": "/philosophers/",
+          "at": 67,
+          "launchActive": false
+        }
+      ]
+    },
+    {
+      "name": "same-tab-back",
+      "events": [
+        {
+          "kind": "document-start",
+          "path": "/",
+          "at": 21,
+          "launchActive": false
+        },
+        {
+          "kind": "pageshow",
+          "path": "/",
+          "at": 305,
+          "launchActive": false
+        }
+      ]
+    }
+  ],
+  "replayed": false
+}

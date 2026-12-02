@@ -1,0 +1,28 @@
+{
+  "matchedUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg/500px-%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg",
+  "pending": {
+    "alt": "A marble bust identified as Socrates, photographed at the Vatican Museums.",
+    "src": "/images/socrates-bust.jpg",
+    "currentSrc": "http://127.0.0.1:4183/images/socrates-bust.jpg",
+    "complete": true,
+    "naturalWidth": 960
+  },
+  "after": {
+    "alt": "Marble bust of Aristotle from the Wellcome collection.",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg/500px-%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg",
+    "currentSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg/500px-%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg",
+    "complete": true,
+    "naturalWidth": 500
+  },
+  "requests": [
+    "http://127.0.0.1:4183/",
+    "http://127.0.0.1:4183/home.css",
+    "http://127.0.0.1:4183/brand/aporia-logo-primary.svg",
+    "http://127.0.0.1:4183/images/wanderer-above-fog.jpg",
+    "http://127.0.0.1:4183/brand/aporia-emblem.svg",
+    "http://127.0.0.1:4183/assets/library.js",
+    "http://127.0.0.1:4183/images/socrates-bust.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg/500px-%27Portrait%27_of_Aristotle%2C_bust_of_a_marble_sculpture_Wellcome_L0013816.jpg",
+    "http://127.0.0.1:4183/brand/aporia-favicon.svg"
+  ]
+}
