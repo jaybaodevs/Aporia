@@ -3173,7 +3173,8 @@ h2 {
   display: block;
   width: 100%;
   aspect-ratio: 3 / 4;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
   background: var(--surface);
   transition: transform 300ms ease;
 }
@@ -3263,7 +3264,7 @@ h2 {
 .work-directory__view-switch button + button { border-left: 1px solid var(--line); }
 .work-directory__view-switch button[aria-pressed="true"] { background: var(--surface); color: var(--ink); }
 .work-directory__list { display: grid; gap: 0; margin: 0.7rem 0 0; padding: 0; list-style: none; }
-.work-directory__row .entry-artwork img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--surface); }
+.work-directory__row .entry-artwork img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center; background: var(--surface); }
 .work-directory__row .work-directory__copy { padding-top: 0; }
 .work-directory__row .work-directory__metadata { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .work-directory__primary:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
@@ -3357,7 +3358,8 @@ h2 {
   display: block;
   width: 100%;
   aspect-ratio: 1;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
   background: var(--canvas);
   transition: transform 380ms ease;
 }
