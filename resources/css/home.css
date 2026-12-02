@@ -4249,6 +4249,9 @@ html[data-launch-active] .site-launch-screen {
   width: 34%;
   background: #bba17a;
   transform: translateX(-110%);
+}
+
+html[data-launch-active] .site-launch-screen__progress span {
   animation: site-launch-progress 1.8s linear infinite;
 }
 

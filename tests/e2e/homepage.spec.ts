@@ -66,6 +66,7 @@ test('respects the reduced-motion preference', async ({ page }) => {
 });
 test('exposes the skip link as the first keyboard stop', async ({ page }) => {
   await page.goto('/');
+  await expect(page.locator('#site-launch-screen')).toBeHidden();
   await page.keyboard.press('Tab');
 
   await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
@@ -282,6 +283,7 @@ test('uses the editorial quote layout and links question prompts to existing ide
 });
 
 test('keeps quote metadata in place as the quotation length changes', async ({ page }) => {
+  await page.addInitScript(() => { Date.now = () => 9 * 60_000; });
   for (const viewport of [{ width: 1440, height: 900 }, { width: 768, height: 900 }, { width: 390, height: 844 }]) {
     await page.setViewportSize(viewport);
     await page.goto('/');

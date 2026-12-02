@@ -13,6 +13,7 @@ test('a fresh public visit shows the accessible launch screen for at least 800 m
   const elapsed = await page.evaluate(() => performance.now() - Number(document.documentElement.dataset.launchStartedAt));
   expect(elapsed).toBeGreaterThanOrEqual(760);
   await expect(page.getByRole('heading', { name: /A place to read/ })).toBeVisible();
+  await expect(page.locator('.site-launch-screen__progress span')).toHaveCSS('animation-name', 'none');
 });
 
 test('a fresh deep link launches once, then same-tab navigation and reload skip it', async ({ page }) => {
