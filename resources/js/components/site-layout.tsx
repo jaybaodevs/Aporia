@@ -22,6 +22,7 @@ type SiteLayoutProps = {
 export default function SiteLayout({ children, path, directory, entryKind }: SiteLayoutProps) {
   const headerRef = useRef<HTMLElement>(null);
   const compactRef = useRef<HTMLDivElement>(null);
+  const spotlightRef = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const activePath = entryKind === 'philosopher' ? '/philosophers/' : entryKind === 'idea' ? '/ideas/' : entryKind === 'work' ? '/library/' : path;
@@ -62,8 +63,65 @@ export default function SiteLayout({ children, path, directory, entryKind }: Sit
     window.addEventListener('keydown', keyboard);
     return () => { observer.disconnect(); window.removeEventListener('scroll', scroll); window.removeEventListener('keydown', keyboard); cancelAnimationFrame(frame); };
   }, [directory]);
+  useEffect(() => {
+    const spotlight = spotlightRef.current;
+    if (!spotlight) return;
+    const pointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (!pointer.matches || reducedMotion.matches) return;
+
+    let animationFrame = 0;
+    let clientX = 0;
+    let clientY = 0;
+
+    const reset = () => {
+      if (animationFrame) window.cancelAnimationFrame(animationFrame);
+      animationFrame = 0;
+      delete spotlight.dataset.active;
+    };
+
+    const update = () => {
+      animationFrame = 0;
+      if (document.visibilityState !== 'visible' || reducedMotion.matches) {
+        reset();
+        return;
+      }
+
+      spotlight.style.transform = `translate3d(${clientX}px, ${clientY}px, 0) translate(-50%, -50%)`;
+      spotlight.dataset.active = 'true';
+    };
+
+    const onPointerMove = (event: PointerEvent) => {
+      if (event.pointerType === 'touch' || reducedMotion.matches) return;
+      clientX = event.clientX;
+      clientY = event.clientY;
+      if (!animationFrame) animationFrame = window.requestAnimationFrame(update);
+    };
+
+    const onPointerOut = (event: PointerEvent) => {
+      if (event.relatedTarget === null) reset();
+    };
+
+    const onMotionPreferenceChange = () => {
+      if (document.visibilityState !== 'visible' || reducedMotion.matches) reset();
+    };
+
+    window.addEventListener('pointermove', onPointerMove, { passive: true });
+    window.addEventListener('pointerout', onPointerOut, { passive: true });
+    document.addEventListener('visibilitychange', onMotionPreferenceChange);
+    reducedMotion.addEventListener('change', onMotionPreferenceChange);
+
+    return () => {
+      window.removeEventListener('pointermove', onPointerMove);
+      window.removeEventListener('pointerout', onPointerOut);
+      document.removeEventListener('visibilitychange', onMotionPreferenceChange);
+      reducedMotion.removeEventListener('change', onMotionPreferenceChange);
+      reset();
+    };
+  }, []);
   return (
     <>
+      <div className="site-cursor-spotlight" ref={spotlightRef} aria-hidden="true" />
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>

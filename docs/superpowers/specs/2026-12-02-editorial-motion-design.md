@@ -2,7 +2,7 @@
 
 **Date:** 2 December 2026
 **Status:** Approved by owner
-**Surface:** Public Aporia site; launch screen on fresh visits, subtle motion on the homepage
+**Surface:** Public Aporia site; launch screen on fresh visits, site-wide cursor spotlight, and homepage portrait motion
 
 ## Intent
 
@@ -13,7 +13,7 @@ Give the public site a deliberate, game-like opening moment, then return to Apor
 - Show a full-screen Aporia launch screen when the site is opened in a fresh browser tab.
 - Keep it visible for at least 800 ms on fast loads, then dismiss it when the initial page and its critical visible assets are ready.
 - Skip the launch screen on in-site navigation and later reloads in the same tab.
-- Add a very subtle pointer spotlight to the homepage’s Friedrich artwork on fine-pointer devices.
+- Add a very subtle pointer spotlight across public pages on fine-pointer devices; keep the private admin page excluded.
 - Add restrained pointer tilt to the quote spotlight portrait only.
 - Reveal that portrait artwork once as it enters view; keep its quotation, attribution, context, and all other reading text still and visible.
 - Preserve the static HTML content path, existing navigation and interactions, and responsive layouts.
@@ -45,7 +45,7 @@ The owner selected approach 1 in conversation, including a once-per-tab launch s
 
 ### Homepage motion
 
-- **Cursor spotlight:** a soft antique-gold light follows a fine pointer over the hero artwork only. Keep it low contrast, bounded to the image, and frame-coalesced. Do not track touch input or affect text legibility.
+- **Cursor spotlight:** a soft antique-gold light follows a fine pointer across the public page viewport. Keep it low contrast, viewport-bounded, and frame-coalesced. Do not track touch input or affect text legibility.
 - **Portrait tilt:** the quote spotlight portrait tilts subtly toward the pointer and returns smoothly to rest on pointer leave. Keep its frame in normal layout; do not move neighboring content. Disable on touch and reduced motion.
 - **Scroll reveal:** reveal only the quote spotlight portrait artwork, once, as it enters the viewport. Text and page sections remain available and still. If observation or JavaScript fails, render the artwork in its final visible state.
 - Leave article reading surfaces, navigation, search, and keyboard-initiated actions unchanged.
@@ -53,7 +53,7 @@ The owner selected approach 1 in conversation, including a once-per-tab launch s
 ## Constraints and accessibility
 
 - Use the existing React, TypeScript, CSS, and browser APIs; add no dependency.
-- Avoid layout-driving animation and layout shifts. Restrict cursor handling to the hero image, and avoid unnecessary work when the pointer is idle or the tab is hidden.
+- Avoid layout-driving animation and layout shifts. Keep cursor handling frame-coalesced, and avoid unnecessary work when the pointer is idle or the tab is hidden.
 - The launch screen has no focusable controls and must not trap or move focus. Make the covered page inert while it is visible, announce one concise loading status to assistive technology, and do not redundantly announce the logo. On dismissal, normal page navigation and the skip link remain available.
 - The no-JavaScript path must render the complete page without a hidden-content state. Storage errors and asset failures fail open to the page.
 - Under `prefers-reduced-motion: reduce`, omit spotlight and tilt movement, show the portrait immediately, and use a static launch treatment; skip the 800 ms minimum when the initial page is already ready.

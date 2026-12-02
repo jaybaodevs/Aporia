@@ -6,7 +6,7 @@
 ## What changed
 
 - Added a full-screen Aporia launch screen on the first public visit in a browser tab. It holds for at least 800 ms on a fast normal-motion load, waits for the first visible informative image, and fails open by 2.5 seconds. Same-tab navigation, reload, and Back skip the launch; `/admin/` is excluded.
-- Added a restrained antique-gold spotlight to the Friedrich homepage artwork on fine-pointer devices.
+- Added a restrained antique-gold cursor spotlight across public pages on fine-pointer devices; the private admin page remains excluded.
 - Added a bounded, maximum 1.5-degree tilt and one-time viewport reveal to the featured quote portrait. The quotation, attribution, context, and surrounding page layout remain still.
 - When the minute-based featured quote changes, the next portrait is decoded before the quote, attribution, and image are switched together. Failed portraits leave the current quote and artwork paired, and request generations prevent delayed older quotes from overwriting a newer minute.
 - Coarse-pointer devices display the portrait immediately instead of waiting for a scroll reveal.
@@ -41,6 +41,10 @@ Browser captures and reports are in `.impeccable/review/motion/normal/` and `.im
 The capture reports contain nine sampled frames and no detector findings for the launch and spotlight traces. The portrait transition and tilt were checked in Playwright and captured as browser screenshots; the motion-capture CLI did not yield a useful portrait interaction trace because its centered hover produces no tilt and its scroll capture starts after the reveal. A fresh visual review returned `ship` after the evidence showed same-tab continuity, the matched portrait states, and the delayed-image pairing. No physical touch device was used; coarse-pointer behavior is covered by browser emulation.
 
 The final code review's functional findings were covered by the added regression checks. Its remaining minor note is deferred: the launch background follows the selected site color scheme rather than staying charcoal in light mode, and the decorative progress segment exits before visibly completing. The visual motion review status remains `ship` for the captured states.
+
+## Site-wide spotlight follow-up
+
+The cursor spotlight now follows the pointer across the shared public layout, rather than appearing only on the homepage image. It remains frame-coalesced, pointer-only, reduced-motion aware, and excluded from the standalone private admin page. `npm.cmd run build` passed after this update; Playwright was not rerun for this follow-up.
 
 ## Local commits
 

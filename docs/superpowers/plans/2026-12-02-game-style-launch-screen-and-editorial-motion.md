@@ -184,3 +184,10 @@ git commit -m "docs: record Aporia motion verification"
 - [x] Coarse-pointer devices begin with the portrait visible.
 - [x] Rebuilt and re-ran typecheck, all 102 unit tests, and all 43 relevant Playwright checks after the fixes.
 - [ ] Deferred minor visual note: in light mode the launch background follows the site canvas color, and the decorative progress segment exits before visibly completing.
+
+### Site-wide Spotlight Follow-up
+
+- [x] Move cursor tracking from the homepage artwork to the shared public layout and render a single viewport spotlight layer.
+- [x] Keep the effect frame-coalesced, fine-pointer only, reduced-motion aware, and outside the private admin page.
+- [x] Update the existing browser check to exercise the spotlight on `/about/` without changing page geometry.
+- [x] Run the static production build and TypeScript check successfully. Playwright was not rerun for this follow-up.

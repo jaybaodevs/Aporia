@@ -4259,22 +4259,24 @@ html[data-launch-active] .site-launch-screen__progress span {
   to { transform: translateX(320%); }
 }
 
-.hero__artwork::after {
-  position: absolute;
-  z-index: 2;
-  inset: 0.55rem 0.55rem 2rem;
+.site-cursor-spotlight {
+  position: fixed;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: 26rem;
+  height: 22rem;
   background: radial-gradient(
-    ellipse 13rem 11rem at var(--spotlight-x, 50%) var(--spotlight-y, 45%),
-    rgb(187 161 122 / 16%),
+    ellipse 50% 50% at center,
+    rgb(187 161 122 / 9%),
     transparent 74%
   );
-  content: "";
   opacity: 0;
   pointer-events: none;
+  transform: translate3d(-50%, -50%, 0);
+  will-change: transform;
   transition: opacity 180ms ease-out;
 }
-
-.hero__artwork[data-spotlight-active="true"]::after { opacity: 1; }
 
 .quote-spotlight__portrait-frame {
   --portrait-reveal-y: 0px;
@@ -4295,7 +4297,7 @@ html[data-artwork-reveal-enabled]
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .hero__artwork[data-spotlight-active="true"]::after { opacity: 1; }
+  .site-cursor-spotlight[data-active="true"] { opacity: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -4305,6 +4307,6 @@ html[data-artwork-reveal-enabled]
   }
 
   .site-launch-screen__progress span { display: none; }
-  .hero__artwork::after { opacity: 0; transition: none; }
+  .site-cursor-spotlight { display: none; transition: none; }
   .quote-spotlight__portrait-frame { transform: none; transition: none; opacity: 1; }
 }

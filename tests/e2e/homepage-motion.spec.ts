@@ -1,24 +1,20 @@
 import { expect, test } from '@playwright/test';
 
-test('fine pointer movement lights only the hero artwork without changing page geometry', async ({ page }) => {
-  await page.goto('/');
+test('fine pointer movement lights public pages without changing page geometry', async ({ page }) => {
+  await page.goto('/about/');
   await expect(page.locator('#site-launch-screen')).toBeHidden({ timeout: 3000 });
 
-  const artwork = page.locator('.hero__artwork');
-  const bounds = await artwork.boundingBox();
+  const mainContent = page.locator('#main-content');
+  const bounds = await mainContent.boundingBox();
   expect(bounds).not.toBeNull();
-  const before = await artwork.boundingBox();
+  const before = await mainContent.boundingBox();
   await page.mouse.move(bounds!.x + bounds!.width * 0.78, bounds!.y + bounds!.height * 0.32);
 
-  await expect(artwork).toHaveAttribute('data-spotlight-active', 'true');
-  const coordinates = await artwork.evaluate((element) => ({
-    x: element.style.getPropertyValue('--spotlight-x'),
-    y: element.style.getPropertyValue('--spotlight-y'),
-  }));
-  expect(coordinates.x).not.toBe('');
-  expect(coordinates.y).not.toBe('');
-  expect(await artwork.boundingBox()).toEqual(before);
-  expect(await page.locator('.hero__copy').evaluate((element) => element.getAttribute('style'))).toBeNull();
+  const spotlight = page.locator('.site-cursor-spotlight');
+  await expect(spotlight).toHaveAttribute('data-active', 'true');
+  expect(await spotlight.evaluate((element) => element.style.transform)).toContain('translate3d(');
+  expect(await mainContent.boundingBox()).toEqual(before);
+  expect(await mainContent.evaluate((element) => getComputedStyle(element).transform)).toBe('none');
 });
 
 test('fine pointer tilt stays within 1.5 degrees and resets without moving the quote copy', async ({ page }) => {
@@ -192,9 +188,8 @@ test('reduced motion and touch input keep spotlight and tilt inactive with artwo
   const reducedContext = await browser.newContext({ reducedMotion: 'reduce' });
   const reducedPage = await reducedContext.newPage();
   await reducedPage.goto('/');
-  const reducedArtwork = reducedPage.locator('.hero__artwork');
   await reducedPage.mouse.move(120, 140);
-  await expect(reducedArtwork).not.toHaveAttribute('data-spotlight-active', 'true');
+  await expect(reducedPage.locator('.site-cursor-spotlight')).not.toHaveAttribute('data-active', 'true');
   const reducedFrame = reducedPage.locator('.quote-spotlight__portrait-frame');
   await reducedFrame.scrollIntoViewIfNeeded();
   await expect(reducedPage.locator('.quote-spotlight__portrait')).toHaveAttribute('data-artwork-visible', 'true');
@@ -211,10 +206,10 @@ test('reduced motion and touch input keep spotlight and tilt inactive with artwo
   const touchPortraitFrame = touchPage.locator('.quote-spotlight__portrait-frame');
   await expect(touchPortrait).toHaveAttribute('data-artwork-visible', 'true');
   expect(await touchPortraitFrame.evaluate((frame) => getComputedStyle(frame).opacity)).toBe('1');
-  await touchPage.locator('.hero__artwork').evaluate((element) => {
+  await touchPage.locator('html').evaluate((element) => {
     element.dispatchEvent(new PointerEvent('pointermove', { bubbles: true, pointerType: 'touch', clientX: 50, clientY: 50 }));
   });
-  await expect(touchPage.locator('.hero__artwork')).not.toHaveAttribute('data-spotlight-active', 'true');
+  await expect(touchPage.locator('.site-cursor-spotlight')).not.toHaveAttribute('data-active', 'true');
   await touchContext.close();
 });
 
