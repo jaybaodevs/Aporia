@@ -1,4 +1,4 @@
-﻿# Game-Style Launch Screen and Editorial Motion Implementation Plan
+# Game-Style Launch Screen and Editorial Motion Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use `superpowers:executing-plans` if the owner chooses native execution, or `superpowers:subagent-driven-development` if the owner chooses subagent-driven execution. Do not start implementation until the owner selects an execution approach.
 
@@ -73,7 +73,7 @@ Add these cases to `tests/e2e/launch-screen.spec.ts`:
 
 - [x] **Step 2: Run launch-screen tests to confirm they fail**
 
-Run: `node_modules/.bin/playwright.cmd test tests/e2e/launch-screen.spec.ts --workers=1`  
+Run: `node_modules/.bin/playwright.cmd test tests/e2e/launch-screen.spec.ts --workers=1`
 Expected: failures because the launch markup, route marker, and timing behavior do not exist yet.
 
 - [x] **Step 3: Implement the shared shell gate and launch lifecycle**
@@ -82,7 +82,7 @@ Place the hidden-by-default screen outside `#app` in the shared template so the 
 
 - [x] **Step 4: Run launch-screen tests to confirm they pass**
 
-Run: `node_modules/.bin/playwright.cmd test tests/e2e/launch-screen.spec.ts --workers=1`  
+Run: `node_modules/.bin/playwright.cmd test tests/e2e/launch-screen.spec.ts --workers=1`
 Expected: all launch-screen tests pass, including public deep links and the admin exclusion.
 
 - [x] **Step 5: Commit the launch-screen slice**
@@ -118,7 +118,7 @@ Add these cases to `tests/e2e/homepage-motion.spec.ts`:
 
 - [x] **Step 2: Run homepage-motion tests to confirm they fail**
 
-Run: `node_modules/.bin/playwright.cmd test tests/e2e/homepage-motion.spec.ts --workers=1`  
+Run: `node_modules/.bin/playwright.cmd test tests/e2e/homepage-motion.spec.ts --workers=1`
 Expected: failures because the pointer and reveal states do not exist yet.
 
 - [x] **Step 3: Implement the bounded homepage effects**
@@ -127,7 +127,7 @@ Add the spotlight to the existing hero artwork and the tilt/reveal to the existi
 
 - [x] **Step 4: Run homepage-motion tests to confirm they pass**
 
-Run: `node_modules/.bin/playwright.cmd test tests/e2e/homepage-motion.spec.ts --workers=1`  
+Run: `node_modules/.bin/playwright.cmd test tests/e2e/homepage-motion.spec.ts --workers=1`
 Expected: all homepage-motion tests pass, including reduced-motion and mobile cases.
 
 - [x] **Step 5: Commit the homepage-motion slice**
@@ -147,18 +147,18 @@ git commit -m "feat: add restrained homepage motion"
 
 - [x] **Step 1: Run typecheck, unit tests, and static build**
 
-Run: `npm.cmd run typecheck`  
+Run: `npm.cmd run typecheck`
 Expected: pass.
 
-Run: `npm.cmd run test:unit`  
+Run: `npm.cmd run test:unit`
 Expected: all unit tests pass.
 
-Run: `$env:APORIA_CONTENT_SOURCE='static'; npm.cmd run build`  
+Run: `$env:APORIA_CONTENT_SOURCE='static'; npm.cmd run build`
 Expected: pass; built public pages contain the launch screen, while `/admin/` remains unchanged.
 
 - [x] **Step 2: Run relevant public-page E2E checks**
 
-Run: `node_modules/.bin/playwright.cmd test tests/e2e/launch-screen.spec.ts tests/e2e/homepage-motion.spec.ts tests/e2e/adaptive-navigation.spec.ts tests/e2e/homepage.spec.ts --workers=1`  
+Run: `node_modules/.bin/playwright.cmd test tests/e2e/launch-screen.spec.ts tests/e2e/homepage-motion.spec.ts tests/e2e/adaptive-navigation.spec.ts tests/e2e/homepage.spec.ts --workers=1` on port 4209
 Expected: all launch, motion, navigation, homepage, responsive, and reduced-motion checks pass.
 
 - [x] **Step 3: Review browser motion evidence**
@@ -175,3 +175,12 @@ Update the motion implementation note with the actual commands/results, screensh
 git add docs/updates/2026-12-02-game-style-launch-screen-and-editorial-motion.md .impeccable/review/motion
 git commit -m "docs: record Aporia motion verification"
 ```
+
+### Final Code Review Follow-up
+
+- [x] A blocked application bundle fails open; the static shell restores access before the launch time cap.
+- [x] Failed artwork keeps the current quote and portrait paired.
+- [x] A request-generation guard prevents delayed earlier artwork from replacing the current minute's quote.
+- [x] Coarse-pointer devices begin with the portrait visible.
+- [x] Rebuilt and re-ran typecheck, all 102 unit tests, and all 43 relevant Playwright checks after the fixes.
+- [ ] Deferred minor visual note: in light mode the launch background follows the site canvas color, and the decorative progress segment exits before visibly completing.

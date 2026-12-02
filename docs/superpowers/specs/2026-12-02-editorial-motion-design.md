@@ -1,7 +1,7 @@
-﻿# Aporia Game-Style Launch Screen and Editorial Motion
+# Aporia Game-Style Launch Screen and Editorial Motion
 
-**Date:** 2 December 2026  
-**Status:** Approved by owner  
+**Date:** 2 December 2026
+**Status:** Approved by owner
 **Surface:** Public Aporia site; launch screen on fresh visits, subtle motion on the homepage
 
 ## Intent

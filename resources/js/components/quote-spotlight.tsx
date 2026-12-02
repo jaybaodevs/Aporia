@@ -8,19 +8,19 @@ export function quoteForMinute(quotes: FeaturedQuoteContent[], epochMilliseconds
   return ordered[index];
 }
 
-function prepareArtwork(src: string): Promise<void> {
+function prepareArtwork(src: string): Promise<boolean> {
   const image = new Image();
   image.decoding = 'async';
   image.src = src;
 
   if (typeof image.decode === 'function') {
-    return image.decode().then(() => undefined, () => undefined);
+    return image.decode().then(() => true, () => image.naturalWidth > 0);
   }
-  if (image.complete) return Promise.resolve();
+  if (image.complete) return Promise.resolve(image.naturalWidth > 0);
 
   return new Promise((resolve) => {
-    image.addEventListener('load', () => resolve(), { once: true });
-    image.addEventListener('error', () => resolve(), { once: true });
+    image.addEventListener('load', () => resolve(image.naturalWidth > 0), { once: true });
+    image.addEventListener('error', () => resolve(false), { once: true });
   });
 }
 
@@ -28,6 +28,7 @@ export default function QuoteSpotlight({ quotes }: { quotes: FeaturedQuoteConten
   const [quote, setQuote] = useState(quotes[0]);
   const [isFading, setIsFading] = useState(false);
   const activeQuoteRef = useRef(quotes[0]);
+  const requestGenerationRef = useRef(0);
   const portraitRef = useRef<HTMLElement>(null);
   const portraitFrameRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -35,9 +36,12 @@ export default function QuoteSpotlight({ quotes }: { quotes: FeaturedQuoteConten
     let active = true;
     const nextQuote = quoteForMinute(quotes, Date.now()) ?? quotes[0];
     if (nextQuote.slug === activeQuoteRef.current.slug) return;
+    const requestGeneration = ++requestGenerationRef.current;
 
-    void prepareArtwork(nextQuote.artwork.src).then(() => {
-      if (!active) return;
+    void prepareArtwork(nextQuote.artwork.src).then((prepared) => {
+      if (!active || !prepared || requestGeneration !== requestGenerationRef.current) return;
+      const currentQuote = quoteForMinute(quotes, Date.now()) ?? quotes[0];
+      if (currentQuote.slug !== nextQuote.slug) return;
       activeQuoteRef.current = nextQuote;
       setQuote(nextQuote);
     });
@@ -50,7 +54,8 @@ export default function QuoteSpotlight({ quotes }: { quotes: FeaturedQuoteConten
     if (!portrait) return;
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    if (reducedMotion.matches || !('IntersectionObserver' in window)) {
+    const coarsePointer = window.matchMedia('(pointer: coarse)');
+    if (reducedMotion.matches || coarsePointer.matches || !('IntersectionObserver' in window)) {
       portrait.dataset.artworkVisible = 'true';
       return;
     }
@@ -154,10 +159,28 @@ export default function QuoteSpotlight({ quotes }: { quotes: FeaturedQuoteConten
       const nextQuote = quoteForMinute(quotes, Date.now()) ?? quotes[0];
       if (preparing || nextQuote.slug === activeQuoteRef.current.slug) return;
       preparing = true;
-      void prepareArtwork(nextQuote.artwork.src).then(() => {
-        if (!active) return;
+      const requestGeneration = ++requestGenerationRef.current;
+      void prepareArtwork(nextQuote.artwork.src).then((prepared) => {
+        if (!active || requestGeneration !== requestGenerationRef.current) return;
+        const currentQuote = quoteForMinute(quotes, Date.now()) ?? quotes[0];
+        if (!prepared) {
+          preparing = false;
+          return;
+        }
+        if (currentQuote.slug !== nextQuote.slug) {
+          preparing = false;
+          update();
+          return;
+        }
         setIsFading(true);
         swapTimeout = window.setTimeout(() => {
+          const currentQuote = quoteForMinute(quotes, Date.now()) ?? quotes[0];
+          if (!active || requestGeneration !== requestGenerationRef.current || currentQuote.slug !== nextQuote.slug) {
+            setIsFading(false);
+            preparing = false;
+            update();
+            return;
+          }
           activeQuoteRef.current = nextQuote;
           setQuote(nextQuote);
           setIsFading(false);

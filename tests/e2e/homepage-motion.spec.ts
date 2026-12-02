@@ -114,6 +114,80 @@ test('keeps the current quote paired with its portrait while the next portrait l
   await expect.poll(() => image.evaluate((element: HTMLImageElement) => element.naturalWidth)).toBeGreaterThan(0);
 });
 
+test('keeps the current quote and portrait paired if the next artwork fails', async ({ page }) => {
+  await page.addInitScript(() => {
+    Date.now = () => 0;
+    sessionStorage.setItem('aporia:launch-screen-seen', 'true');
+  });
+
+  let signalImageRequest!: () => void;
+  const imageRequestStarted = new Promise<void>((resolve) => { signalImageRequest = resolve; });
+  await page.route('**/*Socrates*', async (route) => route.fulfill({
+    status: 200,
+    contentType: 'image/svg+xml',
+    body: '<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><rect width="2" height="2" fill="#eae3d5"/></svg>',
+  }));
+  await page.route('**/*Aristotle*', async (route) => {
+    signalImageRequest();
+    await route.fulfill({ status: 404, body: '' });
+  });
+
+  await page.goto('/', { waitUntil: 'domcontentloaded' });
+  const quote = page.locator('.quote-spotlight blockquote');
+  const portrait = page.locator('.quote-spotlight__portrait');
+  const image = portrait.locator('img');
+  await portrait.scrollIntoViewIfNeeded();
+  await imageRequestStarted;
+  await page.waitForTimeout(100);
+
+  await expect(quote).toContainText('The unexamined life is not worth living.');
+  await expect(image).toHaveAttribute('alt', /Socrates/);
+  await expect.poll(() => image.evaluate((element: HTMLImageElement) => element.naturalWidth)).toBeGreaterThan(0);
+});
+
+test('does not let a delayed earlier quote overwrite the current minute', async ({ page }) => {
+  await page.addInitScript(() => {
+    let now = 50_000;
+    Date.now = () => now;
+    sessionStorage.setItem('aporia:launch-screen-seen', 'true');
+  });
+
+  let releaseAristotle!: () => void;
+  let signalAristotle!: () => void;
+  let signalAugustine!: () => void;
+  const aristotleMayLoad = new Promise<void>((resolve) => { releaseAristotle = resolve; });
+  const aristotleRequested = new Promise<void>((resolve) => { signalAristotle = resolve; });
+  const augustineRequested = new Promise<void>((resolve) => { signalAugustine = resolve; });
+  const image = (fill: string) => `<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><rect width="2" height="2" fill="${fill}"/></svg>`;
+
+  await page.route('**/*Socrates*', (route) => route.fulfill({ status: 200, contentType: 'image/svg+xml', body: image('#eae3d5') }));
+  await page.route('**/*Aristotle*', async (route) => {
+    signalAristotle();
+    await aristotleMayLoad;
+    await route.fulfill({ status: 200, contentType: 'image/svg+xml', body: image('#bba17a') });
+  });
+  await page.route('**/*Augustine*', async (route) => {
+    signalAugustine();
+    await route.fulfill({ status: 200, contentType: 'image/svg+xml', body: image('#151412') });
+  });
+
+  await page.goto('/', { waitUntil: 'domcontentloaded' });
+  const portrait = page.locator('.quote-spotlight__portrait');
+  const quote = page.locator('.quote-spotlight blockquote');
+  const portraitImage = portrait.locator('img');
+  await portrait.scrollIntoViewIfNeeded();
+  await aristotleRequested;
+
+  await page.evaluate(() => { Date.now = () => 60_000; });
+  await augustineRequested;
+  await expect(quote).toContainText('Our heart is restless, until it repose in Thee.', { timeout: 3000 });
+  await expect(portraitImage).toHaveAttribute('alt', /Augustine/);
+
+  releaseAristotle();
+  await expect(quote).toContainText('Our heart is restless, until it repose in Thee.');
+  await expect(portraitImage).toHaveAttribute('alt', /Augustine/);
+});
+
 test('reduced motion and touch input keep spotlight and tilt inactive with artwork visible', async ({ browser }) => {
   const reducedContext = await browser.newContext({ reducedMotion: 'reduce' });
   const reducedPage = await reducedContext.newPage();
@@ -133,6 +207,10 @@ test('reduced motion and touch input keep spotlight and tilt inactive with artwo
   await touchPage.goto('/');
   await expect(touchPage.locator('#site-launch-screen')).toBeHidden({ timeout: 3000 });
   expect(await touchPage.evaluate(() => matchMedia('(pointer: coarse)').matches)).toBe(true);
+  const touchPortrait = touchPage.locator('.quote-spotlight__portrait');
+  const touchPortraitFrame = touchPage.locator('.quote-spotlight__portrait-frame');
+  await expect(touchPortrait).toHaveAttribute('data-artwork-visible', 'true');
+  expect(await touchPortraitFrame.evaluate((frame) => getComputedStyle(frame).opacity)).toBe('1');
   await touchPage.locator('.hero__artwork').evaluate((element) => {
     element.dispatchEvent(new PointerEvent('pointermove', { bubbles: true, pointerType: 'touch', clientX: 50, clientY: 50 }));
   });

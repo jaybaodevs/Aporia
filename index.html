@@ -36,11 +36,23 @@
     <div id="app">__APORIA_CONTENT__</div>
     <script>
       if (document.documentElement.hasAttribute('data-launch-active')) {
+        const root = document.documentElement;
         const launchScreen = document.getElementById('site-launch-screen');
         const app = document.getElementById('app');
         launchScreen?.removeAttribute('aria-hidden');
         app?.setAttribute('inert', '');
         app?.setAttribute('aria-hidden', 'true');
+
+        const startedAt = Number(root.dataset.launchStartedAt);
+        const elapsed = Number.isFinite(startedAt) ? Math.max(0, performance.now() - startedAt) : 0;
+        const exitDuration = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 220;
+        window.setTimeout(() => {
+          if (!root.hasAttribute('data-launch-active')) return;
+          launchScreen?.setAttribute('aria-hidden', 'true');
+          app?.removeAttribute('inert');
+          app?.removeAttribute('aria-hidden');
+          root.removeAttribute('data-launch-active');
+        }, Math.max(0, 2500 - elapsed - exitDuration));
       }
     </script>
     <script defer src="/assets/library.js"></script>

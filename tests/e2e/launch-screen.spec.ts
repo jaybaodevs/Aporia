@@ -55,6 +55,20 @@ test('storage errors and disabled JavaScript leave public page content readable'
   await noJsContext.close();
 });
 
+test('a blocked application bundle fails open and restores the static page', async ({ page }) => {
+  await page.route('**/assets/library.js', (route) => route.abort());
+  await page.goto('/', { waitUntil: 'domcontentloaded' });
+
+  const launch = page.locator('#site-launch-screen');
+  await expect(launch).toBeVisible();
+  await page.waitForFunction(() => !document.documentElement.hasAttribute('data-launch-active'), null, { timeout: 2700 });
+  const elapsed = await page.evaluate(() => performance.now() - Number(document.documentElement.dataset.launchStartedAt));
+  expect(elapsed).toBeLessThan(2500);
+  await expect(launch).toBeHidden({ timeout: 500 });
+  await expect(page.getByRole('heading', { name: /A place to read/ })).toBeVisible();
+  await expect(page.locator('#app')).not.toHaveAttribute('inert', '');
+});
+
 test('a stalled first visible image cannot keep the launch screen past its fail-open cap', async ({ page }) => {
   let imageRequestWasStalled = false;
   await page.route('**/images/wanderer-above-fog.jpg', async (route) => {
