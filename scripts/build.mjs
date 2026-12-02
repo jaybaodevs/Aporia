@@ -107,6 +107,7 @@ for (const page of renderStaticPages()) {
     .replace('__APORIA_TITLE__', escapeAttribute(page.title))
     .replace('__APORIA_DESCRIPTION__', escapeAttribute(page.description))
     .replace('__APORIA_ROBOTS__', page.noIndex ? 'noindex, nofollow' : 'index, follow')
+    .replace('__APORIA_LAUNCH_ENABLED__', page.path === '/admin/' ? 'false' : 'true')
     .replace('__APORIA_CONTENT__', page.markup);
 
   const routeFile =

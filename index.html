@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-launch-enabled="__APORIA_LAUNCH_ENABLED__">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,10 +10,39 @@
     <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin />
     <link rel="icon" type="image/svg+xml" href="/brand/aporia-favicon.svg" />
     <link rel="stylesheet" href="/home.css" />
+    <script>
+      (() => {
+        const root = document.documentElement;
+        if (root.dataset.launchEnabled !== 'true') return;
+        try {
+          const key = 'aporia:launch-screen-seen';
+          if (sessionStorage.getItem(key)) return;
+          sessionStorage.setItem(key, 'true');
+          root.dataset.launchActive = 'true';
+          root.dataset.launchStartedAt = String(performance.now());
+        } catch {
+          // A blocked session store should never block access to the library.
+        }
+      })();
+    </script>
     <title>__APORIA_TITLE__</title>
   </head>
   <body>
+    <div id="site-launch-screen" class="site-launch-screen" aria-hidden="true">
+      <img class="site-launch-screen__logo" src="/brand/aporia-logo-primary.svg" alt="" width="380" height="88" />
+      <p class="site-launch-screen__status" role="status" aria-atomic="true">Opening the library.</p>
+      <div class="site-launch-screen__progress" aria-hidden="true"><span></span></div>
+    </div>
     <div id="app">__APORIA_CONTENT__</div>
+    <script>
+      if (document.documentElement.hasAttribute('data-launch-active')) {
+        const launchScreen = document.getElementById('site-launch-screen');
+        const app = document.getElementById('app');
+        launchScreen?.removeAttribute('aria-hidden');
+        app?.setAttribute('inert', '');
+        app?.setAttribute('aria-hidden', 'true');
+      }
+    </script>
     <script defer src="/assets/library.js"></script>
   </body>
 </html>

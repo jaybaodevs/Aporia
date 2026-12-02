@@ -1,5 +1,6 @@
 :root {
   color-scheme: light dark;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --compact-header-height: 3.5rem;
   --canvas: #f4f0e6;
   --surface: #e6ddcc;
@@ -4193,4 +4194,73 @@ html { scroll-padding-top: 4.5rem; }
   .philosopher-profile__contents { position: static; top: auto; z-index: auto; max-height: none; overflow: visible; }
   .philosopher-profile__contents nav { max-height: 65dvh; }
   .philosopher-profile__contents-list { max-height: 50dvh; }
+}
+
+/* Once-per-tab public launch screen */
+.site-launch-screen {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: var(--canvas);
+  color: var(--ink);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 220ms var(--ease-out), visibility 0s linear 220ms;
+}
+
+html[data-launch-active] #app { pointer-events: none; }
+
+html[data-launch-active] .site-launch-screen {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 220ms var(--ease-out);
+}
+
+.site-launch-screen__logo {
+  width: min(23.75rem, calc(100vw - 4rem));
+  height: auto;
+}
+
+.site-launch-screen__status {
+  margin: 0.5rem 0 0;
+  color: var(--walnut);
+  font: 0.76rem/1.4 var(--interface);
+  letter-spacing: 0.045em;
+}
+
+.site-launch-screen__progress {
+  position: relative;
+  width: min(12rem, calc(100vw - 6rem));
+  height: 1px;
+  overflow: hidden;
+  background: color-mix(in srgb, #bba17a 22%, transparent);
+}
+
+.site-launch-screen__progress span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 34%;
+  background: #bba17a;
+  transform: translateX(-110%);
+  animation: site-launch-progress 1.8s linear infinite;
+}
+
+@keyframes site-launch-progress {
+  to { transform: translateX(320%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-launch-screen,
+  html[data-launch-active] .site-launch-screen {
+    transition: none;
+  }
+
+  .site-launch-screen__progress span { display: none; }
 }
