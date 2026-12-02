@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import EntryList from '../components/entry-list';
 import QuoteSpotlight from '../components/quote-spotlight';
 import { requestGlobalSearchOpen } from '../components/global-search';
@@ -22,10 +23,73 @@ const shelves = [
 ];
 
 export default function HomePage() {
+  const artworkRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const artwork = artworkRef.current;
+    if (!artwork) return;
+
+    const pointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (!pointer.matches || reducedMotion.matches) return;
+
+    let animationFrame = 0;
+    let clientX = 0;
+    let clientY = 0;
+
+    const reset = () => {
+      if (animationFrame) window.cancelAnimationFrame(animationFrame);
+      animationFrame = 0;
+      artwork.style.removeProperty('--spotlight-x');
+      artwork.style.removeProperty('--spotlight-y');
+      delete artwork.dataset.spotlightActive;
+    };
+
+    const update = () => {
+      animationFrame = 0;
+      if (document.visibilityState !== 'visible' || reducedMotion.matches) {
+        reset();
+        return;
+      }
+
+      const rect = artwork.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const x = Math.min(1, Math.max(0, (clientX - rect.left) / rect.width));
+      const y = Math.min(1, Math.max(0, (clientY - rect.top) / rect.height));
+      artwork.style.setProperty('--spotlight-x', `${(x * 100).toFixed(1)}%`);
+      artwork.style.setProperty('--spotlight-y', `${(y * 100).toFixed(1)}%`);
+      artwork.dataset.spotlightActive = 'true';
+    };
+
+    const onPointerMove = (event: PointerEvent) => {
+      if (event.pointerType === 'touch' || reducedMotion.matches) return;
+      clientX = event.clientX;
+      clientY = event.clientY;
+      if (!animationFrame) animationFrame = window.requestAnimationFrame(update);
+    };
+
+    const onMotionPreferenceChange = () => {
+      if (document.visibilityState !== 'visible' || reducedMotion.matches) reset();
+    };
+
+    artwork.addEventListener('pointermove', onPointerMove);
+    artwork.addEventListener('pointerleave', reset);
+    document.addEventListener('visibilitychange', onMotionPreferenceChange);
+    reducedMotion.addEventListener('change', onMotionPreferenceChange);
+
+    return () => {
+      artwork.removeEventListener('pointermove', onPointerMove);
+      artwork.removeEventListener('pointerleave', reset);
+      document.removeEventListener('visibilitychange', onMotionPreferenceChange);
+      reducedMotion.removeEventListener('change', onMotionPreferenceChange);
+      reset();
+    };
+  }, []);
+
   return (
     <>
       <section className="hero page-frame" aria-labelledby="hero-title">
-        <figure className="hero__artwork">
+        <figure className="hero__artwork" ref={artworkRef}>
           <img
             src="/images/wanderer-above-fog.jpg"
             alt="A lone traveler stands on a rocky summit above a sea of mist and distant mountains."

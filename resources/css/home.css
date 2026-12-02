@@ -4256,6 +4256,45 @@ html[data-launch-active] .site-launch-screen {
   to { transform: translateX(320%); }
 }
 
+.hero__artwork::after {
+  position: absolute;
+  z-index: 2;
+  inset: 0.55rem 0.55rem 2rem;
+  background: radial-gradient(
+    ellipse 13rem 11rem at var(--spotlight-x, 50%) var(--spotlight-y, 45%),
+    rgb(187 161 122 / 16%),
+    transparent 74%
+  );
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease-out;
+}
+
+.hero__artwork[data-spotlight-active="true"]::after { opacity: 1; }
+
+.quote-spotlight__portrait-frame {
+  --portrait-reveal-y: 0px;
+  transform: translateY(var(--portrait-reveal-y)) perspective(900px)
+    rotateX(var(--portrait-tilt-x, 0deg)) rotateY(var(--portrait-tilt-y, 0deg));
+  transition: opacity 300ms var(--ease-out), transform 220ms var(--ease-out);
+}
+
+html[data-artwork-reveal-enabled]
+  .quote-spotlight__portrait[data-artwork-visible="false"] .quote-spotlight__portrait-frame {
+  --portrait-reveal-y: 0.65rem;
+  opacity: 0;
+}
+
+.quote-spotlight__portrait[data-artwork-visible="true"] .quote-spotlight__portrait-frame {
+  --portrait-reveal-y: 0px;
+  opacity: 1;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero__artwork[data-spotlight-active="true"]::after { opacity: 1; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .site-launch-screen,
   html[data-launch-active] .site-launch-screen {
@@ -4263,4 +4302,6 @@ html[data-launch-active] .site-launch-screen {
   }
 
   .site-launch-screen__progress span { display: none; }
+  .hero__artwork::after { opacity: 0; transition: none; }
+  .quote-spotlight__portrait-frame { transform: none; transition: none; opacity: 1; }
 }
