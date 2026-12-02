@@ -15,11 +15,13 @@ function dropdownCloseDurationMs() {
 
 export function DirectorySelect({
   label,
+  menuHeading,
   value,
   options,
   onChange,
 }: {
   label: string;
+  menuHeading?: string;
   value: string;
   options: readonly DirectorySelectOption[];
   onChange: (value: string) => void;
@@ -162,9 +164,10 @@ export function DirectorySelect({
             data-state={open ? 'open' : 'closed'}
             data-side={menuSide}
           >
+            {menuHeading && <p className="directory-select__menu-heading" aria-hidden="true">{menuHeading}</p>}
             {options.map((option, index) => (
               <button
-                className="directory-select__option"
+                className={['directory-select__option', /^all\b/i.test(option.label) && 'directory-select__option--general'].filter(Boolean).join(' ')}
                 type="button"
                 role="menuitemradio"
                 aria-checked={option.value === value}
@@ -176,7 +179,7 @@ export function DirectorySelect({
                 tabIndex={index === activeIndex ? 0 : -1}
               >
                 <span>{option.label}</span>
-                {option.value === value && <span className="directory-select__check" aria-hidden="true">✓</span>}
+                <span className="directory-select__check" aria-hidden="true">{option.value === value ? '✓' : ''}</span>
               </button>
             ))}
           </div>

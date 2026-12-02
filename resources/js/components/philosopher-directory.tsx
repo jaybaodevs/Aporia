@@ -179,12 +179,14 @@ export default function PhilosopherDirectory({ entries }: { entries: Philosopher
           </label>
           <DirectorySelect
             label="Historical period"
+            menuHeading="Explore by period"
             value={state.filters.period}
             options={periodOptions}
             onChange={(period) => update({ ...state, filters: { ...state.filters, period: period as HistoricalPeriod | 'all' }, page: 1 })}
           />
           <DirectorySelect
             label="Sort philosophers"
+            menuHeading="Sort collection"
             value={state.sort}
             options={sortOptions}
             onChange={(sort) => update({ ...state, sort: sort as PhilosopherSort, page: 1 })}

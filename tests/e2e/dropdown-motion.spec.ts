@@ -19,13 +19,14 @@ test('reveals every public directory dropdown and keeps menus inside the viewpor
 
         const menu = page.locator('.directory-select__menu');
         await expect(menu).toHaveAttribute('data-state', 'open');
+        if (label.includes('per page')) await expect(menu.locator('.directory-select__menu-heading')).toHaveCount(0);
         await expect(menu.getByRole('menuitemradio').first()).toBeVisible();
         await expect(menu.getByRole('menuitemradio').first()).toBeFocused();
         await expect.poll(() => menu.getByRole('menuitemradio').first().evaluate((option) => getComputedStyle(option).opacity)).toBe('1');
 
         const gold = await trigger.evaluate((element) => {
           const swatch = document.createElement('span');
-          swatch.style.color = 'var(--bronze-soft)';
+          swatch.style.color = 'var(--dropdown-gold)';
           document.body.append(swatch);
           const color = getComputedStyle(swatch).color;
           swatch.remove();
@@ -49,6 +50,11 @@ test('reveals every public directory dropdown and keeps menus inside the viewpor
         if (path === '/philosophers/' && label === 'Historical period') {
           await page.waitForTimeout(450);
           await page.screenshot({ path: `test-results/dropdown-open-${width}.png` });
+        }
+        if (width === 390 && path === '/library/' && label === 'Filter by author') {
+          expect(await menu.evaluate((element) => element.scrollHeight > element.clientHeight)).toBe(true);
+          await page.waitForTimeout(450);
+          await page.screenshot({ path: 'test-results/dropdown-author-menu-390.png' });
         }
 
         const bounds = await menu.boundingBox();
@@ -139,6 +145,7 @@ test('uses the animated shared dropdown for the search page content filter', asy
   await trigger.click();
   const menu = page.locator('.directory-select__menu');
   await expect(menu).toHaveAttribute('data-state', 'open');
+  await expect(menu.locator('.directory-select__menu-heading')).toHaveCount(0);
   await menu.getByRole('menuitemradio', { name: 'Works', exact: true }).click();
 
   await expect(trigger).toContainText('Works');
@@ -173,4 +180,43 @@ test('supports touch selection and outside dismissal on a mobile viewport', asyn
   await expect(trigger).toHaveAttribute('aria-expanded', 'false');
 
   await context.close();
+});
+
+test('styles the shared menus with editorial surfaces, selection, hover, and keyboard focus', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/library/');
+
+  const trigger = page.getByRole('button', { name: 'Filter by author' });
+  await trigger.focus();
+  await trigger.press('ArrowDown');
+  const menu = page.locator('.directory-select__menu');
+  await expect(menu).toHaveAttribute('data-state', 'open');
+  const heading = menu.locator('.directory-select__menu-heading');
+  await expect(heading).toHaveText('Browse by author');
+  await expect(heading).toHaveCSS('text-transform', 'uppercase');
+  await expect(menu).toHaveCSS('background-color', 'rgb(33, 29, 24)');
+  await expect(menu).toHaveCSS('border-top-color', 'rgb(118, 99, 72)');
+
+  const selected = menu.getByRole('menuitemradio', { name: 'All authors', exact: true });
+  await expect(selected).toHaveClass(/directory-select__option--general/);
+  await expect(selected).toHaveCSS('background-color', 'rgb(48, 41, 31)');
+  await expect(selected).toHaveCSS('color', 'rgb(187, 161, 122)');
+  await expect(selected).toHaveCSS('border-left-width', '2px');
+  await expect(selected.locator('.directory-select__check')).toHaveText('✓');
+  await expect(selected).toHaveCSS('min-height', '42.4px');
+
+  const unchecked = menu.getByRole('menuitemradio').nth(1);
+  const selectedCheckWidth = await selected.locator('.directory-select__check').evaluate((element) => element.getBoundingClientRect().width);
+  const uncheckedCheckWidth = await unchecked.locator('.directory-select__check').evaluate((element) => element.getBoundingClientRect().width);
+  expect(uncheckedCheckWidth).toBe(selectedCheckWidth);
+  await unchecked.hover();
+  await expect(unchecked).toHaveCSS('background-color', 'rgb(48, 41, 31)');
+  await expect(unchecked).toHaveCSS('color', 'rgb(234, 227, 213)');
+  await unchecked.focus();
+  await expect(unchecked).toHaveCSS('outline-color', 'rgb(187, 161, 122)');
+  await expect(unchecked).toHaveCSS('outline-offset', '-2px');
+
+  await page.keyboard.press('Escape');
+  await expect(trigger).toBeFocused();
+  await expect(trigger).toHaveCSS('outline-color', 'rgb(187, 161, 122)');
 });

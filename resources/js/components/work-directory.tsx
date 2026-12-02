@@ -164,18 +164,21 @@ export default function WorkDirectory({ entries }: { entries: WorkEntry[] }) {
           </label>
           <DirectorySelect
             label="Filter by author"
+            menuHeading="Browse by author"
             value={state.filters.author}
             options={[{ value: 'all', label: 'All authors' }, ...authors.map((author) => ({ value: author, label: author }))]}
             onChange={(author) => update({ ...state, filters: { ...state.filters, author }, page: 1 })}
           />
           <DirectorySelect
             label="Filter by period"
+            menuHeading="Explore by period"
             value={state.filters.period}
             options={[{ value: 'all', label: 'All periods' }, ...workPeriods]}
             onChange={(period) => update({ ...state, filters: { ...state.filters, period }, page: 1 })}
           />
           <DirectorySelect
             label="Sort works"
+            menuHeading="Sort collection"
             value={state.sort}
             options={workDirectorySorts}
             onChange={(sort) => update({ ...state, sort: sort as typeof state.sort, page: 1 })}

@@ -133,12 +133,14 @@ export default function IdeaDirectory({ entries }: { entries: IdeaEntry[] }) {
           </label>
           <DirectorySelect
             label="Category"
+            menuHeading="Philosophical discipline"
             value={activeCategory}
             options={categoryOptions}
             onChange={(category) => update({ ...state, filters: { ...state.filters, category }, page: 1 })}
           />
           <DirectorySelect
             label="Sort ideas"
+            menuHeading="Sort collection"
             value={state.sort}
             options={ideaSortOptions}
             onChange={(sort) => update({ ...state, sort: sort as typeof state.sort, page: 1 })}
