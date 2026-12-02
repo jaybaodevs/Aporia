@@ -40,7 +40,7 @@ export function WorkCard({ entry, view, relationshipNote, variant = 'directory' 
 
   if (variant === 'related') {
     return (
-      <li className="work-directory__item work-directory__item--related">
+      <li className="work-directory__item work-directory__item--related" data-scroll-reveal data-scroll-reveal-stagger data-scroll-reveal-key={'work:' + entry.slug}>
         <article className="related-content-card work-directory__card work-directory__card--related" data-card-variant="related">
           <a className="work-directory__primary" href={href} aria-label={'Explore work: ' + entry.title}>
             <EntryArtwork artwork={entry.artwork} />
@@ -67,7 +67,7 @@ export function WorkCard({ entry, view, relationshipNote, variant = 'directory' 
   }
 
   return (
-    <li className="work-directory__item">
+    <li className="work-directory__item" data-scroll-reveal data-scroll-reveal-stagger data-scroll-reveal-key={'work:' + entry.slug}>
       <article className={view === 'grid' ? 'work-directory__card' : 'work-directory__row'}>
         <a className="work-directory__primary" href={href} aria-label={entry.title}>
         <EntryArtwork artwork={entry.artwork} />
@@ -198,7 +198,7 @@ export default function WorkDirectory({ entries }: { entries: WorkEntry[] }) {
         </p>
 
         {pageEntries.length > 0 ? (
-          <ul className={view === 'grid' ? 'work-directory__grid' : 'work-directory__list'}>
+          <ul className={view === 'grid' ? 'work-directory__grid' : 'work-directory__list'} data-scroll-reveal-group>
             {pageEntries.map((entry) => <WorkCard key={entry.slug} entry={entry} view={view} />)}
           </ul>
         ) : (

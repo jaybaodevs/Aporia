@@ -12,9 +12,9 @@ type EntryListProps = {
 
 export default function EntryList({ entries, showArtwork = true }: EntryListProps) {
   return (
-    <ul className="entry-list">
+    <ul className="entry-list" data-scroll-reveal-group>
       {entries.map((entry) => (
-        <li className="entry-list__item" key={entry.kind + ':' + entry.slug}>
+        <li className="entry-list__item" key={entry.kind + ':' + entry.slug} data-scroll-reveal data-scroll-reveal-stagger data-scroll-reveal-key={entry.kind + ':' + entry.slug}>
           <article
             className={
               (showArtwork ? 'entry-card entry-card--illustrated' : 'entry-card') +

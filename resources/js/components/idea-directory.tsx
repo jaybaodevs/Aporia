@@ -31,7 +31,7 @@ export function IdeaCard({
 
   if (variant === 'directory') {
     return (
-      <li className="idea-directory__item idea-directory__item--showcase">
+      <li className="idea-directory__item idea-directory__item--showcase" data-scroll-reveal data-scroll-reveal-stagger data-scroll-reveal-key={'idea:' + entry.slug}>
         <article className="idea-directory__card idea-directory__card--showcase">
           <div className="idea-directory__showcase-main">
             <EntryArtwork artwork={entry.artwork} />
@@ -56,7 +56,7 @@ export function IdeaCard({
   }
 
   return (
-    <li className="idea-directory__item idea-directory__item--related">
+    <li className="idea-directory__item idea-directory__item--related" data-scroll-reveal data-scroll-reveal-stagger data-scroll-reveal-key={'idea:' + entry.slug}>
       <article className="related-content-card idea-directory__card idea-directory__card--related" data-card-variant="related">
         <EntryArtwork artwork={entry.artwork} />
         <div className="idea-directory__copy idea-directory__copy--related">
@@ -157,7 +157,7 @@ export default function IdeaDirectory({ entries }: { entries: IdeaEntry[] }) {
         </p>
 
         {pageEntries.length > 0 ? (
-          <ul className="idea-directory__grid">
+          <ul className="idea-directory__grid" data-scroll-reveal-group>
             {pageEntries.map((entry) => <IdeaCard key={entry.slug} entry={entry} variant="directory" />)}
           </ul>
         ) : (

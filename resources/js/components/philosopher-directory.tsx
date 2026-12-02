@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { PhilosopherEntry } from '../content/library';
 import { DirectoryHeader, DirectoryPagination, DirectorySelect } from './directory-controls';
 import {
@@ -72,16 +72,14 @@ export function PhilosopherPortrait({ entry }: { entry: PhilosopherEntry }) {
   );
 }
 
-export function PhilosopherCard({ entry, index = 0, entering = false, relationshipNote, variant = 'directory' }: {
+export function PhilosopherCard({ entry, relationshipNote, variant = 'directory' }: {
   entry: PhilosopherEntry;
-  index?: number;
-  entering?: boolean;
   relationshipNote?: string;
   variant?: 'directory' | 'related' | 'author';
 }) {
   if (variant !== 'directory') {
     return (
-      <li className={`philosopher-directory__item philosopher-directory__item--${variant}`}>
+      <li className={`philosopher-directory__item philosopher-directory__item--${variant}`} data-scroll-reveal data-scroll-reveal-stagger data-scroll-reveal-key={'philosopher:' + entry.slug}>
         <article className={`related-content-card philosopher-directory__card philosopher-directory__card--${variant}`} data-card-variant={variant}>
           <PhilosopherPortrait entry={entry} />
           <div className={`philosopher-directory__copy philosopher-directory__copy--${variant}`}>
@@ -100,8 +98,8 @@ export function PhilosopherCard({ entry, index = 0, entering = false, relationsh
   }
 
   return (
-    <li className="philosopher-directory__item">
-      <article className={`philosopher-directory__card${entering ? ' philosopher-directory__card--entering' : ''}`} style={{ '--directory-index': index } as CSSProperties}>
+    <li className="philosopher-directory__item" data-scroll-reveal data-scroll-reveal-stagger data-scroll-reveal-key={'philosopher:' + entry.slug}>
+      <article className="philosopher-directory__card">
         <a className="philosopher-directory__profile-link" href={`/philosophers/${entry.slug}/`} aria-label={`Explore profile: ${entry.title}`}>
           <span className="visually-hidden">Explore profile: {entry.title}</span>
         </a>
@@ -128,13 +126,7 @@ const periodOptions: Array<{ value: HistoricalPeriod | 'all'; label: string }> =
 
 export default function PhilosopherDirectory({ entries }: { entries: PhilosopherEntry[] }) {
   const { state, update } = useDirectoryState(philosopherDirectoryConfig);
-  const [entering, setEntering] = useState(true);
   const toolbarRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const entranceTimeout = window.setTimeout(() => setEntering(false), 900);
-    return () => window.clearTimeout(entranceTimeout);
-  }, []);
 
   const matchingEntries = useMemo(() => {
     const term = state.query.trim().toLocaleLowerCase();
@@ -213,8 +205,8 @@ export default function PhilosopherDirectory({ entries }: { entries: Philosopher
         </p>
 
         {pageEntries.length > 0 ? (
-          <ul className={`philosopher-directory__grid${entering ? ' philosopher-directory__grid--entering' : ''}`}>
-            {pageEntries.map((entry, index) => <PhilosopherCard key={entry.slug} entry={entry} index={index} entering={entering} />)}
+          <ul className="philosopher-directory__grid" data-scroll-reveal-group>
+            {pageEntries.map((entry) => <PhilosopherCard key={entry.slug} entry={entry} />)}
           </ul>
         ) : (
           <div className="philosopher-directory__empty" role="status">

@@ -19,7 +19,7 @@ export default function SiteFooter({ path }: { path: string }) {
 
   return (
     <footer className="site-footer">
-      <section className="site-footer__closing" data-compact-closing={compactClosing} aria-label="Aporia's closing note">
+      <section className="site-footer__closing" data-compact-closing={compactClosing} aria-label="Aporia's closing note" data-scroll-reveal>
         <div className="site-footer__closing-inner page-frame">
           <div>
             <div className="site-footer__closing-labels">
@@ -35,7 +35,7 @@ export default function SiteFooter({ path }: { path: string }) {
         </div>
       </section>
 
-      <div className="site-footer__main page-frame">
+      <div className="site-footer__main page-frame" data-scroll-reveal>
         <div className="site-footer__brand">
           <a className="wordmark wordmark--footer" href="/" aria-label="Aporia home">
             <img className="wordmark__symbol" src="/brand/aporia-emblem.svg" alt="" width="100" height="100" />
@@ -64,7 +64,7 @@ export default function SiteFooter({ path }: { path: string }) {
         </nav>
       </div>
 
-      <section className="site-footer__collection page-frame" aria-label="Published collection overview">
+      <section className="site-footer__collection page-frame" aria-label="Published collection overview" data-scroll-reveal>
         <p className="eyebrow">An evolving collection</p>
         <ul>
           <li><strong data-collection-count="philosopher">{collectionCounts.philosopher}</strong> Philosophers</li>
@@ -73,7 +73,7 @@ export default function SiteFooter({ path }: { path: string }) {
         </ul>
       </section>
 
-      <section className="site-footer__attribution page-frame" aria-label="Artwork and attribution">
+      <section className="site-footer__attribution page-frame" aria-label="Artwork and attribution" data-scroll-reveal>
         <div>
           <p className="eyebrow">Artwork &amp; attribution</p>
           <p>Historical artwork, primary sources, and scholarly references are credited throughout the collection. Original Aporia illustrations accompany selected entries.</p>
@@ -81,7 +81,7 @@ export default function SiteFooter({ path }: { path: string }) {
         <a href="/about/#sources-methodology">Editorial methodology <span aria-hidden="true">↗</span></a>
       </section>
 
-      <div className="site-footer__bottom page-frame">
+      <div className="site-footer__bottom page-frame" data-scroll-reveal>
         <p className="site-footer__copyright">© {new Date().getFullYear()} Aporia · Original site content</p>
         <p>The pursuit continues.</p>
       </div>

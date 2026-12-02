@@ -7,6 +7,7 @@ import {
   ArticleContents,
   buildReadingOutline,
   CitationParagraphs,
+  EditorialSectionHeading,
   useReadingProgress,
 } from './editorial-reading';
 import {
@@ -99,7 +100,7 @@ export default function WorkProfile({ entry }: { entry: WorkEntry }) {
   useEffect(() => {
     setActiveId(outline[0]?.id ?? '');
     const targets = outline.map((section) => document.getElementById(section.id)).filter((target): target is HTMLElement => target !== null);
-    if (!('IntersectionObserver' in window)) return;
+    if (typeof window.IntersectionObserver !== 'function') return;
     const observer = new IntersectionObserver((items) => {
       const visible = items.filter((item) => item.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
       if (visible[0]?.target.id) setActiveId(visible[0].target.id);
@@ -118,7 +119,7 @@ export default function WorkProfile({ entry }: { entry: WorkEntry }) {
         </ol>
       </nav>
 
-      <header className="work-profile__hero">
+      <header className="work-profile__hero" id="work-introduction" data-scroll-reveal>
         <div className="work-profile__artwork"><EntryArtwork artwork={entry.artwork} placement="profile" /></div>
         <div className="work-profile__introduction">
           <p className="eyebrow">{entry.editorialClassification ?? 'A philosophical work'}</p>
@@ -141,19 +142,19 @@ export default function WorkProfile({ entry }: { entry: WorkEntry }) {
         </div>
       </header>
 
-      <aside className="work-profile__edition" aria-label="Edition note">
+      <aside className="work-profile__edition" aria-label="Edition note" data-scroll-reveal>
         <p className="eyebrow">About this edition</p>
         <p>{entry.editionNote ?? entry.rightsNote}</p>
         <p className="work-profile__rights">{entry.rightsNote}</p>
       </aside>
 
       <article id="work-reader-guide" className="philosopher-profile__article work-profile__article" aria-label={entry.title + ': reading guide and analysis'}>
-        <ArticleContents sections={outline} activeId={activeId} progress={progress} onSelect={setActiveId} />
+        <ArticleContents sections={outline} articleTitle={entry.title} introHref="#work-introduction" activeId={activeId} progress={progress} onSelect={setActiveId} />
         <div className="philosopher-profile__prose work-profile__prose" ref={proseRef}>
           {entry.sections.map((section, sectionIndex) => {
             const sectionOutline = outline.find((candidate) => candidate.key === 'section-' + sectionIndex)!;
-            return <section className="philosopher-profile__section work-profile__section" id={sectionOutline.id} key={sectionOutline.id}>
-              <h2>{section.heading}</h2>
+            return <section className="philosopher-profile__section work-profile__section" id={sectionOutline.id} key={sectionOutline.id} data-scroll-reveal>
+              <EditorialSectionHeading title={section.heading} sectionNumber={sectionOutline.sectionNumber} />
               <CitationParagraphs paragraphs={section.paragraphs} paragraphCitations={section.paragraphCitations} sources={sources} sourcePrefix="work-source-" />
               {section.subsections?.map((subsection, subsectionIndex) => {
                 const subsectionOutline = outline.find((candidate) => candidate.key === 'section-' + sectionIndex + '-subsection-' + subsectionIndex)!;
@@ -165,15 +166,15 @@ export default function WorkProfile({ entry }: { entry: WorkEntry }) {
             </section>;
           })}
 
-          {entry.structure && entry.structure.length > 0 && <section className="philosopher-profile__section work-profile__section" id="work-structure">
-            <p className="eyebrow">Reading map</p><h2>The work’s structure.</h2>
+          {entry.structure && entry.structure.length > 0 && <section className="philosopher-profile__section work-profile__section" id="work-structure" data-scroll-reveal>
+            <EditorialSectionHeading label="Reading map" title="The work’s structure." sectionNumber={outline.find((item) => item.id === 'work-structure')?.sectionNumber} />
             <ol className="work-profile__structure">{entry.structure.map((part) => <li key={part.label}>
               <h3>{part.label}</h3><p>{part.description}<InlineCitations citations={part.citations} sources={sources} /></p>
             </li>)}</ol>
           </section>}
 
-          {entry.readerCompanion && <section className="philosopher-profile__section work-profile__section" id="work-reader-companion">
-            <p className="eyebrow">Reader’s companion</p><h2>How to read this work.</h2>
+          {entry.readerCompanion && <section className="philosopher-profile__section work-profile__section" id="work-reader-companion" data-scroll-reveal>
+            <EditorialSectionHeading label="Reader’s companion" title="How to read this work." sectionNumber={outline.find((item) => item.id === 'work-reader-companion')?.sectionNumber} />
             <p>{entry.readerCompanion.approach}</p>
             <div className="work-profile__guideposts"><h3>Guideposts</h3><ol>{entry.readerCompanion.guideposts.map((item) => <li key={item.label}>
               <h4>{item.label}</h4><p>{item.explanation}<InlineCitations citations={item.citations} sources={sources} /></p>
@@ -183,11 +184,10 @@ export default function WorkProfile({ entry }: { entry: WorkEntry }) {
             </li>)}</ol></div>
           </section>}
 
-          <section className="philosopher-profile__section work-profile__section work-profile__authors" id="work-authors">
-            <p className="eyebrow">Behind the work</p>
-            <h2>{authorHeading}</h2>
+          <section className="philosopher-profile__section work-profile__section work-profile__authors" id="work-authors" data-scroll-reveal>
+            <EditorialSectionHeading label="Behind the work" title={authorHeading} sectionNumber={outline.find((item) => item.id === 'work-authors')?.sectionNumber} />
             {authorProfiles.length > 0 ? (
-              <ul className="related-content-grid work-profile__author-list">
+              <ul className="related-content-grid work-profile__author-list" data-scroll-reveal-group>
                 {authorProfiles.map((authorProfile) => {
                   const authorRelationship = resolvedRelations.find(({ target }) => target.kind === 'philosopher' && target.slug === authorProfile.slug);
                   return <PhilosopherCard
@@ -214,23 +214,23 @@ export default function WorkProfile({ entry }: { entry: WorkEntry }) {
             )}
           </section>
 
-          {relatedPhilosophers.length > 0 && <section className="philosopher-profile__section work-profile__section" id="work-related-philosophers">
-            <p className="eyebrow">Documented connections</p><h2>Thinkers in conversation.</h2>
-            <ul className="philosopher-directory__grid related-content-grid work-profile__related-philosophers">{relatedPhilosophers.map(({ relation, target }) => target.kind === 'philosopher' && <PhilosopherCard key={target.slug} entry={target} variant="related" relationshipNote={relation.note} />)}</ul>
+          {relatedPhilosophers.length > 0 && <section className="philosopher-profile__section work-profile__section" id="work-related-philosophers" data-scroll-reveal>
+            <EditorialSectionHeading label="Documented connections" title="Thinkers in conversation." sectionNumber={outline.find((item) => item.id === 'work-related-philosophers')?.sectionNumber} />
+            <ul className="philosopher-directory__grid related-content-grid work-profile__related-philosophers" data-scroll-reveal-group>{relatedPhilosophers.map(({ relation, target }) => target.kind === 'philosopher' && <PhilosopherCard key={target.slug} entry={target} variant="related" relationshipNote={relation.note} />)}</ul>
           </section>}
 
-          {relatedIdeas.length > 0 && <section className="philosopher-profile__section work-profile__section" id="work-related-ideas">
-            <p className="eyebrow">Concepts to follow</p><h2>Ideas in the text.</h2>
-            <ul className="idea-directory__grid related-content-grid work-profile__related-grid">{relatedIdeas.map(({ relation, target }) => target.kind === 'idea' && <IdeaCard key={target.slug} entry={target as IdeaEntry} relationshipNote={relation.note} relationshipLabel="Connection to this work" />)}</ul>
+          {relatedIdeas.length > 0 && <section className="philosopher-profile__section work-profile__section" id="work-related-ideas" data-scroll-reveal>
+            <EditorialSectionHeading label="Concepts to follow" title="Ideas in the text." sectionNumber={outline.find((item) => item.id === 'work-related-ideas')?.sectionNumber} />
+            <ul className="idea-directory__grid related-content-grid work-profile__related-grid" data-scroll-reveal-group>{relatedIdeas.map(({ relation, target }) => target.kind === 'idea' && <IdeaCard key={target.slug} entry={target as IdeaEntry} relationshipNote={relation.note} relationshipLabel="Connection to this work" />)}</ul>
           </section>}
 
-          {relatedWorks.length > 0 && <section className="philosopher-profile__section work-profile__section" id="work-related-works">
-            <p className="eyebrow">From the reading room</p><h2>Continue with another work.</h2>
-            <ul className="work-directory__grid related-content-grid work-profile__related-grid">{relatedWorks.map(({ relation, target }) => target.kind === 'work' && <WorkCard key={target.slug} entry={target as WorkEntry} view="grid" variant="related" relationshipNote={relation.note} />)}</ul>
+          {relatedWorks.length > 0 && <section className="philosopher-profile__section work-profile__section" id="work-related-works" data-scroll-reveal>
+            <EditorialSectionHeading label="From the reading room" title="Continue with another work." sectionNumber={outline.find((item) => item.id === 'work-related-works')?.sectionNumber} />
+            <ul className="work-directory__grid related-content-grid work-profile__related-grid" data-scroll-reveal-group>{relatedWorks.map(({ relation, target }) => target.kind === 'work' && <WorkCard key={target.slug} entry={target as WorkEntry} view="grid" variant="related" relationshipNote={relation.note} />)}</ul>
           </section>}
 
-          <section className="philosopher-profile__section work-profile__section work-profile__sources" id="work-sources">
-            <p className="eyebrow">Research record</p><h2>Sources and editions.</h2>
+          <section className="philosopher-profile__section work-profile__section work-profile__sources" id="work-sources" data-scroll-reveal>
+            <EditorialSectionHeading label="Research record" title="Sources and editions." sectionNumber={outline.find((item) => item.id === 'work-sources')?.sectionNumber} />
             <ol>{sources.map((source, index) => <li id={'work-source-' + source.id} key={source.id}>
               <a href={source.href} target="_blank" rel="noopener noreferrer">[{index + 1}] {source.label}</a>
               {source.bibliography && <p>{source.bibliography}</p>}

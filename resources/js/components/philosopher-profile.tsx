@@ -2,48 +2,13 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import EntryArtwork from './entry-artwork';
 import { IdeaCard } from './idea-directory';
 import { WorkCard } from './work-directory';
-import { collectionHref, libraryEntries, type EntrySection, type IdeaEntry, type PhilosopherEntry, type WorkEntry } from '../content/library';
+import { collectionHref, libraryEntries, type IdeaEntry, type PhilosopherEntry, type WorkEntry } from '../content/library';
 import { formatCitationLocator } from '../content/citation-presentation.mjs';
-import { ArticleContents, CitationParagraphs as Paragraphs, createSectionId, useReadingProgress as useProfileProgress, type ReadingOutlineSection } from './editorial-reading';
+import { ArticleContents, buildReadingOutline, EditorialSectionHeading, CitationParagraphs as Paragraphs, useReadingProgress as useProfileProgress, type ReadingOutlineSection } from './editorial-reading';
 
 type ProfileSection = ReadingOutlineSection;
 
 export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry }) {
-  const sections = useMemo<ProfileSection[]>(() => {
-    const ids = new Map<string, number>();
-    const outline: ProfileSection[] = [];
-    const addSection = (section: EntrySection, sectionIndex: number) => {
-      const id = createSectionId(section.heading, ids);
-      outline.push({ id, heading: section.heading, key: `section-${sectionIndex}` });
-      section.subsections?.forEach((subsection, subsectionIndex) => {
-        outline.push({ id: createSectionId(subsection.heading, ids), heading: subsection.heading, key: `section-${sectionIndex}-subsection-${subsectionIndex}`, parentId: id });
-      });
-    };
-    entry.sections.forEach((section, index) => addSection(section, index));
-    if (entry.timeline?.length) outline.push({ id: 'profile-timeline', heading: 'A life in time', key: 'timeline' });
-    if (entry.readingGuide?.length) outline.push({ id: 'profile-reading-guide', heading: 'A reading guide', key: 'reading-guide' });
-    if (entry.relationships?.length) outline.push({ id: 'profile-relationships', heading: 'Intellectual relationships', key: 'relationships' });
-    if (entry.sources.length > 0) outline.push({ id: 'profile-sources', heading: 'Sources and further reading', key: 'sources' });
-    return outline;
-  }, [entry.sections, entry.timeline, entry.readingGuide, entry.relationships, entry.sources.length]);
-  const proseRef = useRef<HTMLDivElement>(null);
-  const progress = useProfileProgress(proseRef);
-  const [activeId, setActiveId] = useState(sections[0]?.id ?? '');
-
-  useEffect(() => {
-    setActiveId(sections[0]?.id ?? '');
-    const targets = sections
-      .map((section) => document.getElementById(section.id))
-      .filter((target): target is HTMLElement => target !== null);
-    if (!('IntersectionObserver' in window)) return;
-    const observer = new IntersectionObserver((entries) => {
-      const visible = entries.filter((item) => item.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-      if (visible[0]?.target.id) setActiveId(visible[0].target.id);
-    }, { rootMargin: '-88px 0px -68% 0px', threshold: 0 });
-    targets.forEach((target) => observer.observe(target));
-    return () => observer.disconnect();
-  }, [sections]);
-
   const matchingWorks = libraryEntries.filter((candidate): candidate is WorkEntry =>
     candidate.kind === 'work' &&
     (candidate.author.toLocaleLowerCase() === entry.title.toLocaleLowerCase() ||
@@ -56,6 +21,35 @@ export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry 
     const text = [candidate.summary, ...candidate.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...(section.subsections ?? []).flatMap((subsection) => [subsection.heading, ...subsection.paragraphs])])].join(' ').toLocaleLowerCase();
     return text.includes(entry.title.toLocaleLowerCase());
   }).slice(0, 4);
+  const appendedOutline = useMemo(() => [
+    ...(entry.timeline?.length ? [{ id: 'profile-timeline', heading: 'A life in time', key: 'timeline' }] : []),
+    ...(entry.readingGuide?.length ? [{ id: 'profile-reading-guide', heading: 'A reading guide', key: 'reading-guide' }] : []),
+    ...(entry.relationships?.length ? [{ id: 'profile-relationships', heading: 'Intellectual relationships', key: 'relationships' }] : []),
+    ...(entry.sources.length ? [{ id: 'profile-sources', heading: 'Sources and further reading', key: 'sources' }] : []),
+    ...(works.length ? [{ id: 'profile-works', heading: 'Explore the original works', key: 'works' }] : []),
+    ...(discoveredIdeas.length ? [{ id: 'profile-discovery', heading: 'Further discovery', key: 'discovery' }] : []),
+  ], [entry.timeline, entry.readingGuide, entry.relationships, entry.sources.length, works.length, discoveredIdeas.length]);
+  const sections = useMemo<ProfileSection[]>(
+    () => buildReadingOutline(entry.sections, 'profile', appendedOutline),
+    [entry.sections, appendedOutline],
+  );
+  const proseRef = useRef<HTMLDivElement>(null);
+  const progress = useProfileProgress(proseRef);
+  const [activeId, setActiveId] = useState(sections[0]?.id ?? '');
+
+  useEffect(() => {
+    setActiveId(sections[0]?.id ?? '');
+    const targets = sections
+      .map((section) => document.getElementById(section.id))
+      .filter((target): target is HTMLElement => target !== null);
+    if (typeof window.IntersectionObserver !== 'function') return;
+    const observer = new IntersectionObserver((entries) => {
+      const visible = entries.filter((item) => item.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+      if (visible[0]?.target.id) setActiveId(visible[0].target.id);
+    }, { rootMargin: '-88px 0px -68% 0px', threshold: 0 });
+    targets.forEach((target) => observer.observe(target));
+    return () => observer.disconnect();
+  }, [sections]);
 
   return (
     <div className="reading-page page-frame philosopher-profile">
@@ -67,7 +61,7 @@ export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry 
         </ol>
       </nav>
 
-      <header className="philosopher-profile__hero">
+      <header className="philosopher-profile__hero" id="profile-introduction" data-scroll-reveal>
         <div className="philosopher-profile__portrait">
           <EntryArtwork artwork={entry.artwork} placement="profile" />
         </div>
@@ -86,13 +80,13 @@ export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry 
       </header>
 
       <article className="philosopher-profile__article" id="profile-article" aria-label={`${entry.title}: biography and sources`}>
-        <ArticleContents sections={sections} activeId={activeId} progress={progress} onSelect={setActiveId} />
+        <ArticleContents sections={sections} articleTitle={entry.title} introHref="#profile-introduction" activeId={activeId} progress={progress} onSelect={setActiveId} />
         <div className="philosopher-profile__prose" ref={proseRef}>
           {entry.sections.map((section, sectionIndex) => {
             const profileSection = sections.find((candidate) => candidate.key === `section-${sectionIndex}`)!;
             return (
-              <section className="philosopher-profile__section" id={profileSection.id} key={profileSection.id}>
-                <h2>{section.heading}</h2>
+              <section className="philosopher-profile__section" id={profileSection.id} key={profileSection.id} data-scroll-reveal>
+                <EditorialSectionHeading title={section.heading} sectionNumber={profileSection.sectionNumber} />
                 <Paragraphs paragraphs={section.paragraphs} paragraphCitations={section.paragraphCitations} sources={entry.sources} />
                 {section.subsections?.map((subsection, subsectionIndex) => {
                   const subsectionItem = sections.find((candidate) => candidate.key === `section-${sectionIndex}-subsection-${subsectionIndex}`)!;
@@ -105,8 +99,8 @@ export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry 
             );
           })}
           {entry.timeline && entry.timeline.length > 0 && (
-            <section className="philosopher-profile__section philosopher-profile__timeline" id="profile-timeline">
-              <p className="eyebrow">A life in time</p><h2>A life in time.</h2>
+            <section className="philosopher-profile__section philosopher-profile__timeline" id="profile-timeline" data-scroll-reveal>
+              <EditorialSectionHeading label="A life in time" title="A life in time." sectionNumber={sections.find((item) => item.id === 'profile-timeline')?.sectionNumber} />
               <ol>{entry.timeline.map((event, index) => <li key={`${event.date}:${index}`}>
                 <time>{event.date}</time><p>{event.description}</p>
                 {event.citations.map((citation) => {
@@ -121,8 +115,8 @@ export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry 
             </section>
           )}
           {entry.readingGuide && entry.readingGuide.length > 0 && (
-            <section className="philosopher-profile__section philosopher-profile__reading-guide" id="profile-reading-guide">
-              <p className="eyebrow">A considered route into the texts</p><h2>A reading guide.</h2>
+            <section className="philosopher-profile__section philosopher-profile__reading-guide" id="profile-reading-guide" data-scroll-reveal>
+              <EditorialSectionHeading label="A considered route into the texts" title="A reading guide." sectionNumber={sections.find((item) => item.id === 'profile-reading-guide')?.sectionNumber} />
               <ul>{entry.readingGuide.map((item, index) => {
                 const work = item.workSlug ? libraryEntries.find((candidate): candidate is WorkEntry => candidate.kind === 'work' && candidate.slug === item.workSlug) : undefined;
                 return <li key={`${item.audience}:${item.title}:${index}`}>
@@ -135,8 +129,8 @@ export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry 
             </section>
           )}
           {entry.relationships && entry.relationships.length > 0 && (
-            <section className="philosopher-profile__section philosopher-profile__relationships" id="profile-relationships">
-              <p className="eyebrow">Documented intellectual relationships</p><h2>In conversation with others.</h2>
+            <section className="philosopher-profile__section philosopher-profile__relationships" id="profile-relationships" data-scroll-reveal>
+              <EditorialSectionHeading label="Documented intellectual relationships" title="In conversation with others." sectionNumber={sections.find((item) => item.id === 'profile-relationships')?.sectionNumber} />
               <ul>{entry.relationships.map((relation, index) => {
                 const target = libraryEntries.find((candidate) => candidate.kind === relation.targetKind && candidate.slug === relation.targetSlug);
                 const relationLabel = relation.type.replaceAll('-', ' ');
@@ -155,9 +149,8 @@ export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry 
             </section>
           )}
           {entry.sources.length > 0 && (
-            <section className="philosopher-profile__section philosopher-profile__sources" id="profile-sources">
-              <p className="eyebrow">Sources and further reading</p>
-              <h2>Sources and further reading.</h2>
+            <section className="philosopher-profile__section philosopher-profile__sources" id="profile-sources" data-scroll-reveal>
+              <EditorialSectionHeading label="Sources and further reading" title="Sources and further reading." sectionNumber={sections.find((item) => item.id === 'profile-sources')?.sectionNumber} />
               <ul>
                 {entry.sources.map((source, index) => (
                   <li id={source.id ? `profile-source-${source.id}` : undefined} key={source.href}>
@@ -173,10 +166,10 @@ export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry 
       </article>
 
       {works.length > 0 && (
-        <section className="philosopher-profile__related" aria-labelledby="profile-works-title">
+        <section className="philosopher-profile__related" id="profile-works" aria-labelledby="profile-works-title" data-scroll-reveal>
           <p className="eyebrow">From the reading room</p>
           <h2 id="profile-works-title">Explore the original works.</h2>
-          <ul className="work-directory__grid related-content-grid philosopher-profile__works">
+          <ul className="work-directory__grid related-content-grid philosopher-profile__works" data-scroll-reveal-group>
             {works.map((work) => <WorkCard key={work.slug} entry={work} view="grid" variant="related" />)}
           </ul>
           {canViewAllWorks && (
@@ -188,11 +181,11 @@ export default function PhilosopherProfile({ entry }: { entry: PhilosopherEntry 
       )}
 
       {discoveredIdeas.length > 0 && (
-        <section className="philosopher-profile__related" aria-labelledby="profile-discovery-title">
+        <section className="philosopher-profile__related" id="profile-discovery" aria-labelledby="profile-discovery-title" data-scroll-reveal>
           <p className="eyebrow">Paths of inquiry</p>
           <h2 id="profile-discovery-title">Further discovery.</h2>
           <p className="philosopher-profile__discovery-note">Other ideas in the library that mention {entry.title}.</p>
-          <ul className="idea-directory__grid related-content-grid philosopher-profile__ideas">
+          <ul className="idea-directory__grid related-content-grid philosopher-profile__ideas" data-scroll-reveal-group>
             {discoveredIdeas.map((idea) => <IdeaCard key={idea.slug} entry={idea} variant="related" relationshipLabel="Connection to this philosopher" />)}
           </ul>
         </section>

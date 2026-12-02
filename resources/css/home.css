@@ -1,6 +1,7 @@
 :root {
   color-scheme: light dark;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-reveal: cubic-bezier(0.22, 1, 0.36, 1);
   --compact-header-height: 3.5rem;
   --canvas: #f4f0e6;
   --surface: #e6ddcc;
@@ -898,16 +899,6 @@ h2 {
 
 .philosopher-directory__explore span { transition: transform 250ms ease; }
 .philosopher-directory__card:hover .philosopher-directory__explore span { transform: translate(2px, -2px); }
-
-.philosopher-directory__grid--entering .philosopher-directory__card--entering {
-  animation: philosopher-card-enter 420ms ease both;
-  animation-delay: calc(var(--directory-index) * 28ms);
-}
-
-@keyframes philosopher-card-enter {
-  from { opacity: 0; transform: translateY(0.65rem); }
-  to { opacity: 1; transform: translateY(0); }
-}
 
 .philosopher-directory__empty {
   margin-top: 2rem;
@@ -3473,7 +3464,6 @@ h2 {
   padding: 0.5rem;
   border: 1px solid var(--line-strong);
   background: var(--surface);
-  animation: profile-reveal 520ms ease-out both;
 }
 
 .philosopher-profile__portrait img {
@@ -3499,7 +3489,7 @@ h2 {
   font-size: 0.68rem;
 }
 
-.philosopher-profile__introduction { min-width: 0; animation: profile-reveal 440ms 70ms ease-out both; }
+.philosopher-profile__introduction { min-width: 0; }
 .philosopher-profile__introduction > .eyebrow { margin-bottom: 0.8rem; }
 .philosopher-profile__introduction h1 {
   max-width: 12ch;
@@ -3534,10 +3524,11 @@ h2 {
 
 .philosopher-profile__article {
   display: grid;
-  grid-template-columns: minmax(12.5rem, 15rem) minmax(0, 1fr);
-  gap: clamp(2rem, 5vw, 5rem);
+  grid-template-columns: 15rem 47rem;
+  justify-content: center;
+  gap: 4rem;
   align-items: start;
-  max-width: 76rem;
+  max-width: 75rem;
   margin: clamp(3rem, 6vw, 5rem) auto 0;
 }
 .philosopher-profile__contents {
@@ -3565,13 +3556,14 @@ h2 {
 .philosopher-profile__progress { height: 2px; margin-top: 1.3rem; overflow: hidden; background: var(--line); transform-origin: left; }
 .philosopher-profile__progress span { display: block; width: 100%; height: 100%; background: var(--bronze); transform-origin: left; }
 .philosopher-profile__progress-label { display: block; margin-top: 0.45rem; color: var(--walnut); font: 0.63rem var(--interface); }
-.philosopher-profile__prose { min-width: 0; max-width: 70ch; }
-.philosopher-profile__section { scroll-margin-top: 5.5rem; animation: profile-reveal 380ms ease-out both; }
-.philosopher-profile__section + .philosopher-profile__section { margin-top: clamp(2.5rem, 5vw, 4.5rem); padding-top: clamp(1.5rem, 3vw, 2.4rem); border-top: 1px solid var(--line); }
-.philosopher-profile__section h2 { margin: 0 0 1.15rem; font: 400 clamp(2rem, 3.5vw, 2.65rem)/1.12 var(--heading); text-wrap: balance; }
+.philosopher-profile__prose { min-width: 0; width: 100%; max-width: none; }
+.philosopher-profile__section { scroll-margin-top: 5.5rem; }
+.philosopher-profile__section + .philosopher-profile__section { margin-top: clamp(3rem, 5vw, 4rem); padding-top: clamp(1.5rem, 3vw, 2.4rem); border-top: 1px solid var(--line); }
+.philosopher-profile__section > h2,
+.philosopher-profile__section > .editorial-section-heading h2 { margin: 0 0 1.15rem; font: 400 clamp(2rem, 3vw, 2.5rem)/1.12 var(--heading); text-wrap: balance; }
 .philosopher-profile__subsection { margin-top: 2rem; scroll-margin-top: 5.5rem; }
 .philosopher-profile__subsection h3, .philosopher-profile__reading-guide h3, .philosopher-profile__relationships h3 { margin: 0 0 0.55rem; font: 400 clamp(1.45rem, 2.3vw, 1.8rem)/1.18 var(--heading); }
-.philosopher-profile__section p:not(.eyebrow) { margin: 0 0 1.2rem; font-size: clamp(1.12rem, 1.3vw, 1.25rem); line-height: 1.78; }
+.philosopher-profile__section p:not(.eyebrow) { margin: 0 0 clamp(1.25rem, 1.6vw, 1.5rem); font-size: clamp(1.125rem, 1.35vw, 1.25rem); line-height: 1.78; }
 .philosopher-profile__section sup { white-space: normal; overflow-wrap: anywhere; font: 0.72rem var(--interface); }
 .philosopher-profile__section sup a, .profile-citation { margin-left: 0.12rem; color: var(--accent); text-decoration-color: var(--bronze); text-underline-offset: 0.2em; }
 .philosopher-profile__section .profile-inline-citation + .profile-inline-citation::before { content: "·"; display: inline-block; margin: 0 0.28em 0 0.14em; color: var(--walnut); }
@@ -3609,6 +3601,17 @@ h2 {
   .philosopher-profile__works { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+@media (max-width: 1120px) and (min-width: 901px) {
+  .philosopher-profile__article { grid-template-columns: 15rem minmax(0, 1fr); gap: 2.5rem; justify-content: stretch; }
+}
+
+@media (max-width: 900px) {
+  .philosopher-profile__article { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .philosopher-profile__contents { position: static; top: auto; max-height: none; }
+  .philosopher-profile__contents nav { max-height: none; overflow: visible; }
+  .philosopher-profile__contents-list { max-height: min(15rem, 36vh); }
+}
+
 @media (max-width: 680px) {
   .philosopher-profile { width: min(calc(100% - 2rem), 88rem); padding-block: 1.25rem 4rem; }
   .philosopher-profile__hero { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; align-items: start; }
@@ -3635,18 +3638,7 @@ h2 {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .philosopher-profile__portrait,
-  .philosopher-profile__introduction,
-  .philosopher-profile__section,
-  .idea-profile__introduction,
-  .idea-profile__artwork,
-  .idea-profile__section { animation: none; }
   .philosopher-profile__contents li a { transition: none; }
-}
-
-@keyframes profile-reveal {
-  from { opacity: 0; transform: translateY(0.6rem); }
-  to { opacity: 1; transform: translateY(0); }
 }
 
 /* Ideas: a concept-first encyclopedia view using the shared profile reading system. */
@@ -3659,7 +3651,7 @@ h2 {
   padding-block: clamp(1.5rem, 3vw, 2.5rem) clamp(2.5rem, 5vw, 4rem);
   border-block: 1px solid var(--line-strong);
 }
-.idea-profile__introduction { min-width: 0; animation: profile-reveal 440ms 60ms ease-out both; }
+.idea-profile__introduction { min-width: 0; }
 .idea-profile__introduction > .eyebrow { margin-bottom: 0.8rem; color: var(--accent); }
 .idea-profile__introduction h1 {
   max-width: 14ch;
@@ -3708,7 +3700,6 @@ h2 {
   padding: 0.55rem;
   border: 1px solid var(--line-strong);
   background: var(--surface);
-  animation: profile-reveal 520ms ease-out both;
 }
 .idea-profile__artwork .entry-artwork { width: 100%; }
 .idea-profile__artwork .entry-artwork img {
@@ -3844,8 +3835,8 @@ h2 {
 .work-profile__edition > .eyebrow { grid-row: span 2; margin: 0.25rem 0 0; color: var(--accent); }
 .work-profile__edition p:not(.eyebrow) { margin: 0; color: var(--walnut); font: 0.82rem/1.55 var(--interface); }
 .work-profile__edition .work-profile__rights { margin-top: 0.35rem; }
-.work-profile__article { max-width: 78rem; }
-.work-profile__prose { max-width: 72ch; }
+.work-profile__article { max-width: 75rem; }
+.work-profile__prose { max-width: none; }
 .work-profile__section h2 { max-width: 30ch; }
 .work-profile__subsection h3 { font: 400 clamp(1.45rem, 2.3vw, 1.8rem)/1.2 var(--heading); }
 .work-profile__structure, .work-profile__guideposts ol, .work-profile__questions ol { display: grid; gap: 1rem; margin: 1rem 0 0; padding: 0; list-style: none; }
@@ -3891,13 +3882,6 @@ h2 {
   .work-profile__related-grid, .work-profile__related-philosophers { grid-template-columns: minmax(0, 1fr); }
   .work-profile__related-grid .idea-directory__card { grid-template-columns: 5.5rem minmax(0, 1fr); }
 }
-@media (prefers-reduced-motion: reduce) {
-  .idea-profile__introduction,
-  .idea-profile__artwork,
-  .idea-profile__section { animation: none; }
-  .work-profile__section { animation: none; }
-}
-
 /* About: an editorial introduction and charter */
 .home-about { background: #211d18; color: #eae3d5; padding: clamp(3rem, 6vw, 5.5rem) 0; }
 .home-about__inner { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: 1rem clamp(3rem, 8vw, 9rem); max-width: 1400px; }
@@ -4259,6 +4243,20 @@ html[data-launch-active] .site-launch-screen__progress span {
   to { transform: translateX(320%); }
 }
 
+html[data-scroll-reveal-ready="true"] [data-scroll-reveal] {
+  transition-property: opacity, transform;
+  transition-duration: 850ms;
+  transition-timing-function: var(--ease-reveal);
+  transition-delay: var(--scroll-reveal-delay, 0ms);
+}
+
+html[data-scroll-reveal-ready="true"] [data-scroll-reveal-state="pending"] {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+html[data-scroll-reveal-ready="true"] [data-scroll-reveal-instant="true"] { transition: none; }
+
 .site-cursor-spotlight {
   position: fixed;
   z-index: 5;
@@ -4308,5 +4306,85 @@ html[data-artwork-reveal-enabled]
 
   .site-launch-screen__progress span { display: none; }
   .site-cursor-spotlight { display: none; transition: none; }
+  [data-scroll-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
   .quote-spotlight__portrait-frame { transform: none; transition: none; opacity: 1; }
+}
+
+/* Shared editorial reading frame, section markers, and contents navigation. */
+.editorial-section-heading {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.9rem;
+  margin-bottom: 1.15rem;
+}
+.editorial-section-heading__number {
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--bronze);
+  color: var(--accent);
+  font: 600 0.68rem/1.2 var(--interface);
+  font-variant-numeric: tabular-nums;
+}
+.editorial-section-heading__copy { min-width: 0; }
+.editorial-section-heading__copy > .eyebrow { margin: 0 0 0.5rem; color: var(--accent); }
+.philosopher-profile__section > .editorial-section-heading h2 { margin: 0; }
+
+.editorial-contents__overview { padding: 1rem 0 0.9rem; }
+.editorial-contents__overview > .eyebrow { margin: 0 0 0.55rem; }
+.editorial-contents__article-title { margin: 0; color: var(--ink); font: 400 1.3rem/1.2 var(--heading); text-wrap: balance; overflow-wrap: anywhere; }
+.editorial-contents__overview .philosopher-profile__progress { margin-top: 0.9rem; }
+.editorial-contents__overview .philosopher-profile__progress-label { margin-top: 0.35rem; }
+.philosopher-profile__contents nav { padding-top: 0; }
+.philosopher-profile__contents-list { padding-right: 0.35rem; }
+.editorial-contents__group > .editorial-contents__item-row { display: grid; grid-template-columns: minmax(0, 1fr) 1.8rem; align-items: stretch; }
+.editorial-contents__group > .editorial-contents__item-row > a { min-width: 0; }
+.editorial-contents__group-toggle {
+  display: grid;
+  width: 1.8rem;
+  min-height: 2rem;
+  place-items: center;
+  border: 0;
+  border-left: 1px solid var(--line);
+  background: transparent;
+  color: var(--walnut);
+  font: 0.9rem/1 var(--interface);
+  cursor: pointer;
+}
+.editorial-contents__group-toggle:hover,
+.editorial-contents__group-toggle[aria-expanded="true"] { color: var(--accent); }
+.editorial-contents__group-toggle:focus-visible,
+.editorial-contents__introduction:focus-visible { outline: 2px solid var(--bronze); outline-offset: 2px; }
+.editorial-contents__number { display: inline-block; min-width: 1.75rem; color: var(--accent); font-size: 0.65rem; font-variant-numeric: tabular-nums; }
+.philosopher-profile__contents ol[hidden] { display: none !important; }
+.editorial-contents__introduction { display: inline-block; margin-top: 0.8rem; color: var(--accent); font: 0.72rem/1.5 var(--interface); text-decoration-color: var(--bronze); text-underline-offset: 0.22em; }
+
+.philosopher-profile__section sup { font-size: 0.78rem; line-height: 1; }
+.philosopher-profile__section sup a:hover,
+.philosopher-profile__section sup a:focus-visible,
+.profile-citation:hover,
+.profile-citation:focus-visible { color: var(--accent); text-decoration-thickness: 2px; }
+.philosopher-profile__section sup a:focus-visible,
+.profile-citation:focus-visible { outline: 2px solid var(--bronze); outline-offset: 2px; }
+
+@media (max-width: 900px) {
+  .philosopher-profile__article { max-width: 75rem; }
+  .philosopher-profile__contents { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); align-items: start; gap: 1rem 2rem; }
+  .editorial-contents__overview { padding-top: 0; }
+  .philosopher-profile__contents nav { min-width: 0; }
+}
+
+@media (max-width: 680px) {
+  .philosopher-profile__article { gap: 1rem; }
+  .philosopher-profile__contents { display: block; }
+  .philosopher-profile__contents-toggle { display: flex; }
+  .editorial-contents__overview { padding: 0.8rem 1rem; }
+  .editorial-contents__overview > .eyebrow { display: none; }
+  .editorial-contents__article-title { font-size: 1.2rem; }
+  .philosopher-profile__contents nav { padding: 0 1rem 1rem; }
+  .philosopher-profile__contents[data-ready="true"]:not([data-open="true"]) nav { display: none; }
+  .philosopher-profile__contents[data-ready="false"] nav { display: block; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .philosopher-profile__contents li a { transition: none; }
 }

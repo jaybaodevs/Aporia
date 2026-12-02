@@ -2,7 +2,7 @@ import { requestGlobalSearchOpen } from '../components/global-search';
 
 export default function NotFoundPage() {
   return (
-    <div className="not-found-page page-frame">
+    <div className="not-found-page page-frame" data-scroll-reveal>
       <h1>Page not found</h1>
       <p className="eyebrow">Aporia / 404</p>
       <p>The page may have moved, or it may not be part of this library.</p>

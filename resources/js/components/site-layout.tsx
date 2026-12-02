@@ -1,8 +1,11 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import type { EntryKind } from '../content/library';
 
 import GlobalSearch, { GlobalSearchTrigger } from './global-search';
 import SiteFooter from './site-footer';
+import { startScrollReveal } from '../lib/scroll-reveal';
+
+const useClientLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect;
 
 const navigation = [
   { href: '/', label: 'Home' },
@@ -28,7 +31,7 @@ export default function SiteLayout({ children, path, directory, entryKind }: Sit
   const activePath = entryKind === 'philosopher' ? '/philosophers/' : entryKind === 'idea' ? '/ideas/' : entryKind === 'work' ? '/library/' : path;
   useEffect(() => {
     const header = headerRef.current;
-    if (!header) return;
+    if (!header || typeof window.IntersectionObserver !== 'function') return;
     let beyond = false;
     let last = window.scrollY;
     let anchor = last;
@@ -63,6 +66,12 @@ export default function SiteLayout({ children, path, directory, entryKind }: Sit
     window.addEventListener('keydown', keyboard);
     return () => { observer.disconnect(); window.removeEventListener('scroll', scroll); window.removeEventListener('keydown', keyboard); cancelAnimationFrame(frame); };
   }, [directory]);
+  useClientLayoutEffect(() => {
+    const main = document.getElementById('main-content');
+    const footer = document.querySelector<HTMLElement>('.site-footer');
+    if (!main || !footer) return;
+    return startScrollReveal([main, footer]);
+  }, []);
   useEffect(() => {
     const spotlight = spotlightRef.current;
     if (!spotlight) return;

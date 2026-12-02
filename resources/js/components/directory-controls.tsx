@@ -131,7 +131,7 @@ export function DirectoryHeader({
   className?: string;
 }) {
   return (
-    <header className={['page-heading', 'directory-page-heading', className].filter(Boolean).join(' ')}>
+    <header className={['page-heading', 'directory-page-heading', className].filter(Boolean).join(' ')} data-scroll-reveal>
       <p className="eyebrow directory-page-heading__breadcrumb">{breadcrumb}</p>
       <h1>{title}</h1>
       <p className="page-heading__intro">{introduction}</p>

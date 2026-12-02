@@ -7,6 +7,7 @@ import {
   buildReadingOutline,
   ArticleContents,
   CitationParagraphs,
+  EditorialSectionHeading,
   useReadingProgress,
 } from './editorial-reading';
 import {
@@ -56,7 +57,8 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
     ...(philosopherRelations.length ? [{ id: 'idea-relationships', heading: 'Thinkers in conversation', key: 'relationships' }] : []),
     ...(readingWorks.length ? [{ id: 'idea-reading', heading: 'Return to the original works', key: 'reading' }] : []),
     ...(entry.sources.length ? [{ id: 'idea-sources', heading: 'Sources and further reading', key: 'sources' }] : []),
-  ], [entry.distinctions?.length, entry.debates?.length, entry.editorialNotes?.length, entry.sources.length, readingWorks.length, philosopherRelations.length]);
+    ...(ideaRelations.length ? [{ id: 'idea-related', heading: 'Connected ideas', key: 'related' }] : []),
+  ], [entry.distinctions?.length, entry.debates?.length, entry.editorialNotes?.length, entry.sources.length, readingWorks.length, philosopherRelations.length, ideaRelations.length]);
   const sections = useMemo(
     () => buildReadingOutline(entry.sections, 'idea', appendedOutline),
     [entry.sections, appendedOutline],
@@ -70,7 +72,7 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
     const targets = sections
       .map((section) => document.getElementById(section.id))
       .filter((target): target is HTMLElement => target !== null);
-    if (!('IntersectionObserver' in window)) return;
+    if (typeof window.IntersectionObserver !== 'function') return;
     const observer = new IntersectionObserver((items) => {
       const visible = items.filter((item) => item.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
       if (visible[0]?.target.id) setActiveId(visible[0].target.id);
@@ -95,7 +97,7 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
         </ol>
       </nav>
 
-      <header className="idea-profile__hero">
+      <header className="idea-profile__hero" id="idea-introduction" data-scroll-reveal>
         <div className="idea-profile__introduction">
           <p className="eyebrow">{entry.category ? 'The ideas / ' + entry.category : 'The ideas'}</p>
           <h1>{entry.title}</h1>
@@ -118,19 +120,19 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
       </header>
 
       {entry.centralQuestion && (
-        <aside className="idea-profile__question" aria-labelledby="idea-question-label">
+        <aside className="idea-profile__question" aria-labelledby="idea-question-label" data-scroll-reveal>
           <p className="eyebrow" id="idea-question-label">The central question</p>
           <p>{entry.centralQuestion}</p>
         </aside>
       )}
 
       <article className="philosopher-profile__article idea-profile__article" id="idea-article" aria-label={entry.title + ': philosophical overview and sources'}>
-        <ArticleContents sections={sections} activeId={activeId} progress={progress} onSelect={setActiveId} />
+        <ArticleContents sections={sections} articleTitle={entry.title} introHref="#idea-introduction" activeId={activeId} progress={progress} onSelect={setActiveId} />
         <div className="philosopher-profile__prose idea-profile__prose" ref={proseRef}>
           {entry.sections.map((section, index) => {
             const outline = sections.find((candidate) => candidate.key === 'section-' + index)!;
-            return <section className="philosopher-profile__section idea-profile__section" id={outline.id} key={outline.id}>
-              <h2>{section.heading}</h2>
+            return <section className="philosopher-profile__section idea-profile__section" id={outline.id} key={outline.id} data-scroll-reveal>
+              <EditorialSectionHeading title={section.heading} sectionNumber={outline.sectionNumber} />
               <CitationParagraphs
                 paragraphs={section.paragraphs}
                 paragraphCitations={section.paragraphCitations}
@@ -141,9 +143,8 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
           })}
 
           {entry.distinctions && entry.distinctions.length > 0 && (
-            <section className="philosopher-profile__section idea-profile__section idea-profile__distinctions" id="idea-distinctions">
-              <p className="eyebrow">Forms, branches, and interpretations</p>
-              <h2>Distinctions worth keeping.</h2>
+            <section className="philosopher-profile__section idea-profile__section idea-profile__distinctions" id="idea-distinctions" data-scroll-reveal>
+              <EditorialSectionHeading label="Forms, branches, and interpretations" title="Distinctions worth keeping." sectionNumber={sections.find((item) => item.id === 'idea-distinctions')?.sectionNumber} />
               <ol>{entry.distinctions.map((item, index) => <li key={item.label + item.title}>
                 <span className="idea-profile__number">{item.label || String(index + 1).padStart(2, '0')}</span>
                 <div><h3>{item.title}</h3><p>{item.explanation}<CitationLinks citations={item.citations} entry={entry} /></p></div>
@@ -152,9 +153,8 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
           )}
 
           {entry.debates && entry.debates.length > 0 && (
-            <section className="philosopher-profile__section idea-profile__section idea-profile__debates" id="idea-debates">
-              <p className="eyebrow">Arguments and objections</p>
-              <h2>Where the disagreement lies.</h2>
+            <section className="philosopher-profile__section idea-profile__section idea-profile__debates" id="idea-debates" data-scroll-reveal>
+              <EditorialSectionHeading label="Arguments and objections" title="Where the disagreement lies." sectionNumber={sections.find((item) => item.id === 'idea-debates')?.sectionNumber} />
               {entry.debates.map((debate) => <article className="idea-profile__debate" key={debate.title}>
                 <h3>{debate.title}</h3>
                 <dl>
@@ -168,8 +168,8 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
           )}
 
           {entry.editorialNotes && entry.editorialNotes.length > 0 && (
-            <section className="philosopher-profile__section idea-profile__section idea-profile__notes" id="idea-editorial-notes">
-              <p className="eyebrow">A note for the reader</p>
+            <section className="philosopher-profile__section idea-profile__section idea-profile__notes" id="idea-editorial-notes" data-scroll-reveal>
+              <EditorialSectionHeading label="A note for the reader" title="Editorial notes." sectionNumber={sections.find((item) => item.id === 'idea-editorial-notes')?.sectionNumber} />
               {entry.editorialNotes.map((note) => <aside className="idea-profile__note" key={note.label}>
                 <h2>{note.label}</h2><p>{note.text}<CitationLinks citations={note.citations} entry={entry} /></p>
               </aside>)}
@@ -177,10 +177,9 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
           )}
 
           {philosopherRelations.length > 0 && (
-            <section className="philosopher-profile__section idea-profile__section idea-profile__relationships" id="idea-relationships">
-              <p className="eyebrow">Documented intellectual relationships</p>
-              <h2>Thinkers in conversation.</h2>
-              {philosopherRelations.length > 0 && <ul className="philosopher-directory__grid related-content-grid idea-profile__philosophers">
+            <section className="philosopher-profile__section idea-profile__section idea-profile__relationships" id="idea-relationships" data-scroll-reveal>
+              <EditorialSectionHeading label="Documented intellectual relationships" title="Thinkers in conversation." sectionNumber={sections.find((item) => item.id === 'idea-relationships')?.sectionNumber} />
+              {philosopherRelations.length > 0 && <ul className="philosopher-directory__grid related-content-grid idea-profile__philosophers" data-scroll-reveal-group>
                 {philosopherRelations.map(({ relation, target }) => target.kind === 'philosopher' && (
                   <PhilosopherCard key={target.slug} entry={target} variant="related" relationshipNote={relation.note} />
                 ))}
@@ -189,19 +188,17 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
           )}
 
           {readingWorks.length > 0 && (
-            <section className="philosopher-profile__section idea-profile__section idea-profile__reading" id="idea-reading">
-              <p className="eyebrow">From the reading room</p>
-              <h2>Return to the original works.</h2>
-              <ul className="work-directory__grid related-content-grid idea-profile__works">
+            <section className="philosopher-profile__section idea-profile__section idea-profile__reading" id="idea-reading" data-scroll-reveal>
+              <EditorialSectionHeading label="From the reading room" title="Return to the original works." sectionNumber={sections.find((item) => item.id === 'idea-reading')?.sectionNumber} />
+              <ul className="work-directory__grid related-content-grid idea-profile__works" data-scroll-reveal-group>
                 {readingWorks.slice(0, 6).map(({ target, note }) => <WorkCard key={target.slug} entry={target} view="grid" variant="related" relationshipNote={note} />)}
               </ul>
             </section>
           )}
 
           {entry.sources.length > 0 && (
-            <section className="philosopher-profile__section idea-profile__section idea-profile__sources" id="idea-sources">
-              <p className="eyebrow">Bibliography</p>
-              <h2>Sources and further reading.</h2>
+            <section className="philosopher-profile__section idea-profile__section idea-profile__sources" id="idea-sources" data-scroll-reveal>
+              <EditorialSectionHeading label="Bibliography" title="Sources and further reading." sectionNumber={sections.find((item) => item.id === 'idea-sources')?.sectionNumber} />
               <ol>{entry.sources.map((source, index) => <li id={source.id ? 'idea-source-' + source.id : undefined} key={source.href}>
                 <a href={source.href} target="_blank" rel="noopener noreferrer"><span aria-hidden="true">[{index + 1}] </span>{source.label}</a>
                 {source.bibliography && <span>{source.bibliography}</span>}
@@ -213,10 +210,10 @@ export default function IdeaProfile({ entry }: { entry: IdeaEntry }) {
       </article>
 
       {ideaRelations.length > 0 && (
-        <section className="philosopher-profile__related" aria-labelledby="idea-related-title">
+        <section className="philosopher-profile__related" id="idea-related" aria-labelledby="idea-related-title" data-scroll-reveal>
           <p className="eyebrow">Connected ideas</p>
           <h2 id="idea-related-title">Ideas do not exist in isolation.</h2>
-          <ul className="idea-directory__grid related-content-grid philosopher-profile__ideas idea-profile__related-ideas">
+          <ul className="idea-directory__grid related-content-grid philosopher-profile__ideas idea-profile__related-ideas" data-scroll-reveal-group>
             {ideaRelations.map(({ relation, target }) => target.kind === 'idea' && (
               <IdeaCard key={target.slug} entry={target} relationshipNote={relation.note} relationshipLabel="Connection to this idea" />
             ))}

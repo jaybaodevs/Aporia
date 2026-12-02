@@ -26,7 +26,7 @@ export default function SearchPage() {
 
   return (
     <div className="search-page page-frame">
-      <header className="page-heading">
+      <header className="page-heading" data-scroll-reveal>
         <h1>Search the library</h1>
         <p className="eyebrow">Across the library</p>
         <p className="page-heading__intro">
