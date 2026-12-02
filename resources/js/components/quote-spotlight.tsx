@@ -8,13 +8,41 @@ export function quoteForMinute(quotes: FeaturedQuoteContent[], epochMilliseconds
   return ordered[index];
 }
 
+function prepareArtwork(src: string): Promise<void> {
+  const image = new Image();
+  image.decoding = 'async';
+  image.src = src;
+
+  if (typeof image.decode === 'function') {
+    return image.decode().then(() => undefined, () => undefined);
+  }
+  if (image.complete) return Promise.resolve();
+
+  return new Promise((resolve) => {
+    image.addEventListener('load', () => resolve(), { once: true });
+    image.addEventListener('error', () => resolve(), { once: true });
+  });
+}
+
 export default function QuoteSpotlight({ quotes }: { quotes: FeaturedQuoteContent[] }) {
   const [quote, setQuote] = useState(quotes[0]);
   const [isFading, setIsFading] = useState(false);
+  const activeQuoteRef = useRef(quotes[0]);
   const portraitRef = useRef<HTMLElement>(null);
   const portraitFrameRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (quotes.length > 1) setQuote(quoteForMinute(quotes, Date.now()) ?? quotes[0]);
+    if (quotes.length < 2) return;
+    let active = true;
+    const nextQuote = quoteForMinute(quotes, Date.now()) ?? quotes[0];
+    if (nextQuote.slug === activeQuoteRef.current.slug) return;
+
+    void prepareArtwork(nextQuote.artwork.src).then(() => {
+      if (!active) return;
+      activeQuoteRef.current = nextQuote;
+      setQuote(nextQuote);
+    });
+
+    return () => { active = false; };
   }, [quotes]);
 
   useEffect(() => {
@@ -120,18 +148,29 @@ export default function QuoteSpotlight({ quotes }: { quotes: FeaturedQuoteConten
     if (quotes.length < 2) return;
     let swapTimeout: number | undefined;
     let interval: number | undefined;
+    let active = true;
+    let preparing = false;
     const update = () => {
-      setIsFading(true);
-      swapTimeout = window.setTimeout(() => {
-        setQuote(quoteForMinute(quotes, Date.now()) ?? quotes[0]);
-        setIsFading(false);
-      }, 180);
+      const nextQuote = quoteForMinute(quotes, Date.now()) ?? quotes[0];
+      if (preparing || nextQuote.slug === activeQuoteRef.current.slug) return;
+      preparing = true;
+      void prepareArtwork(nextQuote.artwork.src).then(() => {
+        if (!active) return;
+        setIsFading(true);
+        swapTimeout = window.setTimeout(() => {
+          activeQuoteRef.current = nextQuote;
+          setQuote(nextQuote);
+          setIsFading(false);
+          preparing = false;
+        }, 180);
+      });
     };
     const timeout = window.setTimeout(() => {
       update();
       interval = window.setInterval(update, 60_000);
     }, 60_000 - (Date.now() % 60_000));
     return () => {
+      active = false;
       window.clearTimeout(timeout);
       if (swapTimeout !== undefined) window.clearTimeout(swapTimeout);
       if (interval !== undefined) window.clearInterval(interval);

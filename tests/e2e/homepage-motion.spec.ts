@@ -73,6 +73,47 @@ test('only portrait artwork reveals once at intersection while quote text stays 
   expect(await context.evaluate((element) => getComputedStyle(element).transform)).toBe('none');
 });
 
+test('keeps the current quote paired with its portrait while the next portrait loads', async ({ page }) => {
+  await page.addInitScript(() => {
+    Date.now = () => 0;
+    sessionStorage.setItem('aporia:launch-screen-seen', 'true');
+  });
+
+  let releaseImage!: () => void;
+  let signalImageRequest!: () => void;
+  const imageMayLoad = new Promise<void>((resolve) => { releaseImage = resolve; });
+  const imageRequestStarted = new Promise<void>((resolve) => { signalImageRequest = resolve; });
+  await page.route('**/*Socrates*', async (route) => route.fulfill({
+    status: 200,
+    contentType: 'image/svg+xml',
+    body: '<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><rect width="2" height="2" fill="#eae3d5"/></svg>',
+  }));
+  await page.route('**/*Aristotle*', async (route) => {
+    signalImageRequest();
+    await imageMayLoad;
+    await route.fulfill({
+      status: 200,
+      contentType: 'image/svg+xml',
+      body: '<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><rect width="2" height="2" fill="#bba17a"/></svg>',
+    });
+  });
+
+  await page.goto('/', { waitUntil: 'domcontentloaded' });
+  const quote = page.locator('.quote-spotlight blockquote');
+  const portrait = page.locator('.quote-spotlight__portrait');
+  const image = portrait.locator('img');
+  await portrait.scrollIntoViewIfNeeded();
+  await imageRequestStarted;
+
+  await expect(quote).toContainText('The unexamined life is not worth living.');
+  await expect(image).toHaveAttribute('alt', /Socrates/);
+
+  releaseImage();
+  await expect(quote).toContainText('Happiness is a kind of Working.');
+  await expect(image).toHaveAttribute('alt', /Aristotle/);
+  await expect.poll(() => image.evaluate((element: HTMLImageElement) => element.naturalWidth)).toBeGreaterThan(0);
+});
+
 test('reduced motion and touch input keep spotlight and tilt inactive with artwork visible', async ({ browser }) => {
   const reducedContext = await browser.newContext({ reducedMotion: 'reduce' });
   const reducedPage = await reducedContext.newPage();
