@@ -2,6 +2,14 @@
   color-scheme: light dark;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-reveal: cubic-bezier(0.22, 1, 0.36, 1);
+  --dropdown-open-duration: 220ms;
+  --dropdown-option-duration: 240ms;
+  --dropdown-stagger-interval: 40ms;
+  --dropdown-stagger-cap: 160ms;
+  --dropdown-close-duration: 150ms;
+  --dropdown-chrome-duration: 220ms;
+  --dropdown-menu-gap: 6px;
+  --dropdown-menu-max-height: 19rem;
   --compact-header-height: 3.5rem;
   --canvas: #f4f0e6;
   --surface: #e6ddcc;
@@ -663,10 +671,10 @@ h2 {
   font: 0.82rem var(--interface);
   text-align: left;
   cursor: pointer;
-  transition: border-color 180ms ease, background-color 180ms ease;
+  transition: border-color var(--dropdown-chrome-duration) var(--ease-reveal), background-color 180ms ease;
 }
 .directory-select__trigger:hover,
-.directory-select__trigger[aria-expanded="true"] { border-color: var(--accent); }
+.directory-select__trigger[aria-expanded="true"] { border-color: var(--bronze-soft); }
 .directory-select__chevron {
   width: 0.48rem;
   height: 0.48rem;
@@ -674,23 +682,46 @@ h2 {
   border-right: 1px solid currentColor;
   border-bottom: 1px solid currentColor;
   transform: rotate(45deg) translateY(-0.12rem);
-  transition: transform 180ms ease;
+  transition: transform var(--dropdown-chrome-duration) var(--ease-reveal);
 }
 .directory-select__trigger[aria-expanded="true"] .directory-select__chevron {
   transform: rotate(225deg) translate(-0.08rem, -0.02rem);
 }
 .directory-select__menu {
   position: absolute;
-  z-index: 20;
-  top: calc(100% + 0.35rem);
+  z-index: 60;
+  top: calc(100% + var(--dropdown-menu-gap));
   left: 0;
   width: 100%;
-  max-height: min(19rem, 60vh);
+  max-height: min(var(--dropdown-menu-max-height), var(--dropdown-available-height, 60vh));
   overflow-y: auto;
   padding: 0.35rem;
   border: 1px solid var(--line-strong);
   background: var(--canvas);
   box-shadow: 0 0.8rem 2rem rgb(0 0 0 / 38%);
+  opacity: 1;
+  transform: translateY(0);
+  transform-origin: top left;
+  transition: opacity var(--dropdown-open-duration) var(--ease-reveal), transform var(--dropdown-open-duration) var(--ease-reveal);
+}
+.directory-select__menu[data-side="top"] {
+  top: auto;
+  bottom: calc(100% + var(--dropdown-menu-gap));
+  transform-origin: bottom left;
+}
+.directory-select__menu[data-state="closed"] {
+  opacity: 0;
+  transform: translateY(-7px);
+  pointer-events: none;
+  transition-duration: var(--dropdown-close-duration);
+}
+.directory-select__menu[data-side="top"][data-state="closed"] { transform: translateY(7px); }
+@starting-style {
+  .directory-select__menu[data-state="open"] {
+    opacity: 0;
+    transform: translateY(-7px);
+  }
+  .directory-select__menu[data-side="top"][data-state="open"] { transform: translateY(7px); }
 }
 .directory-select__option {
   display: flex;
@@ -714,6 +745,29 @@ h2 {
   color: var(--accent);
 }
 .directory-select__option[aria-checked="true"] { font-weight: 600; }
+.directory-select__option[aria-checked="true"] .directory-select__check { color: var(--bronze-soft); }
+.directory-select__menu[data-state="open"] .directory-select__option {
+  animation: directory-option-reveal var(--dropdown-option-duration) var(--ease-reveal) both;
+  animation-delay: min(calc(var(--dropdown-option-index) * var(--dropdown-stagger-interval)), var(--dropdown-stagger-cap));
+}
+.directory-select__menu[data-state="open"] .directory-select__option:focus {
+  animation: none;
+  opacity: 1;
+  transform: none;
+}
+.directory-select__menu[data-state="closed"] .directory-select__option { animation: none; }
+
+@keyframes directory-option-reveal {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .directory-select__trigger,
+  .directory-select__chevron,
+  .directory-select__menu { transition: none !important; }
+  .directory-select__menu[data-state="open"] .directory-select__option { animation: none !important; }
+}
 
 .philosopher-directory__toolbar input,
 .philosopher-directory__toolbar select {
@@ -1130,6 +1184,15 @@ h2 {
   display: grid;
   gap: 0.45rem;
 }
+
+.catalog-controls__field--type .directory-select { gap: 0.45rem; }
+.catalog-controls__field--type .directory-select__label {
+  color: var(--walnut);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+.catalog-controls__field--type .directory-select__trigger { min-height: 3rem; font-size: 1rem; }
 
 .catalog-controls label {
   color: var(--walnut);

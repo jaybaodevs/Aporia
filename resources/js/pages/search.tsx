@@ -1,5 +1,6 @@
 ﻿import { useState, type ChangeEvent } from 'react';
 import EntryList from '../components/entry-list';
+import { DirectorySelect } from '../components/directory-controls';
 import { useEffect } from 'react';
 import { libraryEntries, type EntryKind } from '../content/library';
 import { searchLibrary } from '../content/global-search';
@@ -18,10 +19,6 @@ export default function SearchPage() {
 
   function handleQueryChange(event: ChangeEvent<HTMLInputElement>) {
     setQuery(event.currentTarget.value);
-  }
-
-  function handleKindChange(event: ChangeEvent<HTMLSelectElement>) {
-    setKind(event.currentTarget.value as EntryKind | 'all');
   }
 
   return (
@@ -46,13 +43,17 @@ export default function SearchPage() {
           />
         </div>
         <div className="catalog-controls__field catalog-controls__field--type">
-          <label htmlFor="content-type">Content type</label>
-          <select id="content-type" value={kind} onChange={handleKindChange}>
-            <option value="all">All entries</option>
-            <option value="philosopher">Philosophers</option>
-            <option value="idea">Ideas</option>
-            <option value="work">Works</option>
-          </select>
+          <DirectorySelect
+            label="Content type"
+            value={kind}
+            options={[
+              { value: 'all', label: 'All entries' },
+              { value: 'philosopher', label: 'Philosophers' },
+              { value: 'idea', label: 'Ideas' },
+              { value: 'work', label: 'Works' },
+            ]}
+            onChange={(nextKind) => setKind(nextKind as EntryKind | 'all')}
+          />
         </div>
       </form>
 
